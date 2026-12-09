@@ -70,7 +70,8 @@ describe('áreas do corpo', () => {
   it('seguem a ordem anatômica obrigatória do briefing, começando por Dermatologia', () => {
     const order = [
       'dermatologia', 'neurologia', 'oftalmologia', 'otologia', 'rinologia', 'odontologia', 'endocrinologia', 'cardiologia',
-      'pneumologia', 'mastologia', 'gastroenterologia', 'hepatologia', 'nefrologia', 'urologia', 'ginecologia', 'ortopedia', 'reumatologia',
+      'pneumologia', 'mastologia', 'gastroenterologia', 'hepatologia', 'coloproctologia', 'nefrologia', 'urologia', 'ginecologia', 'ortopedia',
+      'reumatologia', 'angiologia',
     ]
     expect(ref.anatomical.slice(0, order.length).map((a) => a.slug)).toEqual(order)
   })

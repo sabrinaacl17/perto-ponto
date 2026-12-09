@@ -224,53 +224,39 @@ export function HomePage() {
             </Link>
           }
         >
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4" aria-label="Especialidades populares">
-            {popular.map(({ grid, specialty, key }, i) => {
+          {/* Todos os cartões do mesmo tamanho; Dermatologia vem primeiro, com um destaque discreto. */}
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4" aria-label="Especialidades populares">
+            {popular.map(({ grid, key }, i) => {
               const featured = i === 0
               const pick = () => {
                 const w = whatFromKey(ref, key)
                 if (w) chooseWhat(w)
               }
               return (
-                <li key={key} className={cn(featured && 'col-span-2 sm:row-span-2')}>
+                <li key={key}>
                   <button
                     type="button"
                     onClick={pick}
                     aria-label={`${grid.label}: escolher o município`}
                     className={cn(
-                      'group flex h-full w-full rounded-3xl border text-left transition-[background,border,box-shadow,transform] duration-200 hover:-translate-y-0.5',
-                      featured
-                        ? 'flex-col justify-between gap-6 border-baby-400 bg-gradient-to-br from-white via-baby-50 to-baby-200/70 p-6 shadow-soft hover:shadow-lift sm:p-7'
-                        : 'flex-col items-start justify-between gap-4 border-line bg-white p-4 hover:border-baby-400 hover:shadow-soft sm:p-5',
+                      'group relative flex h-full w-full flex-col items-start gap-3 rounded-3xl border p-4 text-left sm:flex-row sm:items-center sm:gap-4 transition-[background,border,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-baby-400 hover:shadow-soft sm:p-5',
+                      featured ? 'border-baby-400 bg-gradient-to-br from-white to-baby-100/80' : 'border-line bg-white',
                     )}
                   >
-                    <span
-                      className={cn(
-                        'grid shrink-0 place-items-center rounded-2xl text-navy-800',
-                        featured ? 'size-20 bg-white ring-1 ring-baby-300 sm:size-24' : 'size-12 bg-baby-100/80 group-hover:bg-baby-100',
-                      )}
-                    >
-                      <AnatomyIcon name={grid.icon_key} className={featured ? 'size-14 sm:size-16' : 'size-9'} />
+                    <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-white text-navy-800 ring-1 ring-line transition-colors group-hover:ring-baby-400 sm:size-16">
+                      <AnatomyIcon name={grid.icon_key} className="size-10 sm:size-12" />
                     </span>
                     <span className="min-w-0">
-                      {featured ? (
-                        <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-gold-600 ring-1 ring-gold-500/40">
-                          Em destaque
-                        </span>
-                      ) : null}
-                      <span className={cn('block font-semibold leading-tight text-navy-900', featured ? 'text-[24px] tracking-[-0.02em] sm:text-[28px]' : 'text-[15px]')}>
-                        {grid.label}
-                      </span>
-                      <span className={cn('mt-1 block text-navy-400', featured ? 'text-[15px]' : 'text-[12.5px] leading-snug')}>{grid.body_area}</span>
-                      {featured && specialty.description ? (
-                        <span className="mt-3 line-clamp-3 block max-w-md text-[14px] leading-relaxed text-navy-600">{specialty.description}</span>
-                      ) : null}
-                      {featured ? (
-                        <span className="mt-5 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-navy-800 group-hover:gap-2.5">
-                          Escolher o município <ArrowRight className="size-4 transition-all" aria-hidden />
-                        </span>
-                      ) : null}
+                      <span className="block break-words text-[15px] font-semibold leading-tight text-navy-900 sm:text-[16px]">{grid.label}</span>
+                      <span className="mt-1 block text-[12.5px] leading-snug text-navy-400">{grid.body_area}</span>
                     </span>
+                    {featured ? (
+                      <span className="absolute right-3.5 top-3.5 inline-flex items-center gap-1 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-gold-600">
+                        <span className="size-1.5 rounded-full bg-gold-500" aria-hidden />
+                        Destaque
+                      </span>
+                    ) : null}
+                    <ArrowRight className="ml-auto hidden size-4 shrink-0 text-navy-300 transition-transform group-hover:translate-x-0.5 group-hover:text-navy-700 sm:block" aria-hidden />
                   </button>
                 </li>
               )

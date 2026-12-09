@@ -145,6 +145,18 @@
     "note": "Hepatologia é uma área de atuação médica, exercida por especialistas como gastroenterologistas; não é uma especialidade isolada."
   },
   {
+    "slug": "coloproctologia",
+    "label": "Coloproctologia",
+    "icon_key": "intestino",
+    "body_area": "Intestino grosso, reto e ânus",
+    "description": "Cuida do intestino grosso (cólon), do reto e do ânus.",
+    "how_it_works": "Avalia hemorroidas, fissuras, alterações do hábito intestinal e sangramento nas fezes, faz exames como a colonoscopia (com equipe de endoscopia) e realiza cirurgias dessa região quando necessário.",
+    "specialties": [
+      "coloproctologia"
+    ],
+    "note": null
+  },
+  {
     "slug": "nefrologia",
     "label": "Nefrologia",
     "icon_key": "rins",
@@ -203,6 +215,19 @@
       "reumatologia"
     ],
     "note": null
+  },
+  {
+    "slug": "angiologia",
+    "label": "Angiologia e cirurgia vascular",
+    "icon_key": "vasos",
+    "body_area": "Artérias, veias e circulação",
+    "description": "Cuida das artérias, das veias e dos vasos linfáticos.",
+    "how_it_works": "A angiologia faz o acompanhamento clínico de varizes, má circulação e trombose; a cirurgia vascular realiza procedimentos e cirurgias nos vasos. Usa exames como o ultrassom com Doppler.",
+    "specialties": [
+      "angiologia",
+      "cirurgia-vascular"
+    ],
+    "note": "São duas especialidades médicas distintas que cuidam da mesma área."
   },
   {
     "slug": "neurocirurgia",

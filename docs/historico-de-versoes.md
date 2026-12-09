@@ -40,7 +40,7 @@ git switch v2-redesign
 | 09/12/2026 | 3. Prévia funcional no navegador | Concluída | `npm run dev` e abrir http://localhost:5173/intro |
 | 09/12/2026 | 4. Aprovação da introdução | Aprovada, com dois pedidos: abrir o site sozinho, sem botões, e ter som | — |
 | 09/12/2026 | 4.1. Abertura ligada ao site, com som, e logo original no cabeçalho | Aprovada | [redesign/02-introducao.md](redesign/02-introducao.md#abertura-do-site-41) |
-| 09/12/2026 | 5. Página inicial: busca simples, especialidades populares, ordem anatômica, fontes do sistema | Concluída, aguardando aprovação | [redesign/03-pagina-inicial.md](redesign/03-pagina-inicial.md) |
+| 09/12/2026 | 5. Página inicial: busca simples, especialidades populares, ordem anatômica, fontes do sistema, ícones em traço fino | Ajustada após revisão, aguardando aprovação | [redesign/03-pagina-inicial.md](redesign/03-pagina-inicial.md) |
 | — | 6 a 13. Biblioteca de ícones, explorador do corpo, orientações, demais páginas e testes | Não iniciadas | — |
 
 Até a etapa 5, só a página inicial teve o conteúdo reorganizado. As outras páginas ganharam a logo original, as fontes do sistema e o marinho da marca, sem outras mudanças.
