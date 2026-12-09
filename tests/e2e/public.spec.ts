@@ -81,3 +81,39 @@ for (const [path, heading] of [
     expect(errors).toEqual([])
   })
 }
+
+test('explorador do corpo: sinal de alerta leva ao 192, e o caminho sem alerta leva à busca', async ({ page }) => {
+  const errors = collectErrors(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: 'EXPLORAR O CORPO' }).click()
+  const explorer = page.locator('#explorador-corpo')
+  await explorer.getByRole('button', { name: 'Tórax' }).first().click()
+  await explorer.getByRole('button', { name: 'Dor ou aperto no peito' }).click()
+  await explorer.getByRole('button', { name: 'Sim', exact: true }).click()
+  const alert = explorer.getByRole('alert')
+  await expect(alert.getByText('Ligue 192 agora (SAMU).')).toBeVisible()
+  await expect(alert.getByRole('link', { name: 'Ligar para o 192' })).toHaveAttribute('href', 'tel:192')
+  await expect(alert.getByRole('link', { name: 'SAMU 192 — Ministério da Saúde' })).toBeVisible()
+
+  // "Respondi errado": volta à pergunta; respondendo "não" a todas, mostra especialidades e a busca
+  await explorer.getByRole('button', { name: /Respondi errado/ }).click()
+  for (let i = 0; i < 4; i++) await explorer.getByRole('button', { name: 'Não', exact: true }).click()
+  await expect(explorer.getByText('Especialidades que podem avaliar')).toBeVisible()
+  await expect(explorer.getByRole('link', { name: 'Cardiologia' })).toBeVisible()
+  await expect(explorer.getByText('Em validação profissional')).toBeVisible()
+  await explorer.getByRole('link', { name: /ENCONTRAR ATENDIMENTO/ }).click()
+  await expect(page).toHaveURL(/\/buscar\?.*o=n%3Aproblemas-cardiacos/)
+  expect(errors).toEqual([])
+})
+
+test('explorador do corpo: falta de ar vai direto ao 192, também pelo teclado', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'EXPLORAR O CORPO' }).click()
+  const explorer = page.locator('#explorador-corpo')
+  await explorer.getByRole('button', { name: 'Pulmões' }).first().focus()
+  await page.keyboard.press('Enter')
+  await explorer.getByRole('button', { name: 'Falta de ar' }).focus()
+  await page.keyboard.press('Enter')
+  await expect(explorer.getByText('Ligue 192 agora (SAMU).')).toBeVisible()
+  await expect(explorer.getByText('Especialidades que podem avaliar')).toHaveCount(0)
+})

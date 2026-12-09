@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { ArrowRight, Building2, FlaskConical, Hospital, MapPin, ScanLine, Siren, Stethoscope } from 'lucide-react'
 import { TerritorialSearch } from '@/components/search/TerritorialSearch'
@@ -18,6 +18,8 @@ import type { AnatomicalItem } from '@/domain/reference'
 import { searchWhat, whatFromKey, type WhatQuery } from '@/domain/search'
 import { searchHref } from '@/domain/urls'
 import { cn } from '@/lib/cn'
+
+const BodyExplorer = lazy(() => import('@/components/explorer/BodyExplorer').then((m) => ({ default: m.BodyExplorer })))
 import { formatNumber } from '@/lib/format'
 
 const QUICK_NEEDS = [
@@ -282,6 +284,9 @@ export function HomePage() {
           <p className="mt-3 text-xs text-navy-400">Orientação de busca, não diagnóstico. Em emergência, ligue 192.</p>
         </Section>
 
+        {/* 3b. Explorador do corpo (opcional) */}
+        <ExplorerSection />
+
         {/* 4. Mapa */}
         <Section title="Mapa da saúde em Rondônia" description="Municípios, regiões de saúde e serviços cadastrados, com distâncias calculadas a partir de coordenadas oficiais.">
           <div className="grid overflow-hidden rounded-3xl border border-line bg-white md:grid-cols-[1.1fr_1fr]">
@@ -361,5 +366,38 @@ function Stat({ label, value, hint }: { label: string; value: number | undefined
       <dd className="mt-1 text-[28px] font-semibold leading-none tracking-tight text-navy-900">{value == null ? '—' : formatNumber(value)}</dd>
       {hint ? <dd className="mt-1 text-xs text-navy-400">{hint}</dd> : null}
     </div>
+  )
+}
+
+/** Explorador do corpo: opcional, abre só quando a pessoa pede (o código é carregado sob demanda). */
+function ExplorerSection() {
+  const [open, setOpen] = useState(false)
+  return (
+    <section id="explorar-o-corpo" className="scroll-mt-24">
+      <div className="overflow-hidden rounded-[32px] border border-baby-300 bg-gradient-to-br from-white via-baby-50 to-baby-100 p-6 sm:p-8">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="max-w-xl">
+            <h2 className="text-[24px] font-semibold tracking-[-0.02em] text-navy-900 sm:text-[28px]">Não sabe qual especialidade procurar?</h2>
+            <p className="mt-2 text-[15px] leading-relaxed text-navy-600">Explore as regiões do corpo e descubra possibilidades de atendimento.</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="explorador-corpo"
+            className="inline-flex h-12 shrink-0 items-center gap-2 self-start rounded-2xl bg-navy-900 px-5 text-[13.5px] font-semibold tracking-[0.06em] text-white hover:bg-navy-800 sm:self-auto"
+          >
+            {open ? 'FECHAR O EXPLORADOR' : 'EXPLORAR O CORPO'} <ArrowRight className={cn('size-4 transition-transform', open && 'rotate-90')} aria-hidden />
+          </button>
+        </div>
+        {open ? (
+          <div id="explorador-corpo" className="mt-8">
+            <Suspense fallback={<p className="py-16 text-center text-sm text-navy-400">Carregando o explorador…</p>}>
+              <BodyExplorer />
+            </Suspense>
+          </div>
+        ) : null}
+      </div>
+    </section>
   )
 }

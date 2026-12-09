@@ -165,3 +165,10 @@
   font-weight: 600;
   font-family: var(--font-sans);
 }
+
+/* Explorador do corpo: pulso discreto dos pontos clicáveis */
+@keyframes pp-pulse {
+  0% { transform: scale(1); opacity: 0.9; }
+  70% { transform: scale(3.2); opacity: 0; }
+  100% { transform: scale(3.2); opacity: 0; }
+}
