@@ -32,7 +32,7 @@ npm run dev
 
 Abra http://localhost:5173. Na primeira visita o navegador monta o banco local (PostgreSQL via PGlite, salvo no IndexedDB) com a carga oficial e os dados demonstrativos, o que leva alguns segundos.
 
-**Introdução animada (redesign em aprovação):** http://localhost:5173/intro. Veja [docs/historico-de-versoes.md](docs/historico-de-versoes.md).
+**Abertura animada (redesign em aprovação):** toca ao abrir http://localhost:5173, uma vez por aba. Para rever, abra http://localhost:5173/intro. Veja [docs/historico-de-versoes.md](docs/historico-de-versoes.md).
 
 **Painel:** http://localhost:5173/admin. No primeiro acesso, crie a conta administrativa. No modo local ela fica só neste navegador; veja os limites em [docs/seguranca-lgpd.md](docs/seguranca-lgpd.md).
 
@@ -62,7 +62,7 @@ Abra http://localhost:5173. Na primeira visita o navegador monta o banco local (
 ## Testes
 
 - **76 testes Vitest.** Cobrem texto e busca sem acento, validadores (CNPJ, telefone, CNES, CEP, URL), geometria, CSV seguro e montagem de SQL. No banco real em memória, verificam RLS em todas as tabelas, permissões das RPCs, regras do CFM, cadastro → análise → RQE → publicação, reabertura de conferência ao editar RQE ou agenda, histórico, remoção de dados demonstrativos e busca Jaru + Neurologia com os dados oficiais. Também conferem que o arquivo da logo é idêntico ao original.
-- **17 testes Playwright no Edge.** Cobrem a página inicial sem pedido automático de localização, Jaru + Neurologia com ampliação do raio, orientação por necessidade, todas as páginas públicas sem erros e o fluxo da equipe: primeiro acesso, aprovação, conferência do RQE e reflexo na busca pública. Na introdução, cobrem a cena completa, os botões pular, Esc e entrar, o movimento reduzido e o celular.
+- **19 testes Playwright no Edge.** Cobrem a página inicial sem pedido automático de localização, Jaru + Neurologia com ampliação do raio, orientação por necessidade, todas as páginas públicas sem erros e o fluxo da equipe: primeiro acesso, aprovação, conferência do RQE e reflexo na busca pública. Na abertura, cobrem a cena até o site aparecer sozinho, o pular e o Esc, links diretos sem abertura, o movimento reduzido, o botão de som e o celular.
 
 ## Documentação
 

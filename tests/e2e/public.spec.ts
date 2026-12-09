@@ -3,6 +3,8 @@ import { expect, test, type Page } from '@playwright/test'
 // Conta chamadas à geolocalização: o site só pode pedir a localização após um clique.
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
+    // a abertura animada já foi vista nesta aba (ela tem testes próprios em intro.spec.ts)
+    sessionStorage.setItem('pp-abertura-vista', '1')
     const w = window as unknown as { __geoCalls: number }
     w.__geoCalls = 0
     const g = navigator.geolocation

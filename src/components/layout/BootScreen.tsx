@@ -1,6 +1,6 @@
 import { LoaderCircle, RefreshCw } from 'lucide-react'
 import type { BootStatus } from '@/db/boot-status'
-import { LogoMark } from '@/components/brand/Logo'
+import { Logo } from '@/components/brand/Logo'
 
 const STEPS: BootStatus['stage'][] = ['abrindo', 'criando', 'carregando', 'pronto']
 
@@ -9,7 +9,7 @@ export function BootScreen({ status, error, onRetry }: { status: BootStatus; err
   return (
     <div className="bg-hero bg-grid grid min-h-dvh place-items-center px-6">
       <div className="flex w-full max-w-sm flex-col items-center text-center">
-        <LogoMark className="h-14 w-auto" title="Perto Ponto" />
+        <Logo size="md" />
         <p className="mt-5 text-lg font-semibold text-navy-900">A saúde mais perto de você.</p>
         {error ? (
           <div className="mt-6 w-full rounded-2xl border border-danger/20 bg-white p-4 text-left text-sm">

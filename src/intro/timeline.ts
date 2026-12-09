@@ -215,10 +215,6 @@ export function buildTimeline(root: HTMLElement): Timeline {
   add(q('full'), [[5240, { opacity: 0 }], [5241, { opacity: 1 }]])
 
   add(q('slogan'), [[5100, { opacity: 0, transform: 'translateY(10px)' }, EASE_OUT], [5600, { opacity: 1, transform: 'translateY(0px)' }]])
-  add(q('actions'), [
-    [5300, { opacity: 0, transform: 'translateY(10px)', visibility: 'hidden' }, EASE_OUT],
-    [INTRO_DURATION, { opacity: 1, transform: 'translateY(0px)', visibility: 'visible' }],
-  ])
 
   const anims = list.filter((a): a is Animation => a !== null)
   const finished = Promise.all(anims.map((a) => a.finished)).then(() => undefined)

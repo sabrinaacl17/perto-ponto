@@ -3,6 +3,7 @@ import { getBackend, type Backend } from '@/db/backend'
 import { onBootStatus, type BootStatus } from '@/db/boot-status'
 import { loadReference, type Reference } from '@/domain/reference'
 import { BootScreen } from '@/components/layout/BootScreen'
+import { introGate, useIntroHold } from '@/intro/introGate'
 
 interface DataContext {
   backend: Backend
@@ -18,6 +19,8 @@ export function DataProvider({ children }: { children: ReactNode }) {
   const [boot, setBoot] = useState<BootStatus>({ stage: 'abrindo', message: 'Abrindo banco de dados…', persistent: true })
   const [error, setError] = useState<string | null>(null)
   const [attempt, setAttempt] = useState(0)
+  // durante a abertura animada, a tela de carregamento fica escondida (ela está coberta e só pesaria)
+  const hold = useIntroHold()
 
   useEffect(() => onBootStatus(setBoot), [])
 
@@ -32,6 +35,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
       } catch (e) {
         console.error(e)
         if (alive) setError(e instanceof Error ? e.message : String(e))
+        introGate.setStatus('erro')
       }
     })()
     return () => {
@@ -39,7 +43,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
     }
   }, [attempt])
 
-  if (!state) return <BootScreen status={boot} error={error} onRetry={() => setAttempt((n) => n + 1)} />
+  if (!state) return hold ? null : <BootScreen status={boot} error={error} onRetry={() => setAttempt((n) => n + 1)} />
   return <Ctx.Provider value={{ ...state, boot }}>{children}</Ctx.Provider>
 }
 

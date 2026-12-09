@@ -78,7 +78,7 @@ function AuthCard({ title, description, children }: { title: string; description
     <Centered>
       <div className="w-full max-w-md">
         <Link to="/" className="mx-auto mb-6 block w-fit" aria-label="Voltar ao site">
-          <Logo size="md" />
+          <Logo card size="md" />
         </Link>
         <div className="rounded-3xl border border-line bg-white p-6 shadow-soft sm:p-8">
           <h1 className="text-xl font-semibold">{title}</h1>
@@ -276,7 +276,7 @@ function AdminLayout({ children }: { children: ReactNode }) {
           <button type="button" onClick={() => setOpen(true)} className="grid size-10 place-items-center rounded-lg hover:bg-baby-100" aria-label="Abrir menu do painel">
             <Menu className="size-5" />
           </button>
-          <Logo size="sm" />
+          <Logo size="sm" className="h-11" />
         </header>
         {backend.mode === 'local' ? (
           <div className="flex items-start gap-2 border-b border-line bg-white px-4 py-2 text-xs leading-relaxed text-navy-500 sm:px-8">

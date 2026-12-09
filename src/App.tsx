@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState, type ReactNode } from 'react'
-import { createBrowserRouter, RouterProvider, useRouteError, isRouteErrorResponse, Link, useNavigate } from 'react-router'
+import { createBrowserRouter, RouterProvider, useRouteError, isRouteErrorResponse, Link } from 'react-router'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { DataProvider } from '@/data/context'
 import { AuthProvider } from '@/auth/AuthContext'
@@ -7,6 +7,7 @@ import { ToastProvider } from '@/components/ui/Toast'
 import { SiteLayout } from '@/components/layout/SiteLayout'
 import { Spinner } from '@/components/ui/Feedback'
 import { HomePage } from '@/pages/HomePage'
+import { INTRO_SEEN_KEY, introGate, useIntroHold } from '@/intro/introGate'
 
 const SearchPage = lazy(() => import('@/pages/SearchPage').then((m) => ({ default: m.SearchPage })))
 const MapPage = lazy(() => import('@/pages/MapPage').then((m) => ({ default: m.MapPage })))
@@ -21,12 +22,6 @@ const RegisterEstablishment = lazy(() => import('@/pages/register/RegisterEstabl
 const UpdateRequestPage = lazy(() => import('@/pages/register/UpdateRequestPage').then((m) => ({ default: m.UpdateRequestPage })))
 const AdminApp = lazy(() => import('@/admin/AdminApp').then((m) => ({ default: m.AdminApp })))
 const IntroPage = lazy(() => import('@/intro/IntroPage').then((m) => ({ default: m.IntroPage })))
-
-/** Introdução animada quando aberta pelo histórico, com o site já carregado. */
-function IntroRoute() {
-  const navigate = useNavigate()
-  return <IntroPage onExit={() => navigate('/')} />
-}
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { staleTime: 30_000, refetchOnWindowFocus: false, retry: 1 } },
@@ -63,6 +58,22 @@ function RouteError() {
   )
 }
 
+/**
+ * Abertura animada: toca quando o site é aberto pelo endereço principal, uma vez por aba.
+ * /intro força a abertura (para revisão) e depois segue para a página inicial.
+ */
+const FORCE_INTRO = /^\/intro\/?$/.test(window.location.pathname)
+if (FORCE_INTRO) window.history.replaceState(window.history.state, '', '/' + window.location.search + window.location.hash)
+const PLAY_INTRO = (() => {
+  if (FORCE_INTRO) return true
+  if (window.location.pathname !== '/') return false
+  try {
+    return sessionStorage.getItem(INTRO_SEEN_KEY) !== '1'
+  } catch {
+    return true
+  }
+})()
+
 const router = createBrowserRouter([
   {
     element: <SiteLayout />,
@@ -84,35 +95,46 @@ const router = createBrowserRouter([
     ],
   },
   { path: '/admin/*', element: <Page><AdminApp /></Page>, errorElement: <RouteError /> },
-  { path: '/intro', element: <Page><IntroRoute /></Page>, errorElement: <RouteError /> },
 ])
 
-const isIntroPath = (path: string) => /^\/intro\/?$/.test(path)
+/** O site por baixo da abertura só é desenhado quando ela termina (o banco de dados já vai abrindo). */
+function SiteRouter() {
+  const hold = useIntroHold()
+  return hold ? null : <RouterProvider router={router} />
+}
 
 export function App() {
-  // A introdução abre direto, sem esperar o banco de dados do site carregar.
-  const [standaloneIntro, setStandaloneIntro] = useState(() => isIntroPath(window.location.pathname))
-  if (standaloneIntro) {
-    return (
-      <Suspense fallback={null}>
-        <IntroPage
-          onExit={() => {
-            void router.navigate('/')
-            setStandaloneIntro(false)
-          }}
-        />
-      </Suspense>
-    )
-  }
+  const [intro, setIntro] = useState(() => {
+    if (!PLAY_INTRO) return false
+    introGate.setHold(true)
+    try {
+      sessionStorage.setItem(INTRO_SEEN_KEY, '1')
+    } catch {
+      // sem armazenamento: a abertura toca a cada visita
+    }
+    return true
+  })
   return (
-    <QueryClientProvider client={queryClient}>
-      <ToastProvider>
-        <DataProvider>
-          <AuthProvider>
-            <RouterProvider router={router} />
-          </AuthProvider>
-        </DataProvider>
-      </ToastProvider>
-    </QueryClientProvider>
+    <>
+      <QueryClientProvider client={queryClient}>
+        <ToastProvider>
+          <DataProvider>
+            <AuthProvider>
+              <SiteRouter />
+            </AuthProvider>
+          </DataProvider>
+        </ToastProvider>
+      </QueryClientProvider>
+      {intro ? (
+        <Suspense fallback={<div className="fixed inset-0 z-[3000] bg-white" />}>
+          <IntroPage
+            onDone={() => {
+              introGate.setHold(false)
+              setIntro(false)
+            }}
+          />
+        </Suspense>
+      ) : null}
+    </>
   )
 }

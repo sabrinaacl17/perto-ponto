@@ -1,6 +1,6 @@
 # Identidade visual
 
-> **Em revisão.** A logo oficial (`public/brand/perto-ponto-logo-original.jpg`) já é usada na introdução animada (`/intro`). A marca provisória descrita abaixo continua nas páginas até a aprovação do redesign. Veja [historico-de-versoes.md](historico-de-versoes.md).
+> **Em revisão.** A logo oficial (`public/brand/perto-ponto-logo-original.jpg`) substituiu a marca provisória descrita abaixo na abertura animada, no cabeçalho, no rodapé, na tela de carregamento e no painel. As cores e o restante do visual seguem em revisão no redesign. Veja [historico-de-versoes.md](historico-de-versoes.md).
 
 Inteiramente azul, minimalista, com cara de serviço público confiável e não de clínica comercial.
 

@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { ArrowRight, Building2, FlaskConical, Hospital, MapPin, ScanLine, Stethoscope, X } from 'lucide-react'
-import { Logo } from '@/components/brand/Logo'
 import { TerritorialSearch } from '@/components/search/TerritorialSearch'
 import { SpecialtyGrid } from '@/components/search/SpecialtyGrid'
 import { SpecialtySheet } from '@/components/search/SpecialtySheet'
@@ -79,8 +78,7 @@ export function HomePage() {
       {/* 1. Onde você está? */}
       <section className="bg-hero bg-grid relative border-b border-line/70">
         <div className="mx-auto flex max-w-3xl flex-col items-center px-4 pb-14 pt-12 text-center sm:px-6 sm:pb-16 sm:pt-16">
-          <Logo variant="stacked" size="lg" />
-          <h1 className="mt-8 text-balance text-[30px] font-semibold leading-[1.12] tracking-[-0.025em] sm:text-[44px]">
+          <h1 className="text-balance text-[30px] font-semibold leading-[1.12] tracking-[-0.025em] sm:text-[44px]">
             Encontre atendimento de saúde perto de você.
           </h1>
           <p className="mt-3 max-w-xl text-balance text-[15px] leading-relaxed text-navy-600 sm:text-base">

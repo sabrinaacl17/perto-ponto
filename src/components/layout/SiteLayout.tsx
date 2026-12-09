@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { Lock, Menu, Siren } from 'lucide-react'
 import { Logo } from '@/components/brand/Logo'
@@ -6,6 +6,7 @@ import { Sheet } from '@/components/ui/Sheet'
 import { cn } from '@/lib/cn'
 import { useAuth, isStaff } from '@/auth/AuthContext'
 import { useData } from '@/data/context'
+import { introGate } from '@/intro/introGate'
 
 const NAV = [
   { to: '/buscar', label: 'Buscar' },
@@ -32,13 +33,15 @@ function Header() {
   const { user } = useAuth()
   const loc = useLocation()
   useEffect(() => setOpen(false), [loc.pathname])
+  // a abertura animada leva a logo até aqui assim que o cabeçalho existe
+  useLayoutEffect(() => introGate.setStatus('pronto'), [])
   const linkCls = ({ isActive }: { isActive: boolean }) =>
     cn('rounded-lg px-3 py-2 text-[14px] font-medium transition-colors', isActive ? 'bg-baby-100 text-navy-900' : 'text-navy-700 hover:bg-baby-100/70 hover:text-navy-900')
   return (
-    <header className="sticky top-0 z-[500] border-b border-line/80 bg-white/85 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6">
+    <header className="sticky top-0 z-[500] border-b border-line/80 bg-white">
+      <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-4 px-4 sm:px-6">
         <Link to="/" className="shrink-0 rounded-lg" aria-label="Perto Ponto — página inicial">
-          <Logo size="sm" />
+          <Logo size="sm" brandTarget="header" />
         </Link>
         <nav className="ml-6 hidden items-center gap-1 lg:flex" aria-label="Principal">
           {NAV.map((n) => (

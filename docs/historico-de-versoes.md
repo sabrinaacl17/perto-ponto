@@ -38,7 +38,8 @@ git switch v2-redesign
 | 09/12/2026 | 1. Auditoria da logo, do vídeo e da arquitetura | Concluída | [redesign/01-auditoria.md](redesign/01-auditoria.md) |
 | 09/12/2026 | 2. Animação de introdução (`/intro`) | Concluída | [redesign/02-introducao.md](redesign/02-introducao.md) |
 | 09/12/2026 | 3. Prévia funcional no navegador | Concluída | `npm run dev` e abrir http://localhost:5173/intro |
-| — | 4. Aprovação da introdução | **Aguardando** | — |
+| 09/12/2026 | 4. Aprovação da introdução | Aprovada, com dois pedidos: abrir o site sozinho, sem botões, e ter som | — |
+| 09/12/2026 | 4.1. Abertura ligada ao site, com som, e logo original no cabeçalho | Concluída, aguardando aprovação | [redesign/02-introducao.md](redesign/02-introducao.md#abertura-do-site-41) |
 | — | 5 a 13. Página inicial, especialidades, ícones, explorador do corpo, orientações, demais páginas e testes | Não iniciadas | Só depois da aprovação |
 
-Nesta fase as páginas do site não mudaram e continuam iguais à v1. Fora da pasta `src/intro/`, as únicas alterações foram registrar a rota `/intro` em `src/App.tsx` e baixar o contorno do estado em `npm run data:fetch`.
+Até a etapa 4.1, o conteúdo das páginas não mudou. A marca provisória (pino com cruz) deu lugar à logo original no cabeçalho, no rodapé, na tela de carregamento e no painel da equipe. A página inicial perdeu só a logo grande do topo, que agora é a própria abertura.
