@@ -31,10 +31,10 @@ function Boundaries({ highlight, styleFor }: { highlight?: number | null; styleF
         const id = (f?.properties as { id: number }).id
         const regionId = (f?.properties as { region_id: number }).region_id
         const base: PathOptions = {
-          color: '#1D4580',
+          color: '#032443',
           weight: id === highlight ? 2.4 : 0.7,
           opacity: id === highlight ? 0.9 : 0.45,
-          fillColor: '#A9D2F5',
+          fillColor: '#EEDCB4',
           fillOpacity: id === highlight ? 0.22 : OFFLINE ? 0.18 : 0.04,
         }
         return styleFor ? { ...base, ...styleFor(id, regionId) } : base

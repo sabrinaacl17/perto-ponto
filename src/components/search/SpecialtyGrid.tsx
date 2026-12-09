@@ -1,4 +1,3 @@
-import type { CSSProperties } from 'react'
 import { AnatomyIcon } from '@/components/anatomy/AnatomyIcon'
 import { useReferenceData } from '@/data/context'
 import type { AnatomicalItem } from '@/domain/reference'
@@ -14,7 +13,7 @@ interface Props {
 export function SpecialtyGrid({ selected, onSelect, className }: Props) {
   const ref = useReferenceData()
   return (
-    <ul className={cn('grid grid-cols-2 gap-2.5 min-[420px]:grid-cols-3 md:grid-cols-4 md:gap-3', className)} aria-label="Especialidades por área do corpo">
+    <ul className={cn('grid grid-cols-1 gap-2.5 min-[420px]:grid-cols-2 md:grid-cols-3 md:gap-3 lg:grid-cols-4', className)} aria-label="Especialidades por área do corpo">
       {ref.anatomical.map((a) => {
         const isSel = selected === a.slug
         const primary = ref.specialtyById.get(a.specialtyIds[0])
@@ -25,24 +24,23 @@ export function SpecialtyGrid({ selected, onSelect, className }: Props) {
               type="button"
               aria-pressed={isSel}
               onClick={() => onSelect(a)}
-              style={isSel ? ({ '--pp-icon-fill': 'rgb(169 210 245 / 0.95)' } as CSSProperties) : undefined}
               className={cn(
-                'group flex h-full w-full items-center gap-3 rounded-2xl border px-3 py-3 text-left transition-[background,border,box-shadow,transform] duration-150 sm:px-4 sm:py-3.5',
+                'group flex h-full w-full items-center gap-4 rounded-[22px] border p-3 text-left transition-[background,border,box-shadow,transform] duration-150 sm:p-3.5',
                 isSel
-                  ? 'border-baby-500 bg-baby-200/70 shadow-[0_0_0_3px_rgb(169_210_245/0.45)]'
-                  : 'border-line bg-white hover:-translate-y-px hover:border-baby-400 hover:bg-baby-50 hover:shadow-soft',
+                  ? 'border-gold-500 bg-gold-50 shadow-[0_0_0_3px_rgb(209_164_79/0.28)]'
+                  : 'border-line bg-white hover:-translate-y-px hover:border-baby-400 hover:shadow-soft',
               )}
             >
               <span
                 className={cn(
-                  'grid size-12 shrink-0 place-items-center rounded-xl transition-colors sm:size-14',
-                  isSel ? 'bg-white text-navy-800' : 'bg-baby-100/80 text-navy-700 group-hover:bg-baby-100',
+                  'grid size-14 shrink-0 place-items-center rounded-2xl text-navy-900 transition-colors sm:size-16',
+                  isSel ? 'bg-white ring-1 ring-gold-300' : 'bg-baby-100 group-hover:bg-baby-200/70',
                 )}
               >
-                <AnatomyIcon name={a.icon_key} className="size-9 sm:size-10" />
+                <AnatomyIcon name={a.icon_key} className="size-10 sm:size-11" />
               </span>
               <span className="min-w-0">
-                <span className="block text-[14px] font-semibold leading-tight text-navy-900 sm:text-[15px]">{a.label}</span>
+                <span className="block text-[15px] font-medium leading-tight text-navy-900 sm:text-[16px]">{a.label}</span>
                 {sub ? <span className="mt-0.5 block truncate text-[11.5px] leading-tight text-navy-400">{sub}</span> : null}
               </span>
             </button>

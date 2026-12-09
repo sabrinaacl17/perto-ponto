@@ -14,7 +14,7 @@
 | Especialidades populares | Cartões todos do mesmo tamanho (ajuste pedido na revisão). Dermatologia vem primeiro, com um destaque discreto, Cardiologia, Neurologia, Ginecologia, Ortopedia, Oftalmologia, Pediatria, Psiquiatria e Endocrinologia. Escolher uma leva direto à escolha do município. Botão **VER TODAS AS ESPECIALIDADES**. |
 | Por área do corpo | A grade anatômica segue a ordem obrigatória do briefing: Dermatologia, Neurologia, Oftalmologia, Otorrinolaringologia (ouvido e nariz), Odontologia, Endocrinologia, Cardiologia, Pneumologia, Mastologia, Gastroenterologia, Hepatologia, Nefrologia, Urologia, Ginecologia e obstetrícia, Ortopedia e traumatologia, Reumatologia, Angiologia e cirurgia vascular, com Coloproctologia depois de Hepatologia. Depois vêm as demais, por região do corpo. Um teste confere essa ordem. |
 | Tipografia | O site inteiro usa as fontes do sistema no estilo SF Pro: San Francisco em aparelhos Apple, Segoe UI no Windows, Roboto no Android. A fonte DM Sans, que era baixada, foi removida. |
-| Cores | O marinho principal do site passou a ser o da logo (`#032443`). O dourado da logo aparece só em pequenos detalhes. |
+| Cores | O site inteiro segue a paleta da logo: marinho `#032443`, dourado `#D1A44F`, branco e cinza. Os fundos e superfícies são tons claros do próprio marinho (o azul-bebê saiu) e o dourado é o acento: destaques, item selecionado, local escolhido no mapa e foco. Detalhes em [identidade-visual.md](../identidade-visual.md). |
 
 Mapa, estatísticas, atalhos por tipo de estabelecimento e campanhas continuam na página, como na v1.
 
@@ -22,6 +22,6 @@ Mapa, estatísticas, atalhos por tipo de estabelecimento e campanhas continuam n
 
 - Sugestões por nome de médico ou de clínica no campo "o que" dependem de consultar o banco enquanto a pessoa digita. Hoje a busca por nome continua na página de resultados.
 
-## Biblioteca de ícones (ajuste da revisão)
+## Biblioteca de ícones (segunda revisão)
 
-Todos os 26 ícones foram redesenhados em traço fino e uniforme (1,2 na grade de 48), sem preenchimento, com formas anatômicas: corte da pele com folículo, encéfalo com cerebelo e tronco, olho com íris, orelha, nariz com os seios da face, molar com raízes, tireoide sobre a traqueia, coração com aorta e coronárias, pulmões com brônquios, mamas com ductos, estômago, fígado com vesícula, intestino grosso, rins com ureteres, bexiga, útero com ovários, joelho, mão com articulações, bifurcação arterial, coluna, perfil facial, rede neural, criança, tronco adulto, família e radiografia de tórax. Nenhum ícone usa cruz ou estetoscópio. Coloproctologia e Angiologia e cirurgia vascular ganharam área na grade.
+A direção criativa enviou a imagem com os ícones definitivos. Os 26 ícones foram recortados dessa imagem **sem nenhum redesenho** (só o fundo virou transparência), com `scripts/render/recortar-icones.mjs`, e estão em `src/assets/especialidades`. Aparecem no marinho da logo, num quadrado claro à esquerda do nome, como na referência. Os nomes da grade também seguem a imagem: Otorrinolaringologia (ouvido), Ginecologia e obstetrícia, Ortopedia e traumatologia e Medicina da Família e Comunidade.

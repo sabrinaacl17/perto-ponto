@@ -85,7 +85,6 @@ for (const [path, heading] of [
 test('explorador do corpo: sinal de alerta leva ao 192, e o caminho sem alerta leva à busca', async ({ page }) => {
   const errors = collectErrors(page)
   await page.goto('/')
-  await page.getByRole('button', { name: 'EXPLORAR O CORPO' }).click()
   const explorer = page.locator('#explorador-corpo')
   await explorer.getByRole('button', { name: 'Tórax' }).first().click()
   await explorer.getByRole('button', { name: 'Dor ou aperto no peito' }).click()
@@ -108,7 +107,6 @@ test('explorador do corpo: sinal de alerta leva ao 192, e o caminho sem alerta l
 
 test('explorador do corpo: falta de ar vai direto ao 192, também pelo teclado', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('button', { name: 'EXPLORAR O CORPO' }).click()
   const explorer = page.locator('#explorador-corpo')
   await explorer.getByRole('button', { name: 'Pulmões' }).first().focus()
   await page.keyboard.press('Enter')

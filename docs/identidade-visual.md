@@ -1,38 +1,35 @@
 # Identidade visual
 
-> **Em revisão.** A logo oficial (`public/brand/perto-ponto-logo-original.jpg`) substituiu a marca provisória descrita abaixo na abertura animada, no cabeçalho, no rodapé, na tela de carregamento e no painel. As cores e o restante do visual seguem em revisão no redesign. Veja [historico-de-versoes.md](historico-de-versoes.md).
-
-Inteiramente azul, minimalista, com cara de serviço público confiável e não de clínica comercial.
+O site inteiro segue a paleta da logo oficial: marinho, dourado, branco e o cinza do traço divisor. A identidade provisória da v1 (pino com cruz, tudo em azul-bebê) continua guardada na tag `v1-primeira-versao`. Veja [historico-de-versoes.md](historico-de-versoes.md).
 
 ## Marca
 
-- **Símbolo:** um pino de mapa com a cruz da saúde. O braço superior da cruz termina em seta e aponta para o norte (Rondônia, Região Norte). É desenhado com dois caminhos SVG (`src/components/brand/Logo.tsx`).
-- **Logotipo:** "perto **ponto**" em DM Sans semibold, minúsculas e espaçamento negativo, com "ponto" no azul de destaque. A linha de apoio é "saúde · norte".
-- **Arquivos:** `public/perto-ponto-horizontal.svg`, `-horizontal-negativo.svg`, `-vertical.svg`, `-simbolo.svg` e `favicon.svg`.
-- **Área de proteção:** a altura da cruz em volta de todo o conjunto. Não distorcer, não aplicar sombra e não trocar as cores.
+- **Logo oficial:** `public/brand/perto-ponto-logo-original.jpg`, usada exatamente como foi entregue (sem alterar símbolo, cores, tipografia, proporções ou composição). Aparece na abertura animada, no cabeçalho, no rodapé, na tela de carregamento e no painel.
+- O componente `src/components/brand/Logo.tsx` só enquadra o arquivo original (recorte da área útil), sem redesenhá-lo.
 
 ## Cores
 
-Definidas como tokens em `src/styles/index.css` (Tailwind v4, `@theme`).
+Medidas no próprio arquivo da logo e definidas como tokens em `src/styles/index.css` (Tailwind v4, `@theme`).
 
 | Token | Hex | Uso |
 |---|---|---|
-| `navy-900` | `#0A1A33` | Marinho principal: rodapé, símbolo, botões primários |
-| `navy-800` | `#0F2547` | Texto principal |
-| `navy-600` | `#1D4580` | Links e ícones ativos |
-| `navy-400` | `#4A6A96` | Texto secundário (contraste AA sobre branco) |
-| `baby-400` | `#A9D2F5` | Azul-bebê principal: seleção, cruz do símbolo |
-| `baby-600` | `#4F95D6` | Anel de foco |
-| `baby-100` | `#EAF4FD` | Campos de busca e superfícies |
-| `baby-50` | `#F5FAFF` | Fundo geral |
-| `line` | `#D9E6F3` | Bordas e linhas de grade |
+| `navy-900` | `#032443` | Marinho da logo: botões principais, ícones, títulos |
+| `navy-800` | `#0A2D50` | Texto principal |
+| `navy-600` | `#23486F` | Links e ícones ativos |
+| `navy-400` | `#52698A` | Texto secundário (contraste AA sobre branco) |
+| `baby-50` a `baby-500` | `#F7F9FB` a `#8799B0` | Tons claros do próprio marinho da logo: fundos, campos, superfícies e bordas |
+| `gold-500` | `#D1A44F` | Dourado da logo: acento da marca (destaques, item selecionado, local escolhido no mapa) |
+| `gold-600` | `#9A7429` | Dourado escuro: texto pequeno em dourado e anel de foco (contraste AA) |
+| `gold-50` a `gold-300` | `#FCF8EF` a `#E2C385` | Fundos e bordas dos itens selecionados |
+| `gray-logo` | `#8F8F8F` | Cinza do traço divisor da logo |
+| `line` | `#DFE5EC` | Bordas e linhas de grade |
 | `danger` | `#B42318` | **Somente** erros de formulário e avisos de emergência (192) |
 
-Não há verde nem laranja na interface. Situações (validado, pendente, desatualizado) usam selos com **texto e ícone**, nunca cor sozinha.
+O vermelho também marca os pontos do corpo interativo (como na referência aprovada). Não há verde nem laranja na interface. Situações (validado, pendente, desatualizado) usam selos com **texto e ícone**, nunca cor sozinha.
 
 ## Tipografia
 
-DM Sans Variable (`@fontsource-variable/dm-sans`), servida pelo próprio site, sem Google Fonts.
+Fontes do sistema no estilo SF Pro: San Francisco em aparelhos Apple, Segoe UI no Windows, Roboto no Android. Nenhuma fonte é baixada ou distribuída.
 
 - Títulos: semibold com espaçamento levemente negativo.
 - Corpo: 15 a 16 px.
@@ -41,17 +38,21 @@ DM Sans Variable (`@fontsource-variable/dm-sans`), servida pelo próprio site, s
 ## Ícones
 
 - **Interface:** Lucide, com traço de 1,75 a 2.
-- **Áreas do corpo:** 24 ícones próprios (`src/components/anatomy/AnatomyIcon.tsx`) numa grade de 48×48, traço de 1,75 com pontas arredondadas e preenchimento suave que se intensifica quando o item está selecionado. A lista: tireoide, face, raio-x, cérebro, coluna e cérebro, ouvido, olho, nariz, dente, coração, estômago, pulmões, fígado, útero, bexiga, osso, pele, mente, criança, rins, articulações, mama, estetoscópio e família. Não há emojis.
+- **Especialidades:** os 26 ícones da referência aprovada pela direção criativa (09/12/2026), recortados da imagem enviada sem nenhum redesenho, em `src/assets/especialidades`. Cada arquivo guarda só a forma; a cor vem do texto, por isso os ícones aparecem no marinho da logo. Não há emojis.
 
-## Gráficos do painel
+## Explorador do corpo
 
-- Série única em `#2F78BE`.
-- Escala sequencial de uma única matiz: `#84B9E8 → #4F95D6 → #2F78BE → #1D4580 → #0A1A33`, usada no mapa coroplético e nos vazios assistenciais.
+Corpo e órgãos em 3D, renderizados a partir de modelos procedurais próprios (nenhuma imagem de terceiros), em tons claros do marinho; o coração é vermelho. Detalhes em [redesign/04-explorador-do-corpo.md](redesign/04-explorador-do-corpo.md).
+
+## Mapas e gráficos
+
+- Estabelecimentos no mapa: tons do marinho e do dourado da logo, por tipo; o local escolhido e a sua localização aparecem em dourado.
+- Gráficos do painel: série única no marinho; escala sequencial `#C7D0DC → #95A5B9 → #52698A → #23486F → #032443`.
 - Marcas finas, grade discreta, dica ao passar o mouse e, em cada gráfico, uma **tabela equivalente** acessível ("Ver tabela").
 
 ## Acessibilidade
 
-- Contraste AA no texto, foco visível (anel azul de 2 px) e alvos de toque de pelo menos 40 px.
+- Contraste AA no texto, foco visível (anel dourado escuro de 2 px) e alvos de toque de pelo menos 40 px.
 - Combobox com padrão ARIA (setas, Enter, Esc), diálogos com nome acessível e `role="status"` nas contagens.
 - Respeita `prefers-reduced-motion`.
 - Layout responsivo, do celular ao desktop.

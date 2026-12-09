@@ -53,7 +53,7 @@ interface Props {
 }
 
 export function RoMapSvg({
-  fillFor, titleFor, highlight, onSelect, points, className, label, showHighlightName, highlightStroke = '#0A1A33', borderStroke = '#ffffff',
+  fillFor, titleFor, highlight, onSelect, points, className, label, showHighlightName, highlightStroke = '#032443', borderStroke = '#ffffff',
 }: Props) {
   const [geo, setGeo] = useState<MunicipalityCollection | null>(null)
   useEffect(() => {
@@ -86,7 +86,7 @@ export function RoMapSvg({
       {hl ? <path d={hl.d} fill="none" stroke={highlightStroke} strokeWidth={2.2} strokeLinejoin="round" pointerEvents="none" /> : null}
       {hl && showHighlightName ? (
         <g pointerEvents="none" transform={`translate(${Math.min(Math.max(hl.top.x, 70), W - 70)} ${Math.max(hl.top.y - 10, 26)})`}>
-          <rect x={-(hl.name.length * 4.4 + 14)} y={-21} width={hl.name.length * 8.8 + 28} height={26} rx={13} fill="#ffffff" stroke="#d9e6f3" />
+          <rect x={-(hl.name.length * 4.4 + 14)} y={-21} width={hl.name.length * 8.8 + 28} height={26} rx={13} fill="#ffffff" stroke="#dfe5ec" />
           <text y={-3.5} textAnchor="middle" fontSize={14} fontWeight={600} fill={highlightStroke}>
             {hl.name}
           </text>
@@ -94,14 +94,14 @@ export function RoMapSvg({
       ) : null}
       {points?.map((pt) => {
         const [x, y] = proj.toXY(pt.lng, pt.lat)
-        return <circle key={pt.key} cx={x} cy={y} r={2.4} fill="#0A1A33" stroke="#fff" strokeWidth={0.8} />
+        return <circle key={pt.key} cx={x} cy={y} r={2.4} fill="#032443" stroke="#fff" strokeWidth={0.8} />
       })}
     </svg>
   )
 }
 
 /** Tons de azul para as 7 regiões de saúde (identidade 100% azul). */
-export const REGION_FILLS = ['#BFDDF7', '#93C3EC', '#D7EAFB', '#7DB6E8', '#AFD3F3', '#A3CBEF', '#CFE5F9']
+export const REGION_FILLS = ['#E1E7EE', '#EEDCB4', '#C7D0DC', '#F7EEDB', '#B0BFCF', '#E2C385', '#D5DDE6']
 
 export function regionFill(regionIds: number[], regionId: number): string {
   const i = regionIds.indexOf(regionId)

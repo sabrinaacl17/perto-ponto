@@ -10,11 +10,11 @@ import { RoMapSvg } from '@/components/map/RoMapSvg'
 import { formatNumber } from '@/lib/format'
 import { cn } from '@/lib/cn'
 
-export const SERIES = '#2F78BE'
-export const SERIES_ACTIVE = '#1D4580'
+export const SERIES = '#365A80'
+export const SERIES_ACTIVE = '#032443'
 /** Rampa sequencial validada (monótona, ΔL ≥ 0,06, extremo claro ≥ 2:1 sobre branco). */
-export const SEQ_RAMP = ['#84B9E8', '#4F95D6', '#2F78BE', '#1D4580', '#0A1A33']
-export const ZERO_FILL = '#E3EAF4'
+export const SEQ_RAMP = ['#C7D0DC', '#95A5B9', '#52698A', '#23486F', '#032443']
+export const ZERO_FILL = '#E5EAF0'
 
 export function StatTile({ label, value, hint, tone }: { label: string; value: number | string; hint?: string; tone?: 'attention' }) {
   return (
@@ -118,13 +118,13 @@ export function RankedBars({ data, unit, labelWidth = 170 }: { data: BarDatum[];
             dataKey="label"
             width={labelWidth}
             tickLine={false}
-            axisLine={{ stroke: '#D9E6F3' }}
-            tick={{ fill: '#14315E', fontSize: 12 }}
+            axisLine={{ stroke: '#DFE5EC' }}
+            tick={{ fill: '#15395E', fontSize: 12 }}
             interval={0}
           />
           <Tooltip cursor={{ fill: 'rgba(191,221,247,0.25)' }} content={<BarTip unit={unit} />} />
           <Bar dataKey="value" fill={SERIES} barSize={14} radius={[0, 4, 4, 0]} activeBar={{ fill: SERIES_ACTIVE }} isAnimationActive={false}>
-            <LabelList dataKey="value" position="right" offset={6} fill="#0F2547" fontSize={12} formatter={(v: unknown) => formatNumber(Number(v))} />
+            <LabelList dataKey="value" position="right" offset={6} fill="#0A2D50" fontSize={12} formatter={(v: unknown) => formatNumber(Number(v))} />
           </Bar>
         </BarChart>
       </ResponsiveContainer>

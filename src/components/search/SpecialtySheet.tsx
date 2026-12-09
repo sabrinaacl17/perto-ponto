@@ -1,4 +1,4 @@
-import { useMemo, type CSSProperties } from 'react'
+import { useMemo } from 'react'
 import { useNavigate } from 'react-router'
 import { ArrowRight, Info } from 'lucide-react'
 import { Sheet } from '@/components/ui/Sheet'
@@ -39,9 +39,9 @@ export function SpecialtySheet({ item, onClose }: { item: AnatomicalItem | null;
       onClose={onClose}
       title={
         item ? (
-          <span className="flex items-center gap-3" style={{ '--pp-icon-fill': 'rgb(169 210 245 / 0.95)' } as CSSProperties}>
-            <span className="grid size-12 place-items-center rounded-xl bg-baby-200/70 text-navy-800">
-              <AnatomyIcon name={item.icon_key} className="size-9" />
+          <span className="flex items-center gap-3">
+            <span className="grid size-14 place-items-center rounded-2xl bg-baby-100 text-navy-900">
+              <AnatomyIcon name={item.icon_key} className="size-10" />
             </span>
             {item.label}
           </span>

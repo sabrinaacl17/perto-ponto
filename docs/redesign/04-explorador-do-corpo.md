@@ -1,6 +1,6 @@
 # Etapa 6 — Explorador do corpo
 
-Seção opcional da página inicial: **"Não sabe qual especialidade procurar?"**, com o texto "Explore as regiões do corpo e descubra possibilidades de atendimento." e o botão **EXPLORAR O CORPO**. O código só é carregado quando a pessoa abre o explorador.
+Seção da página inicial: **"Não sabe qual especialidade procurar?"**, com o texto "Explore as regiões do corpo e descubra possibilidades de atendimento.". Sempre visível; o código é carregado sob demanda.
 
 ## Como funciona
 
@@ -28,9 +28,13 @@ Cada orientação tem: ID (OR-001…), região, situação, perguntas, critério
 - **Fonte pendente:** a [Linha de Cuidado de Dor Torácica](https://linhasdecuidado.saude.gov.br/portal/dor-toracica/) não respondeu em 09/12/2026 (o servidor encerra a conexão). Nada dela foi usado. Deve ser consultada antes da publicação.
 - **Validação profissional:** todas as orientações estão como **rascunho**, sem data de revisão nem validador. Elas aparecem só no modo de demonstração, com o selo "Em validação profissional". Fora da demonstração, uma orientação só é publicada depois de validada por profissional de saúde (`isPublishable`).
 
-## Desenho
+## Desenho (ajuste da revisão: como na referência)
 
-Corpo em vista frontal, próprio, com volume suave em azul-claro, branco e cinza, órgãos em traço fino e pontos vermelhos com pulso discreto (desligado com "reduzir movimento"). No celular, o corpo fica menor e o painel vem para a tela a cada passo.
+- Como na referência aprovada: corpo humano em 3D, cinza-azulado, de frente, com pontos vermelhos pulsando; ao lado, o painel das perguntas; embaixo, uma fileira de cartões com os órgãos em 3D (o coração em vermelho). O cartão escolhido fica branco, com a seta no canto.
+- O corpo e os órgãos são **imagens próprias**, renderizadas a partir de modelos procedurais (formas matemáticas suavizadas, sem nenhuma imagem ou modelo de terceiros) com `scripts/render/renderizar.mjs` e os shaders `scripts/render/corpo.frag` e `scripts/render/orgaos.frag`. Os arquivos finais (WebP com fundo transparente, cerca de 100 KB no total) ficam em `src/assets/explorer`.
+- Cartões: Coração, Pulmões, Cabeça e rosto (cérebro), Pescoço e garganta (tireoide e traqueia), Tórax (costelas), Abdômen e digestão (estômago), Rins e região lombar, Pelve e sistema urinário (bexiga), Articulações (mão), Pele e Joelhos.
+- Os cartões não mostram estado de saúde (como "Normal" na referência): o Perto Ponto não guarda dados clínicos. Mostram só "Explorar" ou "Selecionada".
+- O pulso dos pontos desliga com "reduzir movimento". No celular, o corpo fica menor e o painel vem para a tela a cada passo.
 
 ## Testes
 

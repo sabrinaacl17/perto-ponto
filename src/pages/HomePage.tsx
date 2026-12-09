@@ -192,8 +192,8 @@ export function HomePage() {
             <RoMapSvg
               className="mx-auto w-full max-w-[520px] drop-shadow-[0_24px_40px_rgb(29_69_128/0.12)]"
               label="Mapa de Rondônia com os limites dos 52 municípios. Toque num município para escolhê-lo."
-              fillFor={(id) => (id === place?.municipalityId ? '#bfddf7' : '#ffffff')}
-              borderStroke="#c9dcef"
+              fillFor={(id) => (id === place?.municipalityId ? '#eedcb4' : '#ffffff')}
+              borderStroke="#cbd5e0"
               highlight={place?.municipalityId ?? null}
               highlightStroke="#032443"
               showHighlightName
@@ -242,11 +242,11 @@ export function HomePage() {
                     aria-label={`${grid.label}: escolher o município`}
                     className={cn(
                       'group relative flex h-full w-full flex-col items-start gap-3 rounded-3xl border p-4 text-left sm:flex-row sm:items-center sm:gap-4 transition-[background,border,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-baby-400 hover:shadow-soft sm:p-5',
-                      featured ? 'border-baby-400 bg-gradient-to-br from-white to-baby-100/80' : 'border-line bg-white',
+                      featured ? 'border-gold-400 bg-gradient-to-br from-white to-gold-50' : 'border-line bg-white',
                     )}
                   >
-                    <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-white text-navy-800 ring-1 ring-line transition-colors group-hover:ring-baby-400 sm:size-16">
-                      <AnatomyIcon name={grid.icon_key} className="size-10 sm:size-12" />
+                    <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-baby-100 text-navy-900 transition-colors group-hover:bg-baby-200/70 sm:size-16">
+                      <AnatomyIcon name={grid.icon_key} className="size-10 sm:size-11" />
                     </span>
                     <span className="min-w-0">
                       <span className="block break-words text-[15px] font-semibold leading-tight text-navy-900 sm:text-[16px]">{grid.label}</span>
@@ -369,34 +369,25 @@ function Stat({ label, value, hint }: { label: string; value: number | undefined
   )
 }
 
-/** Explorador do corpo: opcional, abre só quando a pessoa pede (o código é carregado sob demanda). */
+/** Explorador do corpo: corpo 3D com pontos de toque, cartões das regiões e perguntas seguras (código carregado sob demanda). */
 function ExplorerSection() {
-  const [open, setOpen] = useState(false)
   return (
     <section id="explorar-o-corpo" className="scroll-mt-24">
-      <div className="overflow-hidden rounded-[32px] border border-baby-300 bg-gradient-to-br from-white via-baby-50 to-baby-100 p-6 sm:p-8">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="max-w-xl">
-            <h2 className="text-[24px] font-semibold tracking-[-0.02em] text-navy-900 sm:text-[28px]">Não sabe qual especialidade procurar?</h2>
-            <p className="mt-2 text-[15px] leading-relaxed text-navy-600">Explore as regiões do corpo e descubra possibilidades de atendimento.</p>
-          </div>
-          <button
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-expanded={open}
-            aria-controls="explorador-corpo"
-            className="inline-flex h-12 shrink-0 items-center gap-2 self-start rounded-2xl bg-navy-900 px-5 text-[13.5px] font-semibold tracking-[0.06em] text-white hover:bg-navy-800 sm:self-auto"
-          >
-            {open ? 'FECHAR O EXPLORADOR' : 'EXPLORAR O CORPO'} <ArrowRight className={cn('size-4 transition-transform', open && 'rotate-90')} aria-hidden />
-          </button>
-        </div>
-        {open ? (
+      <div className="relative overflow-hidden rounded-[32px] border border-white bg-[linear-gradient(135deg,#e3e9f0_0%,#eef2f6_45%,#f8fafc_100%)] p-5 shadow-soft sm:p-8 lg:p-10">
+        {/* linhas finas de fundo, como uma prancha técnica */}
+        <div className="pointer-events-none absolute inset-0 opacity-60 [background-image:linear-gradient(to_right,rgb(3_36_67/0.06)_1px,transparent_1px)] [background-size:25%_100%]" aria-hidden />
+        <div className="relative">
+          <p className="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-gold-600">
+            <span className="size-1.5 rounded-full bg-gold-500" aria-hidden /> Explorar o corpo
+          </p>
+          <h2 className="mt-2 max-w-xl text-[26px] font-semibold leading-tight tracking-[-0.02em] text-navy-900 sm:text-[32px]">Não sabe qual especialidade procurar?</h2>
+          <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-navy-500">Explore as regiões do corpo e descubra possibilidades de atendimento.</p>
           <div id="explorador-corpo" className="mt-8">
-            <Suspense fallback={<p className="py-16 text-center text-sm text-navy-400">Carregando o explorador…</p>}>
+            <Suspense fallback={<p className="py-24 text-center text-sm text-navy-400">Carregando o explorador…</p>}>
               <BodyExplorer />
             </Suspense>
           </div>
-        ) : null}
+        </div>
       </div>
     </section>
   )

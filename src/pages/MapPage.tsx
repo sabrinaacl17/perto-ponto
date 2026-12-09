@@ -264,7 +264,7 @@ export function MapPage() {
               onClick={() => setSelected({ kind: 'prof', item: p, presence: pr })}
             />
           ))}
-          {route.state === 'ok' && route.data ? <Polyline positions={route.data.geometry} pathOptions={{ color: '#1D4580', weight: 4, opacity: 0.85 }} /> : null}
+          {route.state === 'ok' && route.data ? <Polyline positions={route.data.geometry} pathOptions={{ color: '#032443', weight: 4, opacity: 0.85 }} /> : null}
           {place ? <OriginMarker lat={place.lat} lng={place.lng} label={place.label} /> : null}
         </BaseMap>
       </div>

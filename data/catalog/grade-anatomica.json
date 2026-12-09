@@ -37,7 +37,7 @@
   },
   {
     "slug": "otologia",
-    "label": "Otologia",
+    "label": "Otorrinolaringologia",
     "icon_key": "ouvido",
     "body_area": "Ouvido",
     "description": "Cuida da audição e do equilíbrio: ouvido externo, médio e interno.",
@@ -182,7 +182,7 @@
   },
   {
     "slug": "ginecologia",
-    "label": "Ginecologia",
+    "label": "Ginecologia e obstetrícia",
     "icon_key": "utero",
     "body_area": "Saúde da mulher",
     "description": "Cuida do sistema reprodutor feminino e acompanha a gestação (obstetrícia).",
@@ -194,7 +194,7 @@
   },
   {
     "slug": "ortopedia",
-    "label": "Ortopedia",
+    "label": "Ortopedia e traumatologia",
     "icon_key": "osso",
     "body_area": "Ossos e articulações",
     "description": "Cuida de ossos, articulações, músculos, tendões e ligamentos.",
@@ -292,7 +292,7 @@
   },
   {
     "slug": "medicina-de-familia",
-    "label": "Medicina de família",
+    "label": "Medicina da Família e Comunidade",
     "icon_key": "familia",
     "body_area": "Pessoas, famílias e comunidade",
     "description": "Cuidado contínuo de pessoas e famílias de todas as idades, no contexto da comunidade.",
