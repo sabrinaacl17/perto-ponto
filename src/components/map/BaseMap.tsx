@@ -6,6 +6,7 @@ import { loadRoGeo, type MunicipalityCollection } from '@/lib/ro-geo'
 import { OFFLINE } from '@/lib/external'
 import { RO_BOUNDS } from '@/lib/geo'
 import { cn } from '@/lib/cn'
+import { MAP_BORDER, MAP_GREEN, MAP_GREEN_DARK, MAP_YELLOW } from './colors'
 
 export const RO_LEAFLET_BOUNDS: LatLngBoundsExpression = [
   [RO_BOUNDS.south, RO_BOUNDS.west],
@@ -31,13 +32,18 @@ function Boundaries({ highlight, styleFor }: { highlight?: number | null; styleF
         const id = (f?.properties as { id: number }).id
         const regionId = (f?.properties as { region_id: number }).region_id
         const base: PathOptions = {
-          color: '#032443',
-          weight: id === highlight ? 2.4 : 0.7,
-          opacity: id === highlight ? 0.9 : 0.45,
-          fillColor: '#EEDCB4',
-          fillOpacity: id === highlight ? 0.22 : OFFLINE ? 0.18 : 0.04,
+          color: id === highlight ? MAP_GREEN_DARK : MAP_BORDER,
+          weight: id === highlight ? 2.4 : 1,
+          opacity: id === highlight ? 1 : 0.9,
+          fillColor: id === highlight ? MAP_YELLOW : MAP_GREEN,
+          fillOpacity: id === highlight ? 0.75 : OFFLINE ? 0.7 : 0.38,
         }
-        return styleFor ? { ...base, ...styleFor(id, regionId) } : base
+        return styleFor && id !== highlight ? { ...base, ...styleFor(id, regionId) } : base
+      }}
+      onEachFeature={(f, layer) => {
+        // nome do município escolhido, escrito sobre ele
+        const props = f.properties as { id: number; name: string }
+        if (props.id === highlight) layer.bindTooltip(props.name, { permanent: true, direction: 'center', className: 'pp-map-label' })
       }}
     />
   )

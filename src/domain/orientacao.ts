@@ -193,25 +193,27 @@ export interface BodyPoint {
   id: string
   label: string
   regions: RegionId[]
-  /** Posição sobre a imagem do corpo, em % da largura (x) e da altura (y). */
-  x: number
-  y: number
+  /**
+   * Ponto vermelho da imagem do corpo (a da referência aprovada), em % da largura (x) e da altura (y)
+   * do recorte. As regiões sem ponto na imagem são escolhidas pelos cartões.
+   */
+  spot?: { x: number; y: number }
   /** Ilustração 3D do cartão (src/assets/explorer). */
   organ: string
 }
 
 export const BODY_POINTS: BodyPoint[] = [
-  { id: 'coracao', label: 'Coração', regions: ['coracao'], x: 56.7, y: 28.5, organ: 'coracao' },
-  { id: 'pulmoes', label: 'Pulmões', regions: ['pulmoes'], x: 38.9, y: 28.5, organ: 'pulmoes' },
-  { id: 'cabeca-rosto', label: 'Cabeça e rosto', regions: ['cabeca', 'olhos', 'ouvidos', 'nariz', 'boca'], x: 50, y: 7, organ: 'cerebro' },
-  { id: 'pescoco-garganta', label: 'Pescoço e garganta', regions: ['garganta', 'pescoco'], x: 50, y: 16.1, organ: 'tireoide' },
-  { id: 'torax', label: 'Tórax', regions: ['torax'], x: 50, y: 20.4, organ: 'torax' },
-  { id: 'abdome', label: 'Abdômen e digestão', regions: ['abdome', 'digestivo'], x: 50, y: 36.6, organ: 'estomago' },
-  { id: 'rins-lombar', label: 'Rins e região lombar', regions: ['rins', 'lombar'], x: 62.2, y: 39.3, organ: 'rins' },
-  { id: 'pelve', label: 'Pelve e sistema urinário', regions: ['pelve', 'urinario'], x: 50, y: 47.3, organ: 'bexiga' },
-  { id: 'articulacoes', label: 'Articulações', regions: ['articulacoes'], x: 22.8, y: 35.5, organ: 'mao' },
-  { id: 'pele', label: 'Pele', regions: ['pele'], x: 79.4, y: 44.6, organ: 'pele' },
-  { id: 'joelhos', label: 'Joelhos', regions: ['joelhos'], x: 40, y: 71, organ: 'joelho' },
+  { id: 'coracao', label: 'Coração', regions: ['coracao'], spot: { x: 59, y: 30.9 }, organ: 'coracao' },
+  { id: 'pulmoes', label: 'Pulmões', regions: ['pulmoes'], organ: 'pulmoes' },
+  { id: 'cabeca-rosto', label: 'Cabeça e rosto', regions: ['cabeca', 'olhos', 'ouvidos', 'nariz', 'boca'], spot: { x: 55.3, y: 7.8 }, organ: 'cerebro' },
+  { id: 'abdome', label: 'Abdômen e digestão', regions: ['abdome', 'digestivo'], spot: { x: 40, y: 42.8 }, organ: 'estomago' },
+  { id: 'articulacoes', label: 'Articulações', regions: ['articulacoes'], spot: { x: 19, y: 40.1 }, organ: 'mao' },
+  { id: 'pele', label: 'Pele', regions: ['pele'], spot: { x: 81, y: 50.7 }, organ: 'pele' },
+  { id: 'joelhos', label: 'Joelhos', regions: ['joelhos'], spot: { x: 35.1, y: 70.7 }, organ: 'joelho' },
+  { id: 'pescoco-garganta', label: 'Pescoço e garganta', regions: ['garganta', 'pescoco'], organ: 'tireoide' },
+  { id: 'torax', label: 'Tórax', regions: ['torax'], organ: 'torax' },
+  { id: 'rins-lombar', label: 'Rins e região lombar', regions: ['rins', 'lombar'], organ: 'rins' },
+  { id: 'pelve', label: 'Pelve e sistema urinário', regions: ['pelve', 'urinario'], organ: 'bexiga' },
 ]
 
 // ---------------------------------------------------------------------------

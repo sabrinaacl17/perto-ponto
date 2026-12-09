@@ -180,3 +180,19 @@
   70% { transform: scale(3.2); opacity: 0; }
   100% { transform: scale(3.2); opacity: 0; }
 }
+
+/* Nome do município escolhido nos mapas (verde e amarelo) */
+.leaflet-tooltip.pp-map-label {
+  background: #fff;
+  border: 1.2px solid #0b5e2e;
+  border-radius: 9999px;
+  padding: 3px 10px;
+  color: #0b5e2e;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgb(3 36 67 / 0.18);
+}
+.leaflet-tooltip.pp-map-label::before {
+  display: none;
+}

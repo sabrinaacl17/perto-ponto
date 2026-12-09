@@ -1,6 +1,5 @@
 // Renderiza um shader de modelo procedural (SDF) num PNG ou WebP com fundo transparente.
 // Uso: node scripts/render/renderizar.mjs <shader.frag> <saida.webp> <largura> <altura> "<x0,y0,x1,y1>" [cena]
-// Corpo: node scripts/render/renderizar.mjs scripts/render/corpo.frag src/assets/explorer/corpo.webp 900 1860 "-0.45,-0.03,0.45,1.83"
 // Órgãos (cena 0 a 11): ... scripts/render/orgaos.frag src/assets/explorer/<nome>.webp 360 360 "-0.5,-0.5,0.5,0.5" <cena>
 import { chromium } from 'playwright'
 import fs from 'node:fs'

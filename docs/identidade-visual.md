@@ -18,14 +18,14 @@ Medidas no próprio arquivo da logo e definidas como tokens em `src/styles/index
 | `navy-600` | `#23486F` | Links e ícones ativos |
 | `navy-400` | `#52698A` | Texto secundário (contraste AA sobre branco) |
 | `baby-50` a `baby-500` | `#F7F9FB` a `#8799B0` | Tons claros do próprio marinho da logo: fundos, campos, superfícies e bordas |
-| `gold-500` | `#D1A44F` | Dourado da logo: acento da marca (destaques, item selecionado, local escolhido no mapa) |
+| `gold-500` | `#D1A44F` | Dourado da logo: acento da marca (destaques e item selecionado) |
 | `gold-600` | `#9A7429` | Dourado escuro: texto pequeno em dourado e anel de foco (contraste AA) |
 | `gold-50` a `gold-300` | `#FCF8EF` a `#E2C385` | Fundos e bordas dos itens selecionados |
 | `gray-logo` | `#8F8F8F` | Cinza do traço divisor da logo |
 | `line` | `#DFE5EC` | Bordas e linhas de grade |
 | `danger` | `#B42318` | **Somente** erros de formulário e avisos de emergência (192) |
 
-O vermelho também marca os pontos do corpo interativo (como na referência aprovada). Não há verde nem laranja na interface. Situações (validado, pendente, desatualizado) usam selos com **texto e ícone**, nunca cor sozinha.
+O vermelho também marca os pontos do corpo interativo (como na referência aprovada). Fora dos mapas, não há verde nem laranja na interface. Situações (validado, pendente, desatualizado) usam selos com **texto e ícone**, nunca cor sozinha.
 
 ## Tipografia
 
@@ -42,11 +42,12 @@ Fontes do sistema no estilo SF Pro: San Francisco em aparelhos Apple, Segoe UI n
 
 ## Explorador do corpo
 
-Corpo e órgãos em 3D, renderizados a partir de modelos procedurais próprios (nenhuma imagem de terceiros), em tons claros do marinho; o coração é vermelho. Detalhes em [redesign/04-explorador-do-corpo.md](redesign/04-explorador-do-corpo.md).
+O corpo 3D é a imagem da referência aprovada, sem alterações (licença de uso a confirmar antes da publicação). Os órgãos dos cartões são renderizações 3D próprias, com o coração em vermelho. Detalhes em [redesign/04-explorador-do-corpo.md](redesign/04-explorador-do-corpo.md).
 
 ## Mapas e gráficos
 
-- Estabelecimentos no mapa: tons do marinho e do dourado da logo, por tipo; o local escolhido e a sua localização aparecem em dourado.
+- **Mapas (pedido da direção criativa):** todos os municípios em verde (`#009C3B`), com divisas brancas; o município escolhido fica em amarelo (`#FFDF00`), com contorno verde-escuro (`#0B5E2E`) e o nome escrito sobre ele. Vale para o mapa da página inicial, a prévia do mapa, o mapa da busca e o mapa interativo. A opção "Regiões de saúde" usa 7 tons de verde. Cores em `src/components/map/colors.ts`.
+- Estabelecimentos no mapa: tons do marinho e do dourado da logo, por tipo; a sua localização aparece em dourado.
 - Gráficos do painel: série única no marinho; escala sequencial `#C7D0DC → #95A5B9 → #52698A → #23486F → #032443`.
 - Marcas finas, grade discreta, dica ao passar o mouse e, em cada gráfico, uma **tabela equivalente** acessível ("Ver tabela").
 

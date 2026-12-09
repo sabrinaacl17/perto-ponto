@@ -28,13 +28,18 @@ Cada orientação tem: ID (OR-001…), região, situação, perguntas, critério
 - **Fonte pendente:** a [Linha de Cuidado de Dor Torácica](https://linhasdecuidado.saude.gov.br/portal/dor-toracica/) não respondeu em 09/12/2026 (o servidor encerra a conexão). Nada dela foi usado. Deve ser consultada antes da publicação.
 - **Validação profissional:** todas as orientações estão como **rascunho**, sem data de revisão nem validador. Elas aparecem só no modo de demonstração, com o selo "Em validação profissional". Fora da demonstração, uma orientação só é publicada depois de validada por profissional de saúde (`isPublishable`).
 
-## Desenho (ajuste da revisão: como na referência)
+## Desenho (segunda revisão: o corpo da referência, sem alterações)
 
-- Como na referência aprovada: corpo humano em 3D, cinza-azulado, de frente, com pontos vermelhos pulsando; ao lado, o painel das perguntas; embaixo, uma fileira de cartões com os órgãos em 3D (o coração em vermelho). O cartão escolhido fica branco, com a seta no canto.
-- O corpo e os órgãos são **imagens próprias**, renderizadas a partir de modelos procedurais (formas matemáticas suavizadas, sem nenhuma imagem ou modelo de terceiros) com `scripts/render/renderizar.mjs` e os shaders `scripts/render/corpo.frag` e `scripts/render/orgaos.frag`. Os arquivos finais (WebP com fundo transparente, cerca de 100 KB no total) ficam em `src/assets/explorer`.
-- Cartões: Coração, Pulmões, Cabeça e rosto (cérebro), Pescoço e garganta (tireoide e traqueia), Tórax (costelas), Abdômen e digestão (estômago), Rins e região lombar, Pelve e sistema urinário (bexiga), Articulações (mão), Pele e Joelhos.
-- Os cartões não mostram estado de saúde (como "Normal" na referência): o Perto Ponto não guarda dados clínicos. Mostram só "Explorar" ou "Selecionada".
-- O pulso dos pontos desliga com "reduzir movimento". No celular, o corpo fica menor e o painel vem para a tela a cada passo.
+- **Corpo:** é a própria imagem do corpo 3D da referência enviada pela direção criativa (09/12/2026), recortada **sem nenhuma alteração** no corpo, com `scripts/render/recortar-corpo.mjs`. Arquivo: `src/assets/explorer/corpo-referencia.webp` (385 × 760 px, cerca de 19 KB).
+- **Como no modelo:** o corpo à esquerda, com os pontos vermelhos da própria imagem; o primeiro cartão (branco, com a seta no canto) fica exatamente no lugar do cartão "Heart" do modelo, sobre a perna direita, e os demais cartões seguem em fila à direita, em vidro fosco, correndo por baixo dele. No computador, o painel das perguntas ocupa o espaço à direita do corpo, acima dos cartões (onde o modelo tem o título).
+- **Área coberta pelo cartão:** na imagem de referência, o cartão "Heart" cobre parte da perna direita. Essa área foi preenchida com a cor do fundo da própria imagem e fica sempre sob o primeiro cartão, como no modelo.
+- **Pontos de toque:** ficam sobre os 6 pontos vermelhos da imagem. Cabeça → Cabeça e rosto; peito → Coração; abdômen → Abdômen e digestão; cotovelo → Articulações; punho → Pele; joelho → Joelhos. As demais regiões (Pulmões, Pescoço e garganta, Tórax, Rins e região lombar, Pelve e sistema urinário) são escolhidas pelos cartões.
+- **Cartão em destaque:** mostra a região escolhida; antes da escolha, o Coração (como no modelo).
+- **Órgãos dos cartões:** ilustrações 3D próprias, renderizadas de modelos procedurais (`scripts/render/orgaos.frag`), com o coração em vermelho.
+- **Fundo da seção:** os tons cinza-azulados do fundo da referência, com bordas suaves no recorte para o corpo se fundir ao fundo.
+- Os cartões não mostram estado de saúde (como "Normal" no modelo): o Perto Ponto não guarda dados clínicos. Mostram só "Explorar" ou "Selecionada".
+
+> **Licença pendente.** A imagem do corpo vem de uma peça de design de terceiros usada como referência. Antes de publicar o site, é preciso confirmar a licença de uso (ou a autorização do autor) ou trocar a imagem. O recorte e o script ficam isolados (`corpo-referencia.webp`) para facilitar a troca.
 
 ## Testes
 

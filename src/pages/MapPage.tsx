@@ -133,7 +133,7 @@ export function MapPage() {
   }
 
   const regionIds = useMemo(() => ref.regions.map((r) => r.id), [ref])
-  const styleFor = byRegion ? (_id: number, regionId: number) => ({ fillColor: regionFill(regionIds, regionId), fillOpacity: 0.55 }) : undefined
+  const styleFor = byRegion ? (_id: number, regionId: number) => ({ fillColor: regionFill(regionIds, regionId), fillOpacity: 0.6 }) : undefined
 
   return (
     <div className="flex min-h-0 flex-1 flex-col-reverse lg:flex-row">

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { loadRoGeo, type MunicipalityCollection } from '@/lib/ro-geo'
 import type { Geometry } from '@/lib/geo'
+import { MAP_BORDER, MAP_GREEN_DARK, REGION_GREENS } from './colors'
 
 const W = 600
 const PAD = 8
@@ -53,7 +54,7 @@ interface Props {
 }
 
 export function RoMapSvg({
-  fillFor, titleFor, highlight, onSelect, points, className, label, showHighlightName, highlightStroke = '#032443', borderStroke = '#ffffff',
+  fillFor, titleFor, highlight, onSelect, points, className, label, showHighlightName, highlightStroke = MAP_GREEN_DARK, borderStroke = MAP_BORDER,
 }: Props) {
   const [geo, setGeo] = useState<MunicipalityCollection | null>(null)
   useEffect(() => {
@@ -86,7 +87,7 @@ export function RoMapSvg({
       {hl ? <path d={hl.d} fill="none" stroke={highlightStroke} strokeWidth={2.2} strokeLinejoin="round" pointerEvents="none" /> : null}
       {hl && showHighlightName ? (
         <g pointerEvents="none" transform={`translate(${Math.min(Math.max(hl.top.x, 70), W - 70)} ${Math.max(hl.top.y - 10, 26)})`}>
-          <rect x={-(hl.name.length * 4.4 + 14)} y={-21} width={hl.name.length * 8.8 + 28} height={26} rx={13} fill="#ffffff" stroke="#dfe5ec" />
+          <rect x={-(hl.name.length * 4.4 + 14)} y={-21} width={hl.name.length * 8.8 + 28} height={26} rx={13} fill="#ffffff" stroke={highlightStroke} strokeWidth={1.2} />
           <text y={-3.5} textAnchor="middle" fontSize={14} fontWeight={600} fill={highlightStroke}>
             {hl.name}
           </text>
@@ -100,8 +101,8 @@ export function RoMapSvg({
   )
 }
 
-/** Tons de azul para as 7 regiões de saúde (identidade 100% azul). */
-export const REGION_FILLS = ['#E1E7EE', '#EEDCB4', '#C7D0DC', '#F7EEDB', '#B0BFCF', '#E2C385', '#D5DDE6']
+/** Tons de verde para as 7 regiões de saúde. */
+export const REGION_FILLS = REGION_GREENS
 
 export function regionFill(regionIds: number[], regionId: number): string {
   const i = regionIds.indexOf(regionId)

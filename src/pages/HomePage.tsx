@@ -6,7 +6,8 @@ import { SpecialtyGrid } from '@/components/search/SpecialtyGrid'
 import { SpecialtySheet } from '@/components/search/SpecialtySheet'
 import { WhatSearch } from '@/components/search/WhatSearch'
 import { AnatomyIcon } from '@/components/anatomy/AnatomyIcon'
-import { RoMapSvg, regionFill } from '@/components/map/RoMapSvg'
+import { RoMapSvg } from '@/components/map/RoMapSvg'
+import { MAP_GREEN, MAP_YELLOW } from '@/components/map/colors'
 import { AdSlot, CampaignCard } from '@/components/commerce/CampaignCard'
 import { Section } from '@/components/ui/Feedback'
 import { useReferenceData } from '@/data/context'
@@ -62,7 +63,6 @@ export function HomePage() {
   const stats = usePublicStats()
   const campaigns = useCampaigns()
   const ads = useAds('home_destaque')
-  const regionIds = ref.regions.map((r) => r.id)
 
   const popular = useMemo(
     () =>
@@ -192,10 +192,8 @@ export function HomePage() {
             <RoMapSvg
               className="mx-auto w-full max-w-[520px] drop-shadow-[0_24px_40px_rgb(29_69_128/0.12)]"
               label="Mapa de Rondônia com os limites dos 52 municípios. Toque num município para escolhê-lo."
-              fillFor={(id) => (id === place?.municipalityId ? '#eedcb4' : '#ffffff')}
-              borderStroke="#cbd5e0"
+              fillFor={(id) => (id === place?.municipalityId ? MAP_YELLOW : MAP_GREEN)}
               highlight={place?.municipalityId ?? null}
-              highlightStroke="#032443"
               showHighlightName
               onSelect={(id) => {
                 const p = municipalityPlace(ref, id)
@@ -293,9 +291,10 @@ export function HomePage() {
             <Link to="/mapa" className="group relative block bg-baby-50 p-6" aria-label="Abrir o mapa interativo">
               <RoMapSvg
                 className="mx-auto w-full max-w-md transition-transform duration-300 group-hover:scale-[1.01]"
-                label="Mapa de Rondônia com os 52 municípios coloridos por região de saúde"
-                fillFor={(_, r) => regionFill(regionIds, r)}
+                label="Mapa de Rondônia com os 52 municípios"
+                fillFor={(id) => (id === place?.municipalityId ? MAP_YELLOW : MAP_GREEN)}
                 highlight={place?.municipalityId ?? null}
+                showHighlightName
               />
               <span className="absolute bottom-4 right-4 inline-flex items-center gap-1.5 rounded-full bg-navy-900 px-3.5 py-2 text-[13px] font-medium text-white shadow-soft">
                 Abrir mapa <ArrowRight className="size-3.5" />
@@ -373,7 +372,7 @@ function Stat({ label, value, hint }: { label: string; value: number | undefined
 function ExplorerSection() {
   return (
     <section id="explorar-o-corpo" className="scroll-mt-24">
-      <div className="relative overflow-hidden rounded-[32px] border border-white bg-[linear-gradient(135deg,#e3e9f0_0%,#eef2f6_45%,#f8fafc_100%)] p-5 shadow-soft sm:p-8 lg:p-10">
+      <div className="relative overflow-hidden rounded-[32px] border border-white bg-[linear-gradient(90deg,#bdc8d0_0%,#cdd6dd_22%,#dfe6ea_42%,#eaeff3_65%,#f3f6f9_100%)] p-5 shadow-soft sm:p-8 lg:p-10">
         {/* linhas finas de fundo, como uma prancha técnica */}
         <div className="pointer-events-none absolute inset-0 opacity-60 [background-image:linear-gradient(to_right,rgb(3_36_67/0.06)_1px,transparent_1px)] [background-size:25%_100%]" aria-hidden />
         <div className="relative">
