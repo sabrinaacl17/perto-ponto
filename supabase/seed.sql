@@ -1,4 +1,4 @@
--- Perto Ponto — carga inicial gerada por scripts/data/build-seed.mjs em 2026-12-09T03:07:05.361Z
+-- Perto Ponto — carga inicial gerada por scripts/data/build-seed.mjs em 2026-12-09T21:15:10.160Z
 -- Fontes: IBGE (API de Localidades, Malhas e Agregados — Censo 2022), DATASUS (Base Territorial,
 -- jun/2026), CNES (API de Dados Abertos do Ministério da Saúde, 2026-12-08),
 -- OpenStreetMap (coordenadas de sedes distritais, ODbL) e CFM (Res. 2.472/2026).
@@ -299,42 +299,34 @@ insert into specialties (slug, name, kind, council, description, how_it_works, s
 on conflict (slug) do nothing;
 
 insert into anatomical_regions (slug, label, icon_key, body_area, description, how_it_works, note, sort_order) values
-  ('endocrinologia', 'Endocrinologia', 'tireoide', 'Glândulas e hormônios', 'Cuida das glândulas que produzem hormônios — como tireoide, hipófise, suprarrenais e pâncreas — e do metabolismo.', 'Avalia e acompanha condições como diabetes, alterações da tireoide, obesidade, osteoporose e distúrbios hormonais, com consulta, exames laboratoriais e de imagem e acompanhamento de longo prazo.', null, 1),
-  ('cirurgia-plastica-facial', 'Cirurgia plástica facial', 'face', 'Face', 'Procedimentos cirúrgicos reparadores e estéticos da face, como correções após traumas, tumores ou malformações e cirurgias de pálpebras, nariz e orelhas.', 'Consulta de avaliação, planejamento cirúrgico, procedimento em ambiente hospitalar ou ambulatorial e acompanhamento pós-operatório.', 'No Brasil, a especialidade médica reconhecida é a Cirurgia Plástica; a face é uma das suas áreas de foco.', 2),
-  ('radiologia', 'Radiologia', 'raio-x', 'Exames de imagem', 'Realiza e interpreta exames de imagem, como raio-X, ultrassonografia, tomografia, ressonância magnética e mamografia.', 'Os exames costumam ser solicitados por outro profissional. O radiologista executa ou supervisiona o exame e emite o laudo; alguns procedimentos guiados por imagem também são feitos pela especialidade.', 'Nome completo da especialidade: Radiologia e Diagnóstico por Imagem.', 3),
-  ('neurologia', 'Neurologia', 'cerebro', 'Cérebro e nervos', 'Diagnostica e trata doenças do cérebro, da medula espinhal, dos nervos e dos músculos.', 'Acompanha condições como enxaqueca, epilepsia, AVC, doença de Parkinson, demências e neuropatias, com exame neurológico, exames complementares e tratamento clínico (sem cirurgia).', null, 4),
-  ('neurocirurgia', 'Neurocirurgia', 'coluna-cerebro', 'Cérebro e coluna', 'Tratamento cirúrgico de doenças do cérebro, da coluna vertebral, da medula e dos nervos periféricos.', 'Avalia casos como tumores, hérnias de disco com indicação cirúrgica, traumas cranianos e aneurismas; realiza a cirurgia e acompanha o pós-operatório, muitas vezes junto à Neurologia.', null, 5),
-  ('otologia', 'Otologia', 'ouvido', 'Ouvido', 'Cuida da audição e do equilíbrio: ouvido externo, médio e interno.', 'Avalia perda auditiva, zumbido, otites, tontura e vertigem, com exame clínico e exames como a audiometria; pode indicar tratamento clínico ou cirúrgico.', 'Otologia é a área da Otorrinolaringologia dedicada ao ouvido. O especialista registrado no CRM é o otorrinolaringologista.', 6),
-  ('oftalmologia', 'Oftalmologia', 'olho', 'Olhos', 'Cuida da saúde dos olhos e da visão.', 'Faz exames de acuidade visual e de fundo de olho, prescreve óculos e lentes e trata ou opera condições como catarata, glaucoma, doenças da retina e estrabismo.', null, 7),
-  ('rinologia', 'Rinologia', 'nariz', 'Nariz e seios da face', 'Cuida do nariz e dos seios da face.', 'Avalia obstrução nasal, rinites, sinusites, desvio de septo e alterações do olfato, com exame clínico e endoscopia nasal; pode indicar tratamento clínico ou cirúrgico.', 'Rinologia é a área da Otorrinolaringologia dedicada ao nariz. O especialista registrado no CRM é o otorrinolaringologista.', 8),
-  ('odontologia', 'Odontologia', 'dente', 'Boca e dentes', 'Cuida da saúde dos dentes, das gengivas, da boca e das estruturas da face ligadas à mastigação.', 'Prevenção, limpeza, restaurações, tratamento de canal, próteses, ortodontia e cirurgias bucais, conforme a especialidade odontológica de cada profissional.', 'A Odontologia é uma profissão da saúde com conselho próprio (CRO); não é uma especialidade médica.', 9),
-  ('cardiologia', 'Cardiologia', 'coracao', 'Coração e vasos', 'Cuida do coração e dos vasos sanguíneos.', 'Avalia e acompanha hipertensão, arritmias, insuficiência cardíaca e doença coronariana, com exames como eletrocardiograma, ecocardiograma e teste ergométrico.', null, 10),
+  ('dermatologia', 'Dermatologia', 'pele', 'Pele, cabelo e unhas', 'Cuida da pele, do cabelo e das unhas.', 'Avalia manchas, pintas, acne, alergias de pele, infecções e queda de cabelo; faz prevenção e diagnóstico do câncer de pele e procedimentos dermatológicos.', null, 1),
+  ('neurologia', 'Neurologia', 'cerebro', 'Cérebro e nervos', 'Diagnostica e trata doenças do cérebro, da medula espinhal, dos nervos e dos músculos.', 'Acompanha condições como enxaqueca, epilepsia, AVC, doença de Parkinson, demências e neuropatias, com exame neurológico, exames complementares e tratamento clínico (sem cirurgia).', null, 2),
+  ('oftalmologia', 'Oftalmologia', 'olho', 'Olhos', 'Cuida da saúde dos olhos e da visão.', 'Faz exames de acuidade visual e de fundo de olho, prescreve óculos e lentes e trata ou opera condições como catarata, glaucoma, doenças da retina e estrabismo.', null, 3),
+  ('otologia', 'Otologia', 'ouvido', 'Ouvido', 'Cuida da audição e do equilíbrio: ouvido externo, médio e interno.', 'Avalia perda auditiva, zumbido, otites, tontura e vertigem, com exame clínico e exames como a audiometria; pode indicar tratamento clínico ou cirúrgico.', 'Otologia é a área da Otorrinolaringologia dedicada ao ouvido. O especialista registrado no CRM é o otorrinolaringologista.', 4),
+  ('rinologia', 'Rinologia', 'nariz', 'Nariz e seios da face', 'Cuida do nariz e dos seios da face.', 'Avalia obstrução nasal, rinites, sinusites, desvio de septo e alterações do olfato, com exame clínico e endoscopia nasal; pode indicar tratamento clínico ou cirúrgico.', 'Rinologia é a área da Otorrinolaringologia dedicada ao nariz. O especialista registrado no CRM é o otorrinolaringologista.', 5),
+  ('odontologia', 'Odontologia', 'dente', 'Boca e dentes', 'Cuida da saúde dos dentes, das gengivas, da boca e das estruturas da face ligadas à mastigação.', 'Prevenção, limpeza, restaurações, tratamento de canal, próteses, ortodontia e cirurgias bucais, conforme a especialidade odontológica de cada profissional.', 'A Odontologia é uma profissão da saúde com conselho próprio (CRO); não é uma especialidade médica.', 6),
+  ('endocrinologia', 'Endocrinologia', 'tireoide', 'Glândulas e hormônios', 'Cuida das glândulas que produzem hormônios — como tireoide, hipófise, suprarrenais e pâncreas — e do metabolismo.', 'Avalia e acompanha condições como diabetes, alterações da tireoide, obesidade, osteoporose e distúrbios hormonais, com consulta, exames laboratoriais e de imagem e acompanhamento de longo prazo.', null, 7),
+  ('cardiologia', 'Cardiologia', 'coracao', 'Coração e vasos', 'Cuida do coração e dos vasos sanguíneos.', 'Avalia e acompanha hipertensão, arritmias, insuficiência cardíaca e doença coronariana, com exames como eletrocardiograma, ecocardiograma e teste ergométrico.', null, 8),
+  ('pneumologia', 'Pneumologia', 'pulmoes', 'Pulmões', 'Cuida dos pulmões e das vias respiratórias.', 'Acompanha asma, DPOC, pneumonias, tuberculose e distúrbios respiratórios do sono, com exames como espirometria e imagem do tórax.', null, 9),
+  ('mastologia', 'Mastologia', 'mama', 'Mamas', 'Cuida da saúde das mamas.', 'Faz rastreamento e diagnóstico de alterações mamárias, acompanha nódulos e realiza o tratamento cirúrgico do câncer de mama, junto a outras especialidades.', null, 10),
   ('gastroenterologia', 'Gastroenterologia', 'estomago', 'Aparelho digestivo', 'Cuida do aparelho digestivo: esôfago, estômago, intestinos, fígado, vesícula e pâncreas.', 'Trata refluxo, gastrite, alterações intestinais e doenças inflamatórias, com consulta e exames como endoscopia e colonoscopia, quando indicados.', null, 11),
-  ('pneumologia', 'Pneumologia', 'pulmoes', 'Pulmões', 'Cuida dos pulmões e das vias respiratórias.', 'Acompanha asma, DPOC, pneumonias, tuberculose e distúrbios respiratórios do sono, com exames como espirometria e imagem do tórax.', null, 12),
-  ('hepatologia', 'Hepatologia', 'figado', 'Fígado e vias biliares', 'Dedica-se ao fígado, à vesícula e às vias biliares.', 'Acompanha hepatites, esteatose (gordura no fígado), cirrose e outras doenças do fígado, com exames de sangue e de imagem e procedimentos específicos quando necessário.', 'Hepatologia é uma área de atuação médica, exercida por especialistas como gastroenterologistas; não é uma especialidade isolada.', 13),
-  ('ginecologia', 'Ginecologia', 'utero', 'Saúde da mulher', 'Cuida do sistema reprodutor feminino e acompanha a gestação (obstetrícia).', 'Consultas preventivas, exame citopatológico, planejamento reprodutivo, pré-natal, tratamento de alterações ginecológicas e hormonais e cirurgias quando indicadas.', 'Nome completo da especialidade: Ginecologia e Obstetrícia.', 14),
-  ('urologia', 'Urologia', 'bexiga', 'Sistema urinário', 'Cuida do sistema urinário de todas as pessoas e do sistema reprodutor masculino.', 'Avalia cálculos renais, infecções urinárias de repetição e alterações da próstata e da bexiga, com exame clínico, exames de imagem e cirurgia quando indicada.', null, 15),
+  ('hepatologia', 'Hepatologia', 'figado', 'Fígado e vias biliares', 'Dedica-se ao fígado, à vesícula e às vias biliares.', 'Acompanha hepatites, esteatose (gordura no fígado), cirrose e outras doenças do fígado, com exames de sangue e de imagem e procedimentos específicos quando necessário.', 'Hepatologia é uma área de atuação médica, exercida por especialistas como gastroenterologistas; não é uma especialidade isolada.', 12),
+  ('nefrologia', 'Nefrologia', 'rins', 'Rins', 'Cuida dos rins e do equilíbrio de líquidos e sais do corpo.', 'Acompanha doença renal crônica, hipertensão ligada aos rins, cálculos e pessoas em diálise ou transplante renal.', null, 13),
+  ('urologia', 'Urologia', 'bexiga', 'Sistema urinário', 'Cuida do sistema urinário de todas as pessoas e do sistema reprodutor masculino.', 'Avalia cálculos renais, infecções urinárias de repetição e alterações da próstata e da bexiga, com exame clínico, exames de imagem e cirurgia quando indicada.', null, 14),
+  ('ginecologia', 'Ginecologia', 'utero', 'Saúde da mulher', 'Cuida do sistema reprodutor feminino e acompanha a gestação (obstetrícia).', 'Consultas preventivas, exame citopatológico, planejamento reprodutivo, pré-natal, tratamento de alterações ginecológicas e hormonais e cirurgias quando indicadas.', 'Nome completo da especialidade: Ginecologia e Obstetrícia.', 15),
   ('ortopedia', 'Ortopedia', 'osso', 'Ossos e articulações', 'Cuida de ossos, articulações, músculos, tendões e ligamentos.', 'Trata fraturas, entorses, dores na coluna e nas articulações, lesões esportivas e deformidades, com tratamento clínico, imobilização, reabilitação orientada e cirurgia quando necessária.', 'Nome completo da especialidade: Ortopedia e Traumatologia.', 16),
-  ('dermatologia', 'Dermatologia', 'pele', 'Pele, cabelo e unhas', 'Cuida da pele, do cabelo e das unhas.', 'Avalia manchas, pintas, acne, alergias de pele, infecções e queda de cabelo; faz prevenção e diagnóstico do câncer de pele e procedimentos dermatológicos.', null, 17),
-  ('psiquiatria', 'Psiquiatria', 'mente', 'Saúde mental', 'Cuida da saúde mental: emoções, comportamento e pensamento.', 'Avalia e trata depressão, ansiedade, transtorno bipolar, dependência química e outros quadros, com consultas, medicamentos quando indicados e trabalho conjunto com a Psicologia.', null, 18),
-  ('pediatria', 'Pediatria', 'crianca', 'Crianças e adolescentes', 'Cuida da saúde de bebês, crianças e adolescentes.', 'Acompanha crescimento e desenvolvimento, vacinação, alimentação e as doenças da infância, do nascimento à adolescência.', null, 19),
-  ('nefrologia', 'Nefrologia', 'rins', 'Rins', 'Cuida dos rins e do equilíbrio de líquidos e sais do corpo.', 'Acompanha doença renal crônica, hipertensão ligada aos rins, cálculos e pessoas em diálise ou transplante renal.', null, 20),
-  ('reumatologia', 'Reumatologia', 'articulacoes', 'Articulações', 'Cuida de doenças das articulações, dos músculos e do tecido conjuntivo, muitas delas autoimunes.', 'Avalia artrite reumatoide, lúpus, gota, fibromialgia, artrose e outras doenças, com exames clínicos e laboratoriais e tratamento de longo prazo.', null, 21),
-  ('mastologia', 'Mastologia', 'mama', 'Mamas', 'Cuida da saúde das mamas.', 'Faz rastreamento e diagnóstico de alterações mamárias, acompanha nódulos e realiza o tratamento cirúrgico do câncer de mama, junto a outras especialidades.', null, 22),
-  ('clinica-medica', 'Clínica médica', 'estetoscopio', 'Adulto — visão integral', 'Atendimento clínico do adulto, com visão integral da saúde.', 'Avalia sintomas gerais, acompanha doenças crônicas como hipertensão e diabetes, solicita exames e encaminha a outras especialidades quando necessário. Costuma ser um bom ponto de partida.', null, 23),
-  ('medicina-de-familia', 'Medicina de família', 'familia', 'Pessoas, famílias e comunidade', 'Cuidado contínuo de pessoas e famílias de todas as idades, no contexto da comunidade.', 'Atua sobretudo na atenção primária, como nas Unidades Básicas de Saúde, com prevenção, acompanhamento de condições comuns e coordenação do cuidado com outros serviços.', 'Nome completo da especialidade: Medicina de Família e Comunidade.', 24)
+  ('reumatologia', 'Reumatologia', 'articulacoes', 'Articulações', 'Cuida de doenças das articulações, dos músculos e do tecido conjuntivo, muitas delas autoimunes.', 'Avalia artrite reumatoide, lúpus, gota, fibromialgia, artrose e outras doenças, com exames clínicos e laboratoriais e tratamento de longo prazo.', null, 17),
+  ('neurocirurgia', 'Neurocirurgia', 'coluna-cerebro', 'Cérebro e coluna', 'Tratamento cirúrgico de doenças do cérebro, da coluna vertebral, da medula e dos nervos periféricos.', 'Avalia casos como tumores, hérnias de disco com indicação cirúrgica, traumas cranianos e aneurismas; realiza a cirurgia e acompanha o pós-operatório, muitas vezes junto à Neurologia.', null, 18),
+  ('cirurgia-plastica-facial', 'Cirurgia plástica facial', 'face', 'Face', 'Procedimentos cirúrgicos reparadores e estéticos da face, como correções após traumas, tumores ou malformações e cirurgias de pálpebras, nariz e orelhas.', 'Consulta de avaliação, planejamento cirúrgico, procedimento em ambiente hospitalar ou ambulatorial e acompanhamento pós-operatório.', 'No Brasil, a especialidade médica reconhecida é a Cirurgia Plástica; a face é uma das suas áreas de foco.', 19),
+  ('psiquiatria', 'Psiquiatria', 'mente', 'Saúde mental', 'Cuida da saúde mental: emoções, comportamento e pensamento.', 'Avalia e trata depressão, ansiedade, transtorno bipolar, dependência química e outros quadros, com consultas, medicamentos quando indicados e trabalho conjunto com a Psicologia.', null, 20),
+  ('pediatria', 'Pediatria', 'crianca', 'Crianças e adolescentes', 'Cuida da saúde de bebês, crianças e adolescentes.', 'Acompanha crescimento e desenvolvimento, vacinação, alimentação e as doenças da infância, do nascimento à adolescência.', null, 21),
+  ('clinica-medica', 'Clínica médica', 'estetoscopio', 'Adulto — visão integral', 'Atendimento clínico do adulto, com visão integral da saúde.', 'Avalia sintomas gerais, acompanha doenças crônicas como hipertensão e diabetes, solicita exames e encaminha a outras especialidades quando necessário. Costuma ser um bom ponto de partida.', null, 22),
+  ('medicina-de-familia', 'Medicina de família', 'familia', 'Pessoas, famílias e comunidade', 'Cuidado contínuo de pessoas e famílias de todas as idades, no contexto da comunidade.', 'Atua sobretudo na atenção primária, como nas Unidades Básicas de Saúde, com prevenção, acompanhamento de condições comuns e coordenação do cuidado com outros serviços.', 'Nome completo da especialidade: Medicina de Família e Comunidade.', 23),
+  ('radiologia', 'Radiologia', 'raio-x', 'Exames de imagem', 'Realiza e interpreta exames de imagem, como raio-X, ultrassonografia, tomografia, ressonância magnética e mamografia.', 'Os exames costumam ser solicitados por outro profissional. O radiologista executa ou supervisiona o exame e emite o laudo; alguns procedimentos guiados por imagem também são feitos pela especialidade.', 'Nome completo da especialidade: Radiologia e Diagnóstico por Imagem.', 24)
 on conflict (slug) do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'endocrinologia' and s.slug = 'endocrinologia-e-metabologia'
-on conflict do nothing;
-
-insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'cirurgia-plastica-facial' and s.slug = 'cirurgia-plastica'
-on conflict do nothing;
-
-insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'radiologia' and s.slug = 'radiologia-e-diagnostico-por-imagem'
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'dermatologia' and s.slug = 'dermatologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
@@ -342,15 +334,11 @@ select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'neurocirurgia' and s.slug = 'neurocirurgia'
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'oftalmologia' and s.slug = 'oftalmologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
 select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'otologia' and s.slug = 'otorrinolaringologia'
-on conflict do nothing;
-
-insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'oftalmologia' and s.slug = 'oftalmologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
@@ -362,15 +350,23 @@ select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'endocrinologia' and s.slug = 'endocrinologia-e-metabologia'
+on conflict do nothing;
+
+insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
 select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'cardiologia' and s.slug = 'cardiologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'gastroenterologia' and s.slug = 'gastroenterologia'
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'pneumologia' and s.slug = 'pneumologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'pneumologia' and s.slug = 'pneumologia'
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'mastologia' and s.slug = 'mastologia'
+on conflict do nothing;
+
+insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'gastroenterologia' and s.slug = 'gastroenterologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
@@ -382,7 +378,7 @@ select a.id, s.id, false, 1 from anatomical_regions a, specialties s where a.slu
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'ginecologia' and s.slug = 'ginecologia-e-obstetricia'
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'nefrologia' and s.slug = 'nefrologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
@@ -390,11 +386,23 @@ select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'ginecologia' and s.slug = 'ginecologia-e-obstetricia'
+on conflict do nothing;
+
+insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
 select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'ortopedia' and s.slug = 'ortopedia-e-traumatologia'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'dermatologia' and s.slug = 'dermatologia'
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'reumatologia' and s.slug = 'reumatologia'
+on conflict do nothing;
+
+insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'neurocirurgia' and s.slug = 'neurocirurgia'
+on conflict do nothing;
+
+insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'cirurgia-plastica-facial' and s.slug = 'cirurgia-plastica'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
@@ -410,23 +418,15 @@ select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'nefrologia' and s.slug = 'nefrologia'
-on conflict do nothing;
-
-insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'reumatologia' and s.slug = 'reumatologia'
-on conflict do nothing;
-
-insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
-select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'mastologia' and s.slug = 'mastologia'
-on conflict do nothing;
-
-insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
 select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'clinica-medica' and s.slug = 'clinica-medica'
 on conflict do nothing;
 
 insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
 select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'medicina-de-familia' and s.slug = 'medicina-de-familia-e-comunidade'
+on conflict do nothing;
+
+insert into anatomical_specialties (anatomical_region_id, specialty_id, is_primary, sort_order)
+select a.id, s.id, true, 0 from anatomical_regions a, specialties s where a.slug = 'radiologia' and s.slug = 'radiologia-e-diagnostico-por-imagem'
 on conflict do nothing;
 
 insert into health_needs (slug, term, synonyms, guidance, red_flag) values

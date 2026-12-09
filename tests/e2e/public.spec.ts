@@ -27,7 +27,10 @@ test('página inicial abre, identifica dados demonstrativos e não pede localiza
   await page.goto('/')
   await expect(page.getByRole('heading', { name: /Encontre atendimento/ })).toBeVisible()
   await expect(page.getByText('Versão de demonstração', { exact: false })).toBeVisible()
-  await expect(page.getByRole('combobox', { name: /Onde você está/ })).toBeVisible()
+  await expect(page.getByRole('combobox', { name: /O que você procura/ })).toBeVisible()
+  await expect(page.getByRole('combobox', { name: /Onde você procura/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'ENCONTRAR ATENDIMENTO' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Dermatologia: escolher/ })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Usar minha localização atual' })).toBeVisible()
   expect(await page.evaluate(() => (window as unknown as { __geoCalls: number }).__geoCalls)).toBe(0)
   expect(errors).toEqual([])
@@ -36,15 +39,18 @@ test('página inicial abre, identifica dados demonstrativos e não pede localiza
 test('Jaru + Neurologia: sem atendimento local, amplia o raio e informa distância em linha reta', async ({ page }) => {
   const errors = collectErrors(page)
   await page.goto('/')
-  const where = page.getByRole('combobox', { name: /Onde você está/ })
-  await where.click()
-  await where.pressSequentially('Jaru')
-  await page.getByRole('option', { name: /^Jaru/ }).first().click()
-
-  const what = page.getByRole('combobox', { name: /Especialidade, profissão/ })
+  // fluxo da página inicial: o que → onde → ENCONTRAR ATENDIMENTO
+  const what = page.getByRole('combobox', { name: /O que você procura/ })
   await what.click()
   await what.pressSequentially('neurologia')
   await page.getByRole('option', { name: /^Neurologia\s*Especialidade/ }).click()
+  await expect(page.getByText('Agora escolha o município')).toBeVisible()
+
+  const where = page.getByRole('combobox', { name: /Onde você procura/ })
+  await expect(where).toBeFocused()
+  await where.pressSequentially('Jaru')
+  await page.getByRole('option', { name: /^Jaru/ }).first().click()
+  await page.getByRole('button', { name: 'ENCONTRAR ATENDIMENTO' }).click()
 
   await expect(page).toHaveURL(/\/buscar\?onde=m%3A1100114&o=s%3Aneurologia/)
   await expect(page.getByText('Não encontramos Neurologia cadastrado(a) em Jaru.')).toBeVisible()

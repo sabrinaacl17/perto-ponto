@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Building, Landmark, LocateFixed, MapPin, MapPinned, Navigation, Search } from 'lucide-react'
 import { Combobox, type ComboItem } from '@/components/ui/Combobox'
 import { Button } from '@/components/ui/Button'
@@ -23,15 +23,24 @@ interface Props {
   className?: string
   autoFocus?: boolean
   compact?: boolean
+  label?: string
+  placeholder?: string
+  /** Texto digitado, mesmo sem escolher uma sugestão. */
+  onTextChange?: (text: string) => void
 }
 
-export function TerritorialSearch({ value, onChange, size = 'lg', className, autoFocus, compact }: Props) {
+export function TerritorialSearch({ value, onChange, size = 'lg', className, autoFocus, compact, label, placeholder, onTextChange }: Props) {
   const ref = useReferenceData()
   const [text, setText] = useState(value?.label ?? '')
   const [busy, setBusy] = useState<'gps' | 'address' | null>(null)
   const [message, setMessage] = useState<string | null>(null)
   const [addressHits, setAddressHits] = useState<AddressHit[]>([])
 
+  // escolhido de fora (por exemplo, no mapa): mostra o nome no campo
+  const chosen = value?.label
+  useEffect(() => {
+    if (chosen) setText(chosen)
+  }, [chosen])
   const suggestions = useMemo(() => searchPlaces(ref, text), [ref, text])
   const items: ComboItem[] = suggestions.map(({ place }) => {
     const Icon = ICON[place.kind]
@@ -40,6 +49,7 @@ export function TerritorialSearch({ value, onChange, size = 'lg', className, aut
 
   const pick = (p: Place) => {
     setText(p.label)
+    onTextChange?.(p.label)
     setMessage(null)
     setAddressHits([])
     if (p.kind === 'gps' || p.kind === 'endereco') saveSessionPlace(p)
@@ -119,12 +129,13 @@ export function TerritorialSearch({ value, onChange, size = 'lg', className, aut
         <Combobox
           className="flex-1"
           size={size}
-          label="Onde você está? Município, distrito ou região"
-          placeholder="Digite seu município, distrito ou endereço"
+          label={label ?? 'Onde você está? Município, distrito ou região'}
+          placeholder={placeholder ?? 'Digite seu município, distrito ou endereço'}
           leftIcon={<Search className="size-[18px]" />}
           value={text}
           onValueChange={(v) => {
             setText(v)
+            onTextChange?.(v)
             setAddressHits([])
           }}
           items={items}

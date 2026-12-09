@@ -59,6 +59,21 @@ describe('o que procura', () => {
     expect(w.specialtyIds).toContain(ref.specialtyBySlug.get('neurologia')!.id)
     expect(w.need?.red_flag ?? '').toMatch(/192/)
   })
+  it('sugere tipos de estabelecimento: hospital, UBS, exames de imagem', () => {
+    expect(searchWhat(ref, 'hospital').map((s) => s.key)).toContain('c:hospital')
+    expect(searchWhat(ref, 'posto de saude').map((s) => s.key)).toContain('c:unidade_basica')
+    expect(searchWhat(ref, 'ultrassom').map((s) => s.key)).toContain('c:imagem')
+  })
+})
+
+describe('áreas do corpo', () => {
+  it('seguem a ordem anatômica obrigatória do briefing, começando por Dermatologia', () => {
+    const order = [
+      'dermatologia', 'neurologia', 'oftalmologia', 'otologia', 'rinologia', 'odontologia', 'endocrinologia', 'cardiologia',
+      'pneumologia', 'mastologia', 'gastroenterologia', 'hepatologia', 'nefrologia', 'urologia', 'ginecologia', 'ortopedia', 'reumatologia',
+    ]
+    expect(ref.anatomical.slice(0, order.length).map((a) => a.slug)).toEqual(order)
+  })
 })
 
 describe('Jaru + Neurologia', () => {

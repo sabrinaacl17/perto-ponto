@@ -25,7 +25,13 @@ function project(geo: MunicipalityCollection) {
     const d = polys
       .map((poly) => poly.map((ring) => ring.map(([lng, lat], i) => `${i ? 'L' : 'M'}${toXY(lng, lat).map((n) => n.toFixed(1)).join(' ')}`).join('') + 'Z').join(''))
       .join('')
-    return { id: f.properties.id, name: f.properties.name, regionId: f.properties.region_id, d }
+    // caixa do município, para escrever o nome acima dele quando selecionado
+    let x0 = Infinity, x1 = -Infinity, y0 = Infinity
+    for (const poly of polys) for (const [lng, lat] of poly[0]) {
+      const [x, y] = toXY(lng, lat)
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y)
+    }
+    return { id: f.properties.id, name: f.properties.name, regionId: f.properties.region_id, d, top: { x: (x0 + x1) / 2, y: y0 } }
   })
   return { paths, H, toXY }
 }
@@ -38,9 +44,17 @@ interface Props {
   points?: { lat: number; lng: number; key: string }[]
   className?: string
   label: string
+  /** Escreve o nome do município destacado logo acima dele. */
+  showHighlightName?: boolean
+  /** Cor do contorno do município destacado. */
+  highlightStroke?: string
+  /** Cor das divisas entre municípios. */
+  borderStroke?: string
 }
 
-export function RoMapSvg({ fillFor, titleFor, highlight, onSelect, points, className, label }: Props) {
+export function RoMapSvg({
+  fillFor, titleFor, highlight, onSelect, points, className, label, showHighlightName, highlightStroke = '#0A1A33', borderStroke = '#ffffff',
+}: Props) {
   const [geo, setGeo] = useState<MunicipalityCollection | null>(null)
   useEffect(() => {
     let alive = true
@@ -51,6 +65,7 @@ export function RoMapSvg({ fillFor, titleFor, highlight, onSelect, points, class
   }, [])
   const proj = useMemo(() => (geo ? project(geo) : null), [geo])
   if (!proj) return <div className={className} aria-hidden style={{ aspectRatio: '600 / 520' }} />
+  const hl = highlight == null ? null : proj.paths.find((p) => p.id === highlight)
   return (
     <svg viewBox={`0 0 ${W} ${proj.H}`} className={className} role="img" aria-label={label}>
       {proj.paths.map((p) => (
@@ -58,7 +73,7 @@ export function RoMapSvg({ fillFor, titleFor, highlight, onSelect, points, class
           key={p.id}
           d={p.d}
           fill={fillFor(p.id, p.regionId)}
-          stroke={highlight === p.id ? '#0A1A33' : '#ffffff'}
+          stroke={highlight === p.id ? 'none' : borderStroke}
           strokeWidth={highlight === p.id ? 2 : 0.8}
           strokeLinejoin="round"
           className={onSelect ? 'cursor-pointer transition-opacity hover:opacity-80' : undefined}
@@ -67,6 +82,16 @@ export function RoMapSvg({ fillFor, titleFor, highlight, onSelect, points, class
           <title>{titleFor ? titleFor(p.id, p.name) : p.name}</title>
         </path>
       ))}
+      {/* contorno do destacado por cima de todos, para não ser coberto pelos vizinhos */}
+      {hl ? <path d={hl.d} fill="none" stroke={highlightStroke} strokeWidth={2.2} strokeLinejoin="round" pointerEvents="none" /> : null}
+      {hl && showHighlightName ? (
+        <g pointerEvents="none" transform={`translate(${Math.min(Math.max(hl.top.x, 70), W - 70)} ${Math.max(hl.top.y - 10, 26)})`}>
+          <rect x={-(hl.name.length * 4.4 + 14)} y={-21} width={hl.name.length * 8.8 + 28} height={26} rx={13} fill="#ffffff" stroke="#d9e6f3" />
+          <text y={-3.5} textAnchor="middle" fontSize={14} fontWeight={600} fill={highlightStroke}>
+            {hl.name}
+          </text>
+        </g>
+      ) : null}
       {points?.map((pt) => {
         const [x, y] = proj.toXY(pt.lng, pt.lat)
         return <circle key={pt.key} cx={x} cy={y} r={2.4} fill="#0A1A33" stroke="#fff" strokeWidth={0.8} />

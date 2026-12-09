@@ -2,15 +2,20 @@
 
 /* ==========================================================================
    Perto Ponto — tokens de identidade visual
-   Paleta inteiramente azul: marinho (estrutura), azul profundo (texto),
-   azul-bebê (seleção e interação), azul muito claro (fundos) e branco.
+   Paleta azul alinhada à logo original: o marinho principal é o da marca
+   (#032443), com azul-bebê (seleção e interação), azul muito claro (fundos)
+   e branco. O dourado da marca (#D1A44F) aparece só em pequenos detalhes.
    Vermelho aparece apenas em erros de formulário e no aviso de emergência.
+   Tipografia: fontes do sistema no estilo SF Pro (nenhuma fonte é baixada
+   ou distribuída): San Francisco em aparelhos Apple, Segoe UI no Windows,
+   Roboto no Android.
    ========================================================================== */
 @theme {
-  --font-sans: "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI Variable Text", "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, ui-sans-serif, system-ui, sans-serif;
 
   --color-navy-950: #06142a;
-  --color-navy-900: #0a1a33; /* marinho principal */
+  --color-navy-900: #032443; /* marinho principal: o da logo original */
   --color-navy-800: #0f2547; /* texto principal */
   --color-navy-700: #14315e; /* menus, títulos */
   --color-navy-600: #1d4580; /* links e ícones ativos */
@@ -28,6 +33,9 @@
   --color-baby-500: #7db6e8;
   --color-baby-600: #4f95d6; /* foco */
   --color-baby-700: #2f78be;
+
+  --color-gold-500: #d1a44f; /* dourado da logo: só detalhes */
+  --color-gold-600: #9a7429; /* dourado escuro para texto pequeno (AA sobre branco) */
 
   --color-line: #d9e6f3;     /* bordas e linhas da grade */
   --color-danger: #b42318;   /* somente erros e emergência */
@@ -60,7 +68,6 @@
   }
   body {
     min-height: 100dvh;
-    font-feature-settings: "ss01" on;
   }
   ::selection {
     background: var(--color-baby-300);

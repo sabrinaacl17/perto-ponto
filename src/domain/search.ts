@@ -65,6 +65,19 @@ const SPECIALTY_KIND_DETAIL: Record<Specialty['kind'], string> = {
   servico: 'Serviço',
 }
 
+/** Outros nomes que as pessoas usam para os tipos de estabelecimento. */
+const CATEGORY_SYNONYMS: Partial<Record<EstablishmentCategory, string[]>> = {
+  hospital: ['hospitais', 'internação'],
+  pronto_atendimento: ['UPA', 'pronto-socorro', 'urgência', 'emergência'],
+  unidade_basica: ['UBS', 'posto de saúde', 'postinho'],
+  clinica: ['clínicas', 'centro de especialidades'],
+  laboratorio: ['laboratórios', 'exame de sangue', 'análises clínicas', 'exames laboratoriais'],
+  imagem: ['exames de imagem', 'raio-x', 'ultrassom', 'tomografia', 'ressonância', 'mamografia'],
+  reabilitacao: ['fisioterapia', 'reabilitação física'],
+  saude_mental: ['CAPS'],
+  hemoterapia: ['hemocentro', 'banco de sangue', 'doação de sangue'],
+}
+
 /** Sugestões para o campo "buscar outra especialidade ou necessidade". */
 export function searchWhat(ref: Reference, query: string, limit = 8): WhatSuggestion[] {
   const q = normalize(query)
@@ -77,6 +90,12 @@ export function searchWhat(ref: Reference, query: string, limit = 8): WhatSugges
   for (const sp of ref.specialties) {
     const s = Math.max(matchScore(q, sp.name), ...sp.synonyms.map((x) => matchScore(q, x) * 0.9))
     if (s) out.push({ key: `s:${sp.slug}`, label: sp.name, detail: SPECIALTY_KIND_DETAIL[sp.kind], score: s + (sp.kind === 'especialidade_medica' ? 1 : 0) })
+  }
+  // tipos de estabelecimento (hospital, clínica, laboratório, exames de imagem…)
+  for (const [cat, label] of Object.entries(ESTABLISHMENT_CATEGORY_LABEL)) {
+    if (cat === 'outro') continue
+    const s = Math.max(matchScore(q, label), ...(CATEGORY_SYNONYMS[cat as EstablishmentCategory] ?? []).map((x) => matchScore(q, x) * 0.9))
+    if (s) out.push({ key: `c:${cat}`, label, detail: 'Tipo de estabelecimento', score: s })
   }
   const seen = new Set<string>()
   return out
