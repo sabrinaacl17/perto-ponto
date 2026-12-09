@@ -161,3 +161,19 @@ export function publicSpecialties(p: ProfessionalCard) {
 export function isDemo(x: { data_origin: DataOrigin }): boolean {
   return x.data_origin === 'demonstrativo'
 }
+
+/**
+ * Procedência de um cadastro, nos níveis pedidos pelo briefing (seção 15): cadastro oficial,
+ * informação autodeclarada, informação verificada. "Disponibilidade confirmada" não existe no
+ * Perto Ponto: nenhuma agenda ou vaga é integrada, e isso é dito por extenso onde há resultados.
+ */
+export function provenance(origin: DataOrigin, status: VerificationStatus): { label: string; hint: string } {
+  if (origin === 'demonstrativo') return { label: 'Demonstrativo (fictício)', hint: 'Cadastro de exemplo da versão de demonstração. Não é real.' }
+  if (origin === 'importado_cnes')
+    return status === 'validado'
+      ? { label: 'Cadastro oficial (CNES), verificado', hint: 'Dado público do CNES, conferido pela equipe do Perto Ponto.' }
+      : { label: 'Cadastro oficial (CNES)', hint: 'Dado público do Cadastro Nacional de Estabelecimentos de Saúde, ainda não conferido pela equipe.' }
+  if (status === 'validado') return { label: 'Informação verificada', hint: 'Dados conferidos pela equipe do Perto Ponto (não indica vaga disponível).' }
+  if (origin === 'admin') return { label: 'Cadastrado pela equipe, em verificação', hint: 'Incluído pela equipe do Perto Ponto, ainda em conferência.' }
+  return { label: 'Informação autodeclarada', hint: 'Informada pelo próprio profissional ou estabelecimento, ainda não conferida.' }
+}

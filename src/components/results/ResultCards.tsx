@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import { BadgeCheck, Building2, FlaskConical, Hospital, MapPin, ScanLine, Stethoscope, HeartHandshake, Activity } from 'lucide-react'
+import { BadgeCheck, Building2, Clock, Database, FlaskConical, Hospital, MapPin, ScanLine, Stethoscope, HeartHandshake, Activity } from 'lucide-react'
 import { Badge } from '@/components/ui/Badge'
 import { ContactButtons, DirectionsButtons } from './Contact'
 import { ScheduleChips } from './ScheduleList'
@@ -7,11 +7,26 @@ import { useReferenceData } from '@/data/context'
 import type { Place } from '@/domain/places'
 import { schedulesIn, scheduleMunicipality, type Ranked } from '@/domain/search'
 import type { EstablishmentCard, EstablishmentCategory, ProfessionalCard } from '@/domain/types'
-import { CATEGORY_LABEL, councilLine, MODALITY_LABEL, professionalName, publicSpecialties } from '@/domain/labels'
+import { CATEGORY_LABEL, councilLine, MODALITY_LABEL, professionalName, provenance, publicSpecialties } from '@/domain/labels'
+import type { DataOrigin, VerificationStatus } from '@/domain/types'
 import { formatKm } from '@/lib/geo'
-import { formatPhone } from '@/lib/format'
+import { formatDate, formatPhone } from '@/lib/format'
 import { initials } from '@/lib/text'
 import { cn } from '@/lib/cn'
+
+/** Origem do cadastro e data da última atualização (briefing, seções 12 e 15). */
+export function ProvenanceLine({ origin, status, updatedAt, sourceDate }: { origin: DataOrigin; status: VerificationStatus; updatedAt: string; sourceDate?: string | null }) {
+  const pv = provenance(origin, status)
+  const date = sourceDate ? `atualizado na fonte em ${formatDate(sourceDate)}` : `atualizado em ${formatDate(updatedAt)}`
+  return (
+    <p className="flex items-start gap-1.5 text-[12px] text-navy-400" title={pv.hint}>
+      <Database className="mt-0.5 size-3.5 shrink-0" aria-hidden />
+      <span>
+        Origem: {pv.label} · {date}
+      </span>
+    </p>
+  )
+}
 
 function DistanceLine({ r, place }: { r: Ranked<unknown>; place: Place | null }) {
   const ref = useReferenceData()
@@ -87,6 +102,7 @@ export function ProfessionalResult({ r, place, selected, onHover }: { r: Ranked<
             {p.modalities.length ? (
               <p className="text-xs text-navy-400">Atende: {p.modalities.map((m) => MODALITY_LABEL[m] ?? m).join(' · ')}</p>
             ) : null}
+            <ProvenanceLine origin={p.data_origin} status={p.verification_status} updatedAt={p.updated_at} />
           </div>
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <Link to={`/profissional/${p.id}`} className="inline-flex h-8 items-center rounded-xl bg-navy-900 px-3 text-[13px] font-medium text-white hover:bg-navy-700">
@@ -153,6 +169,18 @@ export function EstablishmentResult({
               <p className="text-xs text-navy-400">Tipo de estabelecimento compatível com a busca. A fonte não informa as especialidades atendidas.</p>
             ) : null}
             {e.modalities.length ? <p className="text-xs text-navy-400">Atende: {e.modalities.map((m) => MODALITY_LABEL[m] ?? m).join(' · ')}</p> : null}
+            {e.opening_hours ? (
+              <p className="flex items-start gap-1.5 text-xs text-navy-500">
+                <Clock className="mt-0.5 size-3.5 shrink-0 text-navy-400" aria-hidden />
+                <span>
+                  {e.opening_hours}{' '}
+                  <span className="text-navy-400">
+                    {e.verification_status === 'validado' && !demo ? '(horário verificado pela equipe; não indica vaga)' : '(horário informado, não confirmado)'}
+                  </span>
+                </span>
+              </p>
+            ) : null}
+            <ProvenanceLine origin={e.data_origin} status={e.verification_status} updatedAt={e.updated_at} sourceDate={e.source_updated_at} />
           </div>
           <div className="mt-3.5 flex flex-wrap items-center gap-2">
             <Link to={`/estabelecimento/${e.id}`} className="inline-flex h-8 items-center rounded-xl bg-navy-900 px-3 text-[13px] font-medium text-white hover:bg-navy-700">

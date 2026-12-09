@@ -57,6 +57,7 @@ export const PENDING_SOURCES = [
 export type AlertId =
   | 'falta-de-ar'
   | 'dor-peito-subita'
+  | 'dor-peito-sinais'
   | 'sinais-avc'
   | 'perda-consciencia'
   | 'sangramento-intenso'
@@ -94,6 +95,12 @@ export const ALERTS: Record<AlertId, AlertCriterion> = {
     summary: 'Dor no peito de aparecimento súbito',
     sources: ['samu192', 'briefing'],
     quote: 'Crises hipertensivas e dores no peito de aparecimento súbito',
+  },
+  'dor-peito-sinais': {
+    id: 'dor-peito-sinais',
+    question: 'A dor no peito é muito forte ou vem com suor intenso, náuseas ou vômitos?',
+    summary: 'Dor no peito intensa ou com suor intenso, náuseas ou vômitos',
+    sources: ['briefing'],
   },
   'sinais-avc': {
     id: 'sinais-avc',
@@ -237,6 +244,11 @@ export interface Guidance {
   what: { need?: string; specialties?: string[] }
   /** Orientação aprovada: o próximo passo seguro, sem diagnóstico. */
   guidance: string
+  /**
+   * Onde procurar atendimento (seção 12 do briefing). Sem este campo, a busca é pelas especialidades
+   * indicadas. Com ele, a busca é pelos tipos de serviço (por exemplo, UBS e pronto atendimento).
+   */
+  services?: ('unidade_basica' | 'pronto_atendimento')[]
   sources: SourceId[]
   status: GuidanceStatus
   reviewedAt: string | null
@@ -245,11 +257,18 @@ export interface Guidance {
 
 /** Próximo passo padrão: navegação no sistema de saúde, sem conteúdo clínico. */
 const NEXT_STEP =
-  'Procure avaliação com um profissional de saúde. Você pode começar pela Unidade Básica de Saúde (UBS) mais próxima ou buscar uma das especialidades abaixo. Se surgir algum sinal de alerta, ligue 192.'
+  'O próximo passo mais seguro é procurar avaliação com um profissional de saúde. Você pode começar pela Unidade Básica de Saúde (UBS) mais próxima ou buscar uma das especialidades indicadas. Se surgir algum sinal de alerta, ligue 192.'
 
 /** Situações que o SAMU 192 lista como "quando não chamar", com o encaminhamento que a própria página indica. */
 const SAMU_NOT_192 =
-  'Esta situação, sem sinais de alerta, não costuma exigir o SAMU. A página do SAMU 192 orienta que, nesses casos, a pessoa procure o posto de saúde ou a Unidade de Pronto Atendimento (UPA) mais próxima.'
+  'Sem sinais de alerta, esta situação não costuma exigir o SAMU. O próximo passo mais seguro, segundo a página do SAMU 192, é procurar o posto de saúde ou a Unidade de Pronto Atendimento (UPA) mais próxima.'
+
+// Textos dos exemplos do briefing (seção 10), em validação profissional como todo o restante.
+const PELE_MANCHAS =
+  'O próximo passo mais seguro é evitar manipular a lesão e procurar avaliação com um dermatologista, especialmente se a alteração estiver crescendo, mudando ou apresentando sangramento.'
+const CORTE =
+  'O próximo passo mais seguro é proteger o ferimento e procurar avaliação. Dependendo da profundidade e da gravidade, pode ser necessária avaliação em um serviço de urgência. Se houver sangramento importante, trauma grave ou outra situação de emergência, ligue 192.'
+const URGENCIA: Guidance['services'] = ['unidade_basica', 'pronto_atendimento']
 
 const draft = { status: 'rascunho' as const, reviewedAt: null, validatedBy: null }
 const g = (
@@ -258,8 +277,11 @@ const g = (
   situation: string,
   questions: AlertId[],
   what: Guidance['what'],
-  extra: Partial<Pick<Guidance, 'guidance' | 'immediate' | 'sources'>> = {},
-): Guidance => ({ id, region, situation, questions, what, guidance: extra.guidance ?? NEXT_STEP, immediate: extra.immediate, sources: extra.sources ?? ['briefing'], ...draft })
+  extra: Partial<Pick<Guidance, 'guidance' | 'immediate' | 'sources' | 'services'>> = {},
+): Guidance => ({
+  id, region, situation, questions, what, guidance: extra.guidance ?? NEXT_STEP, immediate: extra.immediate, services: extra.services,
+  sources: extra.sources ?? ['briefing'], ...draft,
+})
 
 export const GUIDANCE: Guidance[] = [
   // Cabeça
@@ -277,7 +299,7 @@ export const GUIDANCE: Guidance[] = [
   g('OR-030', 'nariz', 'Nariz entupido, coriza ou sinusite', ['falta-de-ar'], { need: 'nariz-e-sinusite' }),
   g('OR-031', 'nariz', 'Sangramento pelo nariz', ['sangramento-intenso', 'trauma'], { specialties: ['otorrinolaringologia', 'clinica-medica'] }),
   // Boca
-  g('OR-040', 'boca', 'Dor de dente', ['trauma'], { need: 'dentes-e-boca' }, { guidance: SAMU_NOT_192, sources: ['samu192'] }),
+  g('OR-040', 'boca', 'Dor de dente', ['trauma'], { need: 'dentes-e-boca' }, { guidance: SAMU_NOT_192, services: URGENCIA, sources: ['samu192'] }),
   g('OR-041', 'boca', 'Feridas na boca ou gengiva sangrando', ['sangramento-intenso'], { need: 'dentes-e-boca' }),
   // Garganta
   g('OR-050', 'garganta', 'Dor de garganta', ['falta-de-ar'], { specialties: ['clinica-medica', 'otorrinolaringologia'] }),
@@ -286,10 +308,10 @@ export const GUIDANCE: Guidance[] = [
   g('OR-060', 'pescoco', 'Caroço ou inchaço no pescoço', ['falta-de-ar'], { specialties: ['clinica-medica', 'endocrinologia-e-metabologia', 'cirurgia-de-cabeca-e-pescoco'] }),
   g('OR-061', 'pescoco', 'Dor ou rigidez no pescoço', ['trauma'], { specialties: ['clinica-medica', 'ortopedia-e-traumatologia'] }),
   // Tórax
-  g('OR-070', 'torax', 'Dor ou aperto no peito', ['dor-peito-subita', 'falta-de-ar', 'perda-consciencia', 'trauma'], { need: 'problemas-cardiacos' }, { sources: ['samu192', 'briefing'] }),
+  g('OR-070', 'torax', 'Dor ou aperto no peito', ['dor-peito-subita', 'dor-peito-sinais', 'falta-de-ar', 'perda-consciencia', 'trauma'], { need: 'problemas-cardiacos' }, { sources: ['samu192', 'briefing'] }),
   g('OR-071', 'torax', 'Caroço ou alteração na mama', [], { need: 'mamas' }),
   // Coração
-  g('OR-080', 'coracao', 'Palpitação ou coração acelerado', ['falta-de-ar', 'perda-consciencia', 'dor-peito-subita'], { need: 'problemas-cardiacos' }, { sources: ['samu192', 'briefing'] }),
+  g('OR-080', 'coracao', 'Palpitação ou coração acelerado', ['falta-de-ar', 'perda-consciencia', 'dor-peito-subita', 'dor-peito-sinais'], { need: 'problemas-cardiacos' }, { sources: ['samu192', 'briefing'] }),
   g('OR-081', 'coracao', 'Pressão alta', ['dor-peito-subita', 'sinais-avc'], { specialties: ['cardiologia', 'clinica-medica'] }, { sources: ['samu192'] }),
   // Pulmões
   g('OR-090', 'pulmoes', 'Falta de ar', [], { need: 'dificuldades-respiratorias' }, { immediate: 'falta-de-ar', sources: ['briefing', 'samu192'] }),
@@ -299,10 +321,10 @@ export const GUIDANCE: Guidance[] = [
   g('OR-101', 'abdome', 'Inchaço ou gases', [], { need: 'estomago-e-digestao' }),
   g('OR-110', 'digestivo', 'Azia, má digestão ou refluxo', ['dor-peito-subita'], { need: 'estomago-e-digestao' }, { sources: ['samu192'] }),
   g('OR-111', 'digestivo', 'Mudança no intestino ou sangue nas fezes', ['sangramento-intenso'], { specialties: ['gastroenterologia', 'coloproctologia'] }),
-  g('OR-112', 'digestivo', 'Vômito ou diarreia', ['sangramento-intenso', 'intoxicacao'], { need: 'estomago-e-digestao' }, { guidance: SAMU_NOT_192, sources: ['samu192'] }),
+  g('OR-112', 'digestivo', 'Vômito ou diarreia', ['sangramento-intenso', 'intoxicacao'], { need: 'estomago-e-digestao' }, { guidance: SAMU_NOT_192, services: URGENCIA, sources: ['samu192'] }),
   // Região lombar e rins
   g('OR-120', 'lombar', 'Dor nas costas', ['trauma'], { need: 'dor-na-coluna' }),
-  g('OR-130', 'rins', 'Dor forte de um lado das costas, que vai para a barriga', ['trauma'], { need: 'problemas-urinarios' }, { guidance: SAMU_NOT_192, sources: ['samu192'] }),
+  g('OR-130', 'rins', 'Dor forte de um lado das costas, que vai para a barriga', ['trauma'], { need: 'problemas-urinarios' }, { guidance: SAMU_NOT_192, services: URGENCIA, sources: ['samu192'] }),
   // Pelve e sistema urinário
   g('OR-140', 'pelve', 'Dor na parte baixa da barriga', ['sangramento-intenso'], { specialties: ['ginecologia-e-obstetricia', 'urologia', 'clinica-medica'] }),
   g('OR-141', 'pelve', 'Gravidez e pré-natal', ['gestacao-risco'], { need: 'gestacao' }, { sources: ['samu192', 'briefing'] }),
@@ -310,12 +332,12 @@ export const GUIDANCE: Guidance[] = [
   g('OR-151', 'urinario', 'Sangue na urina', ['trauma'], { need: 'problemas-urinarios' }),
   // Articulações e joelhos
   g('OR-160', 'articulacoes', 'Dor ou inchaço nas articulações', [], { need: 'dores-articulares' }),
-  g('OR-161', 'articulacoes', 'Torção ou entorse', ['trauma'], { specialties: ['ortopedia-e-traumatologia'] }, { guidance: SAMU_NOT_192, sources: ['samu192'] }),
+  g('OR-161', 'articulacoes', 'Torção ou entorse', ['trauma'], { specialties: ['ortopedia-e-traumatologia'] }, { guidance: SAMU_NOT_192, services: URGENCIA, sources: ['samu192'] }),
   g('OR-170', 'joelhos', 'Dor no joelho', ['trauma'], { specialties: ['ortopedia-e-traumatologia', 'reumatologia'] }),
   // Pele
-  g('OR-180', 'pele', 'Manchas, coceira ou alergia', ['falta-de-ar'], { need: 'pele-e-cabelo' }, { sources: ['briefing'] }),
+  g('OR-180', 'pele', 'Manchas, coceira ou alergia', ['falta-de-ar'], { need: 'pele-e-cabelo' }, { guidance: PELE_MANCHAS, sources: ['briefing'] }),
   g('OR-181', 'pele', 'Queimadura', ['queimadura-grave'], { specialties: ['dermatologia', 'cirurgia-plastica'] }, { sources: ['samu192'] }),
-  g('OR-182', 'pele', 'Corte ou ferida', ['sangramento-intenso', 'trauma'], { specialties: ['clinica-medica', 'dermatologia'] }, { guidance: SAMU_NOT_192, sources: ['samu192', 'briefing'] }),
+  g('OR-182', 'pele', 'Corte ou ferida', ['sangramento-intenso', 'trauma'], { specialties: ['clinica-medica', 'dermatologia'] }, { guidance: CORTE, services: URGENCIA, sources: ['samu192', 'briefing'] }),
 ]
 
 /** Saúde mental: em qualquer região, a pessoa pode pedir ajuda direto (risco de suicídio → 192 e CVV 188). */

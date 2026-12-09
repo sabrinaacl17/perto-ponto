@@ -11,6 +11,7 @@ import {
 import { whatFromKey } from '@/domain/search'
 import { searchHref } from '@/domain/urls'
 import { cn } from '@/lib/cn'
+import { NearbyServices } from './NearbyServices'
 
 // Ilustrações 3D dos órgãos (próprias; ver docs/redesign/04-explorador-do-corpo.md)
 const ORGANS = import.meta.glob<string>('../../assets/explorer/*.webp', { eager: true, import: 'default', query: '?url' })
@@ -264,8 +265,15 @@ export function BodyExplorer() {
 
         {step.k === 'emergencia' ? <Emergency alert={step.alert} onBack={() => setStep(step.back)} onRestart={() => setStep({ k: 'regiao' })} /> : null}
       </div>
+
+      {/* Localização e serviços próximos (não aparece em emergências) */}
+      {step.k === 'resultado' ? <NearbyServices item={step.item} mainKey={mainKeyOf(step.item, specialtiesOf(step.item, ref))} /> : null}
     </div>
   )
+}
+
+function mainKeyOf(item: Guidance, specialties: { slug: string }[]) {
+  return item.what.need ? `n:${item.what.need}` : specialties[0] ? `s:${specialties[0].slug}` : 'c:unidade_basica'
 }
 
 function specialtiesOf(item: Guidance, ref: ReturnType<typeof useReferenceData>) {
@@ -305,7 +313,7 @@ function Result({
   demo: boolean
   onRestart: () => void
 }) {
-  const mainKey = item.what.need ? `n:${item.what.need}` : specialties[0] ? `s:${specialties[0].slug}` : 'c:unidade_basica'
+  const mainKey = mainKeyOf(item, specialties)
   return (
     <>
       <Eyebrow>Passo 3 · Sua orientação de busca</Eyebrow>
@@ -335,7 +343,14 @@ function Result({
       <p className="mt-4 text-[12px] font-semibold uppercase tracking-[0.14em] text-navy-500">Próximo passo</p>
       <p className="mt-1.5 text-[14.5px] leading-relaxed text-navy-700">{item.guidance}</p>
 
-      <div className="mt-4 flex flex-wrap gap-2">
+      <p className="mt-4 text-[13.5px] leading-relaxed text-navy-600">
+        <strong className="font-semibold text-navy-800">Localização:</strong>{' '}
+        <a href="#onde-atendimento" className="underline decoration-navy-200 underline-offset-2 hover:text-navy-900">
+          veja abaixo onde encontrar atendimento{placeLabel ? ` em ${placeLabel}` : ''}
+        </a>
+        .
+      </p>
+      <div className="mt-3 flex flex-wrap gap-2">
         <Link
           to={hrefFor(mainKey)}
           className="inline-flex h-12 items-center gap-2 rounded-2xl bg-navy-900 px-5 text-[13.5px] font-semibold tracking-[0.06em] text-white hover:bg-navy-800"
@@ -380,7 +395,12 @@ function Emergency({ alert, onBack, onRestart }: { alert: AlertId; onBack: () =>
         ) : null}
       </div>
       <p className="mt-4 text-[13.5px] leading-relaxed text-navy-500">
-        O SAMU é gratuito e funciona 24 horas, em qualquer telefone. Na ligação, o médico regulador orienta o que fazer até a equipe chegar.
+        O SAMU é gratuito e funciona 24 horas, em qualquer telefone. Ao ligar, informe o endereço completo e um ponto de referência ao atendente. O
+        médico regulador orienta o que fazer até a equipe chegar.
+      </p>
+      <p className="mt-2 text-[13.5px] leading-relaxed text-navy-500">
+        <strong className="font-semibold text-navy-700">Localização:</strong> em situações de emergência, o SAMU 192 fará a regulação do atendimento e
+        orientará o socorro. Não vá dirigindo até uma clínica.
       </p>
       <div className="mt-auto pt-5">
         <p className="text-[12px] leading-relaxed text-navy-400">

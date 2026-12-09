@@ -96,7 +96,7 @@ test('explorador do corpo: sinal de alerta leva ao 192, e o caminho sem alerta l
 
   // "Respondi errado": volta à pergunta; respondendo "não" a todas, mostra especialidades e a busca
   await explorer.getByRole('button', { name: /Respondi errado/ }).click()
-  for (let i = 0; i < 4; i++) await explorer.getByRole('button', { name: 'Não', exact: true }).click()
+  for (let i = 0; i < 5; i++) await explorer.getByRole('button', { name: 'Não', exact: true }).click()
   await expect(explorer.getByText('Especialidades que podem avaliar')).toBeVisible()
   await expect(explorer.getByRole('link', { name: 'Cardiologia' })).toBeVisible()
   await expect(explorer.getByText('Em validação profissional')).toBeVisible()
