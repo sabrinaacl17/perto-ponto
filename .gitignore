@@ -1,0 +1,28 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+!.env.example
+
+# Dados brutos: o pipeline lê só os CSVs do DATASUS (o zip e os formatos
+# duplicados .xml/.dbf/.txt podem ser baixados de novo, ver docs/fontes-de-dados.md)
+data/raw/datasus/*.zip
+data/raw/datasus/base/*.xml
+data/raw/datasus/base/*.dbf
+data/raw/datasus/base/*.txt
+
+# Testes
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Ferramentas e sistema
+.claude/settings.local.json
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log

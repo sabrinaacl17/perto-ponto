@@ -1,0 +1,5205 @@
+﻿{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-08T23:28:10Z",
+    "timestamp_areas_base": "2026-12-08T18:26:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 256304928,
+  "lat": -8.7494525,
+  "lon": -63.8735438,
+  "tags": {
+    "capital": "4",
+    "ele": "87",
+    "flag": "http://upload.wikimedia.org/wikipedia/commons/2/2e/Bandeira_de_Porto_Velho.svg",
+    "name": "Porto Velho",
+    "name:ar": "Ø¨ÙØ±ØªÙ ÙØ§ÙÙÙ",
+    "name:be": "ÐÐ¾ÑÑÑ-ÐÐµÐ»ÑÑ",
+    "name:bg": "ÐÐ¾ÑÑÐ¾ ÐÐµÐ»ÑÐ¾",
+    "name:de": "Porto Velho",
+    "name:en": "Porto Velho",
+    "name:eo": "Porto-Veljo",
+    "name:fa": "Ù¾ÙØ±ØªÙ ÙÙÛÙ",
+    "name:he": "×¤××¨×× ××××",
+    "name:hy": "ÕÕ¸ÖÕ¿Õ¸Ö ÕÕ¥Õ¬ÕµÕ¸Ö",
+    "name:id": "Porto Velho",
+    "name:ja": "ãã«ãã»ã´ã§ã¼ãªã§",
+    "name:ka": "ááá á¢á£-ááááá£",
+    "name:kk": "ÐÐ¾ÑÑÑ-ÐÐµÐ»ÑÑ",
+    "name:ko": "í¬ë¥´í¬ë²¨ë¥",
+    "name:lt": "Porto Veljas",
+    "name:lv": "Portuvelju",
+    "name:mk": "ÐÐ¾ÑÑÐ¾ ÐÐµÑÐ¾",
+    "name:mr": "à¤ªà¥à¤°à¥à¤¤à¥ à¤µà¥à¤¹à¥à¤²à¥à¤¹à¥",
+    "name:pl": "Porto Velho",
+    "name:pt": "Porto Velho",
+    "name:ru": "ÐÐ¾ÑÑÑ-ÐÐµÐ»ÑÑ",
+    "name:sh": "Porto Veljo",
+    "name:sr": "ÐÐ¾ÑÑÐ¾ ÐÐµÑÐ¾",
+    "name:tg": "ÐÐ¾ÑÑÑ-ÐÐµÐ»Ñ",
+    "name:th": "à¹à¸à¸£à¹à¸à¸¹à¹à¸§à¸¥à¸¢à¸¹",
+    "name:uk": "ÐÐ¾ÑÑÑ-ÐÐµÐ»ÑÑ",
+    "name:zh": "é¦æ³æ¸¯",
+    "place": "city",
+    "population": "460434",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRPVH",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "state_capital": "yes",
+    "website": "https://www.portovelho.ro.gov.br/",
+    "wikidata": "Q172512",
+    "wikipedia": "pt:Porto Velho"
+  }
+},
+{
+  "type": "node",
+  "id": 318862599,
+  "lat": -9.9076522,
+  "lon": -63.0330690,
+  "tags": {
+    "flag": "http://upload.wikimedia.org/wikipedia/commons/c/c0/Ariquemes_bandeira.jpg",
+    "name": "Ariquemes",
+    "name:bg": "ÐÑÐ¸ÐºÐµÐ¼Ð¸Ñ",
+    "name:kk": "ÐÑÐ¸ÐºÐµÐ¼Ð¸Ñ",
+    "name:lt": "Arikemesas",
+    "name:pt": "Ariquemes",
+    "name:ru": "ÐÑÐ¸ÐºÐµÐ¼Ð¸Ñ",
+    "place": "city",
+    "population": "96833",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRAQM",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "website": "http://www.ariquemes.ro.gov.br/",
+    "wikidata": "Q1646975",
+    "wikipedia": "pt:Ariquemes"
+  }
+},
+{
+  "type": "node",
+  "id": 318862744,
+  "lat": -10.7179140,
+  "lon": -62.2566611,
+  "tags": {
+    "name": "Ouro Preto do Oeste",
+    "place": "town",
+    "population": "35044",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BROPE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1803223",
+    "wikipedia": "pt:Ouro Preto do Oeste",
+    "wikipedia:en": "Ouro Preto do Oeste"
+  }
+},
+{
+  "type": "node",
+  "id": 318863216,
+  "lat": -11.1686638,
+  "lon": -61.9057627,
+  "tags": {
+    "name": "Presidente MÃ©dici",
+    "place": "town",
+    "population": "19327",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRPMC",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1871362",
+    "wikipedia": "pt:Presidente MÃ©dici (RondÃ´nia)"
+  }
+},
+{
+  "type": "node",
+  "id": 318863255,
+  "lat": -11.4333000,
+  "lon": -61.4420502,
+  "tags": {
+    "name": "Cacoal",
+    "place": "town",
+    "population": "86887",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCCL",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1761637",
+    "wikipedia": "pt:Cacoal"
+  }
+},
+{
+  "type": "node",
+  "id": 318863667,
+  "lat": -11.6767868,
+  "lon": -61.1863902,
+  "tags": {
+    "name": "Pimenta Bueno",
+    "place": "town",
+    "population": "35079",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRPBN",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1803175",
+    "wikipedia": "pt:Pimenta Bueno",
+    "wikipedia:en": "Pimenta Bueno"
+  }
+},
+{
+  "type": "node",
+  "id": 415521508,
+  "lat": -10.7804239,
+  "lon": -65.3327825,
+  "tags": {
+    "name": "GuajarÃ¡-Mirim",
+    "place": "town",
+    "population": "39387",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRGJM",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q983810"
+  }
+},
+{
+  "type": "node",
+  "id": 415521509,
+  "lat": -10.4104864,
+  "lon": -65.3313761,
+  "tags": {
+    "name": "Nova MamorÃ©",
+    "place": "town",
+    "population": "25444",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRNME",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q993507"
+  }
+},
+{
+  "type": "node",
+  "id": 415521510,
+  "lat": -11.7715738,
+  "lon": -63.0346835,
+  "tags": {
+    "name": "Seringueiras",
+    "place": "town",
+    "population": "12060",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRGUE",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521511,
+  "lat": -10.5704235,
+  "lon": -63.6199511,
+  "tags": {
+    "name": "Campo Novo de RondÃ´nia",
+    "place": "village",
+    "population": "8844",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCVN",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521512,
+  "lat": -10.2054937,
+  "lon": -63.8281954,
+  "tags": {
+    "name": "Buritis",
+    "place": "town",
+    "population": "27992",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRBUS",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1921800"
+  }
+},
+{
+  "type": "node",
+  "id": 415521514,
+  "lat": -9.7235727,
+  "lon": -63.3188022,
+  "tags": {
+    "name": "Alto ParaÃ­so",
+    "place": "town",
+    "population": "16320",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRATP",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q607036"
+  }
+},
+{
+  "type": "node",
+  "id": 415521515,
+  "lat": -8.7949939,
+  "lon": -63.7018851,
+  "tags": {
+    "name": "Candeias do Jamari",
+    "place": "town",
+    "population": "22310",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCDJ",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q2078405"
+  }
+},
+{
+  "type": "node",
+  "id": 415521516,
+  "lat": -9.1896460,
+  "lon": -63.1910097,
+  "tags": {
+    "addr:postcode": "76861-000",
+    "name": "ItapuÃ£ do Oeste",
+    "place": "village",
+    "population": "8548",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRIDW",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521517,
+  "lat": -11.6951466,
+  "lon": -62.7195739,
+  "tags": {
+    "name": "SÃ£o Miguel do GuaporÃ©",
+    "place": "town",
+    "population": "20746",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRSOG",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1807456"
+  }
+},
+{
+  "type": "node",
+  "id": 415521518,
+  "lat": -11.7226920,
+  "lon": -62.3155450,
+  "tags": {
+    "name": "Nova BrasilÃ¢ndia d'Oeste",
+    "place": "town",
+    "population": "15679",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRNBO",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q2014329"
+  }
+},
+{
+  "type": "node",
+  "id": 415521519,
+  "lat": -11.9296917,
+  "lon": -61.9961284,
+  "tags": {
+    "name": "Alta Floresta d'Oeste",
+    "place": "town",
+    "population": "21494",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRAFO",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1761456",
+    "wikipedia": "pt:Alta Floresta d'Oeste"
+  }
+},
+{
+  "type": "node",
+  "id": 415521520,
+  "lat": -11.7105311,
+  "lon": -61.9993277,
+  "tags": {
+    "name": "Novo Horizonte do Oeste",
+    "place": "village",
+    "population": "7667",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRNIO",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521521,
+  "lat": -11.0321694,
+  "lon": -62.6717012,
+  "tags": {
+    "name": "Mirante da Serra",
+    "place": "village",
+    "population": "9235",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRMED",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521522,
+  "lat": -10.9159100,
+  "lon": -62.5570096,
+  "tags": {
+    "name": "Nova UniÃ£o",
+    "place": "village",
+    "population": "6200",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRNUO",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521523,
+  "lat": -10.6140224,
+  "lon": -62.7326412,
+  "tags": {
+    "name": "Governador Jorge Teixeira",
+    "place": "village",
+    "population": "8001",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRGJT",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521524,
+  "lat": -11.1256535,
+  "lon": -62.3704203,
+  "tags": {
+    "name": "UrupÃ¡",
+    "place": "town",
+    "population": "10725",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRURP",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521525,
+  "lat": -11.3462710,
+  "lon": -62.2846970,
+  "tags": {
+    "name": "Alvorada d'Oeste",
+    "place": "town",
+    "population": "13117",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRAOE",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1786028"
+  }
+},
+{
+  "type": "node",
+  "id": 415521526,
+  "lat": -10.9336967,
+  "lon": -62.2560049,
+  "tags": {
+    "name": "TeixeirÃ³polis",
+    "place": "village",
+    "population": "4256",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRTXI",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521527,
+  "lat": -11.4277212,
+  "lon": -61.9486802,
+  "tags": {
+    "name": "Castanheiras",
+    "place": "village",
+    "population": "3233",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRKNH",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521528,
+  "lat": -11.9064424,
+  "lon": -61.7797356,
+  "tags": {
+    "name": "Santa Luzia d'Oeste",
+    "place": "village",
+    "population": "7419",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRZIA",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521529,
+  "lat": -10.8778148,
+  "lon": -61.9277854,
+  "tags": {
+    "flag": "http://upload.wikimedia.org/wikipedia/commons/d/d3/Flag_ji-paran%C3%A1.svg",
+    "loc_name": "Jipa",
+    "name": "Ji-ParanÃ¡",
+    "name:ka": "áá-ááá ááá",
+    "name:kk": "ÐÐ¸-ÐÐ°ÑÐ°Ð½Ð°",
+    "name:lt": "Å½i-Parana",
+    "name:lv": "Å½iparana",
+    "name:pt": "Ji-ParanÃ¡",
+    "name:ru": "ÐÐ¸-ÐÐ°ÑÐ°Ð½Ð°",
+    "place": "city",
+    "population": "124333",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRJPR",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "website": "https://ji-parana.ro.gov.br/",
+    "wikidata": "Q983815",
+    "wikipedia": "pt:Ji-ParanÃ¡"
+  }
+},
+{
+  "type": "node",
+  "id": 415521530,
+  "lat": -11.9107798,
+  "lon": -61.5130058,
+  "tags": {
+    "name": "SÃ£o Felipe d'Oeste",
+    "place": "village",
+    "population": "5258",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRSFT",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521531,
+  "lat": -11.7270710,
+  "lon": -61.7714110,
+  "tags": {
+    "name": "Rolim de Moura",
+    "place": "town",
+    "population": "56406",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRRMU",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1784242"
+  }
+},
+{
+  "type": "node",
+  "id": 415521532,
+  "lat": -11.1981045,
+  "lon": -61.5167422,
+  "tags": {
+    "name": "Ministro Andreazza",
+    "place": "village",
+    "population": "6466",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRMNZ",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521533,
+  "lat": -11.8294560,
+  "lon": -61.3153360,
+  "tags": {
+    "name": "Primavera de RondÃ´nia",
+    "place": "village",
+    "population": "3076",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRPVR",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521534,
+  "lat": -10.3380043,
+  "lon": -62.9007231,
+  "tags": {
+    "name": "CacaulÃ¢ndia",
+    "place": "village",
+    "population": "4150",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCKU",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521535,
+  "lat": -11.5321750,
+  "lon": -61.0130935,
+  "tags": {
+    "name": "EspigÃ£o d'Oeste",
+    "place": "town",
+    "population": "29414",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BREOT",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q616498"
+  }
+},
+{
+  "type": "node",
+  "id": 415521536,
+  "lat": -9.7052777,
+  "lon": -62.9004474,
+  "tags": {
+    "name": "Rio Crespo",
+    "place": "village",
+    "population": "3471",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRRSP",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521537,
+  "lat": -10.4318260,
+  "lon": -62.4787690,
+  "tags": {
+    "name": "Jaru",
+    "place": "town",
+    "population": "50591",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRJAR",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q988755"
+  }
+},
+{
+  "type": "node",
+  "id": 415521538,
+  "lat": -10.4266959,
+  "lon": -62.1300904,
+  "tags": {
+    "name": "Vale do ParaÃ­so",
+    "place": "village",
+    "population": "6479",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRVPI",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521539,
+  "lat": -10.2464890,
+  "lon": -62.3493803,
+  "tags": {
+    "name": "Theobroma",
+    "place": "village",
+    "population": "8113",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRTHM",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521540,
+  "lat": -9.3687919,
+  "lon": -62.5832107,
+  "tags": {
+    "name": "Cujubim",
+    "place": "town",
+    "population": "14863",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCUM",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521541,
+  "lat": -9.8580807,
+  "lon": -62.1741423,
+  "tags": {
+    "name": "Vale do Anari",
+    "place": "village",
+    "population": "7788",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRVAI",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415521542,
+  "lat": -9.4240851,
+  "lon": -61.9923719,
+  "tags": {
+    "name": "Machadinho d'Oeste",
+    "place": "town",
+    "population": "30707",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRMDW",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1786440"
+  }
+},
+{
+  "type": "node",
+  "id": 415522142,
+  "lat": -12.4367165,
+  "lon": -64.2279765,
+  "tags": {
+    "name": "Costa Marques",
+    "place": "town",
+    "population": "12627",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCQS",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415522143,
+  "lat": -12.0609982,
+  "lon": -63.5668307,
+  "tags": {
+    "name": "SÃ£o Francisco do GuaporÃ©",
+    "place": "town",
+    "population": "16286",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRSCG",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1802095"
+  }
+},
+{
+  "type": "node",
+  "id": 415522144,
+  "lat": -13.4822710,
+  "lon": -61.0470520,
+  "tags": {
+    "name": "Pimenteiras do Oeste",
+    "place": "village",
+    "population": "2156",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRPSO",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415522145,
+  "lat": -12.9977668,
+  "lon": -60.9455009,
+  "tags": {
+    "name": "Corumbiara",
+    "place": "village",
+    "population": "7519",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRKMB",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415522146,
+  "lat": -13.1869870,
+  "lon": -60.8168360,
+  "tags": {
+    "name": "Cerejeiras",
+    "place": "town",
+    "population": "15890",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCJS",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1803210",
+    "wikipedia": "pt:Cerejeiras"
+  }
+},
+{
+  "type": "node",
+  "id": 415522147,
+  "lat": -13.4956065,
+  "lon": -60.5424442,
+  "tags": {
+    "name": "Cabixi",
+    "place": "village",
+    "population": "5351",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCXI",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415522148,
+  "lat": -13.1174310,
+  "lon": -60.5454280,
+  "tags": {
+    "name": "Colorado do Oeste",
+    "place": "town",
+    "population": "15663",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCLW",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "wikidata": "Q1785819",
+    "wikipedia": "pt:Colorado do Oeste"
+  }
+},
+{
+  "type": "node",
+  "id": 415522150,
+  "lat": -12.1314515,
+  "lon": -61.8562650,
+  "tags": {
+    "name": "Alto Alegre dos Parecis",
+    "place": "town",
+    "population": "11479",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRADC",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415522151,
+  "lat": -12.1810712,
+  "lon": -61.6037558,
+  "tags": {
+    "name": "Parecis",
+    "place": "village",
+    "population": "4125",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRECI",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 415522152,
+  "lat": -12.5560308,
+  "lon": -60.9035407,
+  "tags": {
+    "name": "Chupinguaia",
+    "place": "village",
+    "population": "9324",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRCHU",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 416642834,
+  "lat": -9.6578327,
+  "lon": -65.7370520,
+  "tags": {
+    "name": "Vista Alegre do AbunÃ£",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642836,
+  "lat": -10.0543325,
+  "lon": -65.3215253,
+  "tags": {
+    "name": "Araras",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642838,
+  "lat": -9.7853903,
+  "lon": -65.5269704,
+  "tags": {
+    "name": "Fortaleza do AbunÃ£",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642840,
+  "lat": -9.6995988,
+  "lon": -65.3690591,
+  "tags": {
+    "name": "AbunÃ£",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642847,
+  "lat": -9.2580409,
+  "lon": -64.4069831,
+  "tags": {
+    "name": "Jaci ParanÃ¡",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642857,
+  "lat": -11.7253603,
+  "lon": -62.4958136,
+  "tags": {
+    "name": "Santana do GuaporÃ©",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642859,
+  "lat": -11.5063070,
+  "lon": -61.3608522,
+  "tags": {
+    "name": "Riozinho",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642860,
+  "lat": -9.5886183,
+  "lon": -62.3942338,
+  "tags": {
+    "name": "Oriente Novo",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642862,
+  "lat": -8.1712122,
+  "lon": -62.7789332,
+  "tags": {
+    "name": "DemarcaÃ§Ã£o",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416642865,
+  "lat": -8.0300390,
+  "lon": -62.8751340,
+  "tags": {
+    "IBGE:GEOCODIGO": "110020515",
+    "name": "Calama",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416643386,
+  "lat": -12.4265470,
+  "lon": -64.4233345,
+  "tags": {
+    "alt_name": "Vila do Forte;Comunidade Quilombola Forte PrÃ­ncipe da Beira",
+    "name": "Real Forte PrÃ­ncipe da Beira",
+    "place": "village",
+    "source": "IBGE",
+    "source:alt_name": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416643387,
+  "lat": -12.8501835,
+  "lon": -62.9022569,
+  "tags": {
+    "IBGE:GEOCODIGO": "110008010",
+    "name": "Pedras Negras",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416643388,
+  "lat": -12.0120980,
+  "lon": -60.8639260,
+  "tags": {
+    "name": "Marco Rondon",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654310,
+  "lat": -11.8843964,
+  "lon": -65.0206128,
+  "tags": {
+    "name": "Surpresa",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654311,
+  "lat": -10.5873893,
+  "lon": -65.3773492,
+  "tags": {
+    "alt_name": "Iata",
+    "name": "Vila lata",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654314,
+  "lat": -9.6222497,
+  "lon": -64.9415277,
+  "tags": {
+    "name": "Mutum ParanÃ¡",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654315,
+  "lat": -11.7275670,
+  "lon": -62.1469970,
+  "tags": {
+    "name": "MigrantinÃ³polis",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654316,
+  "lat": -10.8553918,
+  "lon": -62.7968431,
+  "tags": {
+    "name": "TarilÃ¢ndia",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654317,
+  "lat": -10.6528731,
+  "lon": -62.5858496,
+  "tags": {
+    "name": "Santa Cruz da Serra",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654319,
+  "lat": -11.4979319,
+  "lon": -61.8888161,
+  "tags": {
+    "name": "JardinÃ³polis",
+    "place": "village",
+    "population": "362",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654320,
+  "lat": -11.0643211,
+  "lon": -62.0100289,
+  "tags": {
+    "name": "Nova Londrina",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654321,
+  "lat": -11.1279557,
+  "lon": -61.9741930,
+  "tags": {
+    "name": "Vila Camargo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654322,
+  "lat": -11.0793291,
+  "lon": -61.9195850,
+  "tags": {
+    "alt_name": "Vila Bandeira Branca",
+    "name": "Bandeira Branca",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654323,
+  "lat": -11.9187560,
+  "lon": -61.6332360,
+  "tags": {
+    "name": "Vila Cassol",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654324,
+  "lat": -11.9548690,
+  "lon": -61.3791640,
+  "tags": {
+    "name": "QuerÃªncia do Norte",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654325,
+  "lat": -11.7992049,
+  "lon": -61.4734133,
+  "tags": {
+    "name": "Novo ParaÃ­so",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654326,
+  "lat": -11.7262114,
+  "lon": -61.5490913,
+  "tags": {
+    "name": "Nova Estrela",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654327,
+  "lat": -11.0826330,
+  "lon": -61.6569676,
+  "tags": {
+    "name": "Novo Riachuelo",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654328,
+  "lat": -11.2082990,
+  "lon": -61.7422810,
+  "tags": {
+    "name": "Estrela de RondÃ´nia",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654329,
+  "lat": -11.5031527,
+  "lon": -61.1318635,
+  "tags": {
+    "alt_name": "RomiporÃ£",
+    "name": "Nova EsperanÃ§a",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654330,
+  "lat": -10.7909387,
+  "lon": -61.6926343,
+  "tags": {
+    "name": "Nova Colina",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654331,
+  "lat": -11.0019331,
+  "lon": -60.8473530,
+  "tags": {
+    "name": "Boa Vista do Pacarana",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654332,
+  "lat": -11.4615099,
+  "lon": -60.9226769,
+  "tags": {
+    "alt_name": "Canelinha",
+    "name": "Novo ParaÃ­so",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654333,
+  "lat": -10.3155996,
+  "lon": -62.2403095,
+  "tags": {
+    "name": "Bom Jesus",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654335,
+  "lat": -8.9345693,
+  "lon": -62.0553452,
+  "tags": {
+    "name": "Tabajara",
+    "place": "village",
+    "population": "294",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416654337,
+  "lat": -11.4062608,
+  "lon": -60.7530289,
+  "tags": {
+    "name": "Flor da Serra",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655007,
+  "lat": -12.6295800,
+  "lon": -63.2079830,
+  "tags": {
+    "name": "Pau-de-Ã³leo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655008,
+  "lat": -12.5380260,
+  "lon": -63.5154570,
+  "tags": {
+    "name": "Santo AntÃ´nio",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655010,
+  "lat": -12.2930151,
+  "lon": -63.3975754,
+  "tags": {
+    "name": "Porto Murtinho",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655011,
+  "lat": -12.3044440,
+  "lon": -63.3371790,
+  "tags": {
+    "name": "Limoeiro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655012,
+  "lat": -12.2407140,
+  "lon": -63.2057040,
+  "tags": {
+    "name": "Porto LÃ­rio",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655014,
+  "lat": -12.6045053,
+  "lon": -62.1749166,
+  "tags": {
+    "name": "IzidolÃ¢ndia",
+    "place": "village",
+    "population": "187",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655017,
+  "lat": -12.5971400,
+  "lon": -62.1578210,
+  "tags": {
+    "name": "Consuelo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655020,
+  "lat": -12.9618215,
+  "lon": -60.8873274,
+  "tags": {
+    "name": "Alto Guarajus",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655030,
+  "lat": -12.8970900,
+  "lon": -60.7718680,
+  "tags": {
+    "name": "Porto Triunfo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655032,
+  "lat": -12.5581380,
+  "lon": -62.1023320,
+  "tags": {
+    "name": "Cliza",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416655040,
+  "lat": -12.2691550,
+  "lon": -60.6297380,
+  "tags": {
+    "name": "Capim",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760356,
+  "lat": -9.7573100,
+  "lon": -66.6706530,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760361,
+  "lat": -9.7333260,
+  "lon": -66.1731760,
+  "tags": {
+    "name": "Janice",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760362,
+  "lat": -9.7949060,
+  "lon": -66.5554750,
+  "tags": {
+    "name": "RosÃ¡lia",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760375,
+  "lat": -8.3402290,
+  "lon": -63.9286950,
+  "tags": {
+    "name": "Planalto II",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760376,
+  "lat": -8.0533230,
+  "lon": -63.5625770,
+  "tags": {
+    "name": "AraÃ§atuba",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760378,
+  "lat": -9.2766627,
+  "lon": -64.5787663,
+  "tags": {
+    "name": "Campo Lima",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760379,
+  "lat": -9.2370420,
+  "lon": -64.3690410,
+  "tags": {
+    "name": "TrÃªs Rios",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760380,
+  "lat": -9.4246352,
+  "lon": -64.6960381,
+  "tags": {
+    "name": "Jirau",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760381,
+  "lat": -8.8751350,
+  "lon": -64.0594334,
+  "tags": {
+    "name": "SÃ£o Francisco",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760383,
+  "lat": -9.1679820,
+  "lon": -64.2298190,
+  "tags": {
+    "name": "Belo Horizonte",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760384,
+  "lat": -8.7767940,
+  "lon": -63.5016660,
+  "tags": {
+    "name": "Rio Novo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760385,
+  "lat": -8.7979952,
+  "lon": -62.7546235,
+  "tags": {
+    "name": "JacundÃ¡",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760388,
+  "lat": -9.2220180,
+  "lon": -63.1619780,
+  "tags": {
+    "name": "Novo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760390,
+  "lat": -9.2807030,
+  "lon": -63.1468350,
+  "tags": {
+    "name": "S. Joaquim",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760391,
+  "lat": -9.5146040,
+  "lon": -62.7900150,
+  "tags": {
+    "name": "N. S. Aparecida",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760392,
+  "lat": -9.5512920,
+  "lon": -62.9581830,
+  "tags": {
+    "name": "S. SebastiÃ£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760393,
+  "lat": -9.5243261,
+  "lon": -63.0778124,
+  "tags": {
+    "name": "SÃ£o Pedro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760394,
+  "lat": -9.5749040,
+  "lon": -62.7828270,
+  "tags": {
+    "name": "Olho dÂ´Ã¡gua",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760396,
+  "lat": -9.6056920,
+  "lon": -62.6013760,
+  "tags": {
+    "name": "Correia",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760402,
+  "lat": -8.8801860,
+  "lon": -62.2003290,
+  "tags": {
+    "name": "Madureira",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760405,
+  "lat": -9.0991280,
+  "lon": -61.9605830,
+  "tags": {
+    "name": "Bom Futuro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760407,
+  "lat": -8.9864280,
+  "lon": -61.9319820,
+  "tags": {
+    "name": "Mina de Ouro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760408,
+  "lat": -9.1145860,
+  "lon": -61.8249210,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760409,
+  "lat": -9.3305420,
+  "lon": -61.6682060,
+  "tags": {
+    "name": "SÃ£o FÃ©lix",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760412,
+  "lat": -9.2862070,
+  "lon": -61.9146410,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760421,
+  "lat": -10.0112750,
+  "lon": -65.3039000,
+  "tags": {
+    "name": "Barras",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760422,
+  "lat": -9.6797763,
+  "lon": -65.0814915,
+  "tags": {
+    "name": "Lourdes",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760425,
+  "lat": -9.6382740,
+  "lon": -65.6925670,
+  "tags": {
+    "name": "Jaciara",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760427,
+  "lat": -10.3883726,
+  "lon": -65.3814168,
+  "tags": {
+    "name": "Vila Murtinho",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760429,
+  "lat": -10.3412790,
+  "lon": -65.3158920,
+  "tags": {
+    "name": "SÃ£o LuÃ­s",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760431,
+  "lat": -10.3128820,
+  "lon": -65.2817200,
+  "tags": {
+    "name": "Bom Jesus",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760432,
+  "lat": -10.0864630,
+  "lon": -65.2781000,
+  "tags": {
+    "name": "Nova Vida",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760433,
+  "lat": -10.8538670,
+  "lon": -65.2605790,
+  "tags": {
+    "name": "Boca dos Pacaas Novos",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760435,
+  "lat": -10.6897840,
+  "lon": -65.1655660,
+  "tags": {
+    "name": "SÃ£o Francisco",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760437,
+  "lat": -10.5484980,
+  "lon": -65.3375890,
+  "tags": {
+    "name": "Campo Limpo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760439,
+  "lat": -10.5054150,
+  "lon": -65.3770490,
+  "tags": {
+    "name": "Liberdade",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760441,
+  "lat": -11.2148760,
+  "lon": -65.3061000,
+  "tags": {
+    "name": "Deolinda",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760443,
+  "lat": -11.0395200,
+  "lon": -65.2799870,
+  "tags": {
+    "name": "SÃ£o SebastiÃ£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760445,
+  "lat": -10.9894540,
+  "lon": -65.2242610,
+  "tags": {
+    "name": "PoÃ§Ã£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760447,
+  "lat": -10.8861100,
+  "lon": -65.2315960,
+  "tags": {
+    "name": "Laranjeira",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760449,
+  "lat": -9.6594490,
+  "lon": -62.8073610,
+  "tags": {
+    "name": "Nova EsperanÃ§a",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760451,
+  "lat": -9.7524910,
+  "lon": -62.8909100,
+  "tags": {
+    "name": "Rancho Alegre",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760453,
+  "lat": -9.7034480,
+  "lon": -62.7932820,
+  "tags": {
+    "name": "Lagoa Vermelha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760455,
+  "lat": -11.1809240,
+  "lon": -64.8873750,
+  "tags": {
+    "name": "Aldeia Boa Vista",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760456,
+  "lat": -11.1989980,
+  "lon": -64.9195560,
+  "tags": {
+    "name": "SÃ£o Carlos",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760457,
+  "lat": -11.5107480,
+  "lon": -65.2066330,
+  "tags": {
+    "name": "Porto Rocha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760458,
+  "lat": -9.6489506,
+  "lon": -64.8406390,
+  "tags": {
+    "name": "Fazenda Rio Madeira",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760461,
+  "lat": -10.3493898,
+  "lon": -63.4062420,
+  "tags": {
+    "name": "Pau-de-fogo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760462,
+  "lat": -10.3629921,
+  "lon": -63.4309949,
+  "tags": {
+    "name": "TrÃªs IrmÃ£os",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760464,
+  "lat": -9.8773940,
+  "lon": -62.7867000,
+  "tags": {
+    "name": "Paz",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760465,
+  "lat": -9.6786320,
+  "lon": -62.6006230,
+  "tags": {
+    "name": "Reunidas",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760466,
+  "lat": -9.9162247,
+  "lon": -62.9424013,
+  "tags": {
+    "name": "Rio Branco",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760467,
+  "lat": -10.6507060,
+  "lon": -62.6449320,
+  "tags": {
+    "name": "Camarana",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760469,
+  "lat": -11.0864435,
+  "lon": -64.0798943,
+  "tags": {
+    "name": "SÃ£o LuÃ­s",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760475,
+  "lat": -9.9864540,
+  "lon": -62.3793240,
+  "tags": {
+    "name": "Ãgua Azul",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760476,
+  "lat": -9.7884301,
+  "lon": -61.9614037,
+  "tags": {
+    "name": "Anari",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760477,
+  "lat": -10.1661830,
+  "lon": -61.6786170,
+  "tags": {
+    "name": "Oswaldo Sampaio",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760478,
+  "lat": -10.1728530,
+  "lon": -62.1096030,
+  "tags": {
+    "name": "Santo AntÃ´nio",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760479,
+  "lat": -10.9366711,
+  "lon": -62.9773787,
+  "tags": {
+    "name": "Cajueiro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760480,
+  "lat": -11.7056170,
+  "lon": -63.8548350,
+  "tags": {
+    "name": "SÃ£o TomÃ©",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760481,
+  "lat": -11.9511080,
+  "lon": -62.9405190,
+  "tags": {
+    "name": "Ser. Bananeira",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760482,
+  "lat": -11.1095300,
+  "lon": -62.5370400,
+  "tags": {
+    "name": "Ser. Novo Acordo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760483,
+  "lat": -10.5889050,
+  "lon": -62.3333790,
+  "tags": {
+    "name": "TriÃ¢ngulo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760484,
+  "lat": -10.6137650,
+  "lon": -62.3164320,
+  "tags": {
+    "name": "ParanÃ¡",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760485,
+  "lat": -10.2209120,
+  "lon": -62.1251210,
+  "tags": {
+    "name": "ParaÃ­so",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760486,
+  "lat": -10.5456000,
+  "lon": -62.3991370,
+  "tags": {
+    "name": "N. S. da Aparecida",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760487,
+  "lat": -10.3216970,
+  "lon": -62.3266600,
+  "tags": {
+    "name": "Bonfim",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760489,
+  "lat": -10.4749650,
+  "lon": -62.4306380,
+  "tags": {
+    "name": "Bom Retiro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760491,
+  "lat": -10.2594440,
+  "lon": -62.2606070,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760492,
+  "lat": -10.7531800,
+  "lon": -61.7447110,
+  "tags": {
+    "name": "SÃ£o JosÃ©",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760495,
+  "lat": -10.7277810,
+  "lon": -61.8368750,
+  "tags": {
+    "name": "Bernardes",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760496,
+  "lat": -10.3486590,
+  "lon": -61.8320390,
+  "tags": {
+    "name": "ConceiÃ§Ã£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760497,
+  "lat": -10.3537040,
+  "lon": -61.8054420,
+  "tags": {
+    "name": "Penha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760498,
+  "lat": -10.6650370,
+  "lon": -61.9182090,
+  "tags": {
+    "name": "Rocha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760499,
+  "lat": -10.7673000,
+  "lon": -61.9828360,
+  "tags": {
+    "name": "Eko",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760516,
+  "lat": -10.9166460,
+  "lon": -62.0397750,
+  "tags": {
+    "name": "Itapirama",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760517,
+  "lat": -11.0701600,
+  "lon": -62.1833190,
+  "tags": {
+    "name": "Barranco Alto",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760518,
+  "lat": -11.2077750,
+  "lon": -61.9530720,
+  "tags": {
+    "name": "Nova EsperanÃ§a",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760519,
+  "lat": -11.0099760,
+  "lon": -62.1037170,
+  "tags": {
+    "name": "Novo Destino",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760520,
+  "lat": -11.2811710,
+  "lon": -61.9134010,
+  "tags": {
+    "name": "Pres Hermes",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760521,
+  "lat": -11.2860730,
+  "lon": -62.1293970,
+  "tags": {
+    "name": "Ser. do Jaci",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760522,
+  "lat": -10.9412770,
+  "lon": -61.8144820,
+  "tags": {
+    "name": "SÃ£o Raimundo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760523,
+  "lat": -10.8326500,
+  "lon": -61.7892540,
+  "tags": {
+    "name": "Nova EsperanÃ§a",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760530,
+  "lat": -11.0540430,
+  "lon": -62.2152520,
+  "tags": {
+    "name": "S. Helena",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760532,
+  "lat": -11.6188310,
+  "lon": -61.1120610,
+  "tags": {
+    "name": "Martins",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760533,
+  "lat": -11.5744630,
+  "lon": -61.0384620,
+  "tags": {
+    "name": "Palmeira",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760534,
+  "lat": -11.4317650,
+  "lon": -60.9309230,
+  "tags": {
+    "name": "Paranaense",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760535,
+  "lat": -11.4918760,
+  "lon": -60.7515520,
+  "tags": {
+    "name": "Eduardo CÃ©sar",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760536,
+  "lat": -11.6126880,
+  "lon": -60.9027660,
+  "tags": {
+    "name": "Vera",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760537,
+  "lat": -11.7856840,
+  "lon": -61.0890010,
+  "tags": {
+    "name": "S. Carlos",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760538,
+  "lat": -11.7353870,
+  "lon": -61.0400610,
+  "tags": {
+    "name": "CanadÃ¡",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760539,
+  "lat": -11.8424650,
+  "lon": -61.0169180,
+  "tags": {
+    "name": "Ranchinho",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760540,
+  "lat": -10.9120430,
+  "lon": -61.5757250,
+  "tags": {
+    "name": "JequitibÃ¡",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760541,
+  "lat": -11.3439850,
+  "lon": -61.8566140,
+  "tags": {
+    "name": "Novo Horizonte",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760542,
+  "lat": -11.3839880,
+  "lon": -61.7429000,
+  "tags": {
+    "name": "SÃ£o LuÃ­s",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760543,
+  "lat": -11.8983680,
+  "lon": -62.2351750,
+  "tags": {
+    "name": "Ser. Paulo Saldanha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760544,
+  "lat": -11.4212110,
+  "lon": -61.6661340,
+  "tags": {
+    "name": "PilÃµes",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760545,
+  "lat": -11.4403220,
+  "lon": -61.5074120,
+  "tags": {
+    "name": "Alto Boa Vista",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760546,
+  "lat": -11.4660510,
+  "lon": -61.5130390,
+  "tags": {
+    "name": "Fortaleza",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760547,
+  "lat": -11.7122490,
+  "lon": -61.2979710,
+  "tags": {
+    "name": "Triunfo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760548,
+  "lat": -11.9305000,
+  "lon": -60.7147370,
+  "tags": {
+    "name": "Teledense",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760550,
+  "lat": -11.9653777,
+  "lon": -60.9561178,
+  "tags": {
+    "name": "Casa Branca",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760551,
+  "lat": -11.9047540,
+  "lon": -61.2446050,
+  "tags": {
+    "name": "ZÃ© Pires",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760552,
+  "lat": -11.8882920,
+  "lon": -60.6194180,
+  "tags": {
+    "name": "Mirassol",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416760553,
+  "lat": -11.5859850,
+  "lon": -60.6500570,
+  "tags": {
+    "name": "Gotarde",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762334,
+  "lat": -12.1861200,
+  "lon": -64.4470370,
+  "tags": {
+    "name": "Primeira Terra",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762338,
+  "lat": -12.2470680,
+  "lon": -62.6438980,
+  "tags": {
+    "name": "Seringal Colorado",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762341,
+  "lat": -12.4396050,
+  "lon": -63.6740140,
+  "tags": {
+    "name": "Santa Rita",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762344,
+  "lat": -12.5538930,
+  "lon": -63.4339050,
+  "tags": {
+    "name": "Bacabalzinho",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762349,
+  "lat": -12.6982970,
+  "lon": -63.0652590,
+  "tags": {
+    "name": "GraÃ§as a Deus",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762354,
+  "lat": -13.0596491,
+  "lon": -62.5653852,
+  "tags": {
+    "name": "Ilha das Flores",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762358,
+  "lat": -12.1279410,
+  "lon": -61.1365670,
+  "tags": {
+    "name": "Roncador",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762361,
+  "lat": -12.0463570,
+  "lon": -60.7536020,
+  "tags": {
+    "name": "SebastiÃ£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762364,
+  "lat": -12.1075050,
+  "lon": -60.7375710,
+  "tags": {
+    "name": "Santa Clara",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762368,
+  "lat": -12.2404585,
+  "lon": -60.3946371,
+  "tags": {
+    "name": "Vilheninha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762372,
+  "lat": -12.7469470,
+  "lon": -60.8119030,
+  "tags": {
+    "name": "Porto EsperanÃ§a",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762376,
+  "lat": -12.4289380,
+  "lon": -60.5937380,
+  "tags": {
+    "name": "SÃ£o JoÃ£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762380,
+  "lat": -12.4329040,
+  "lon": -60.5521390,
+  "tags": {
+    "name": "Bom Jesus",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762384,
+  "lat": -12.7102920,
+  "lon": -60.2449840,
+  "tags": {
+    "name": "Nossa senhora Aparecida",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762407,
+  "lat": -13.4880100,
+  "lon": -61.5613160,
+  "tags": {
+    "name": "Campo dos Veados",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762414,
+  "lat": -13.5653580,
+  "lon": -60.9116950,
+  "tags": {
+    "name": "Santa Teresinha",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762419,
+  "lat": -13.3586710,
+  "lon": -60.6879740,
+  "tags": {
+    "name": "Vale do Escondido",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762422,
+  "lat": -13.2816440,
+  "lon": -60.3603300,
+  "tags": {
+    "name": "Alasca",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762425,
+  "lat": -13.4863540,
+  "lon": -60.4866710,
+  "tags": {
+    "name": "Barreiro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416762428,
+  "lat": -13.5616320,
+  "lon": -60.6254710,
+  "tags": {
+    "name": "RibeirÃ£o Alta",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 1847378484,
+  "lat": -12.7368536,
+  "lon": -60.1465555,
+  "tags": {
+    "name": "Vilhena",
+    "name:en": "Vilhena",
+    "name:ru": "ÐÐ¸Ð»ÑÐµÐ½Ð°",
+    "place": "city",
+    "population": "95832",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRVHA",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "website": "https://vilhena.ro.gov.br/",
+    "wikidata": "Q1749958",
+    "wikipedia": "pt:Vilhena"
+  }
+},
+{
+  "type": "node",
+  "id": 2795221437,
+  "lat": -9.2807187,
+  "lon": -63.4687580,
+  "tags": {
+    "name": "Triunfo",
+    "official_name": "Rio Preto do Candeias",
+    "place": "village",
+    "population": "4000"
+  }
+},
+{
+  "type": "node",
+  "id": 3224858957,
+  "lat": -13.3312164,
+  "lon": -62.0120663,
+  "tags": {
+    "name": "Laranjeira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3629204137,
+  "lat": -8.7006054,
+  "lon": -62.3199292,
+  "tags": {
+    "name": "Trindade",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 3685711781,
+  "lat": -8.6839631,
+  "lon": -63.1841154,
+  "tags": {
+    "fixme": "name",
+    "name": "Vila do Projeto JequitibÃ¡",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3933604329,
+  "lat": -10.1347110,
+  "lon": -65.1798750,
+  "tags": {
+    "name": "Nova Marechal Rondon",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3942266473,
+  "lat": -11.9107688,
+  "lon": -64.9934173,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3971922118,
+  "lat": -8.6571357,
+  "lon": -63.4130391,
+  "tags": {
+    "name": "Nova Vila Samuel",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3971996635,
+  "lat": -8.6076731,
+  "lon": -63.5399867,
+  "tags": {
+    "name": "Vila AlianÃ§a",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4060294527,
+  "lat": -10.2980648,
+  "lon": -65.1395861,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4114259395,
+  "lat": -9.4651512,
+  "lon": -62.2559851,
+  "tags": {
+    "name": "Amigos do Campo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4115158380,
+  "lat": -8.6732169,
+  "lon": -62.3716153,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4115158381,
+  "lat": -8.7339236,
+  "lon": -62.2515464,
+  "tags": {
+    "name": "SÃ£o Rafael",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4116850040,
+  "lat": -9.2219458,
+  "lon": -62.0431616,
+  "tags": {
+    "name": "Estrela Azul",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4119587695,
+  "lat": -12.4936898,
+  "lon": -60.7856902,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4119612161,
+  "lat": -12.2953027,
+  "lon": -61.0475598,
+  "tags": {
+    "name": "Boa EsperanÃ§a",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4309919198,
+  "lat": -9.0128408,
+  "lon": -64.5504791,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4309919204,
+  "lat": -9.0293203,
+  "lon": -64.5659920,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4311636485,
+  "lat": -9.1743796,
+  "lon": -61.7257532,
+  "tags": {
+    "name": "Santa Maria II",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4311650870,
+  "lat": -9.2506777,
+  "lon": -61.8234206,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4341064964,
+  "lat": -9.7711470,
+  "lon": -66.3551190,
+  "tags": {
+    "alt_name": "Extrema",
+    "name": "Extrema de RondÃ´nia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4352648082,
+  "lat": -9.5433795,
+  "lon": -66.3954617,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4354579046,
+  "lat": -9.5297206,
+  "lon": -66.3706522,
+  "tags": {
+    "name": "Aldeia Pachiuba",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4354718622,
+  "lat": -9.5184319,
+  "lon": -66.2203913,
+  "tags": {
+    "name": "Aldeia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4354718687,
+  "lat": -9.5452482,
+  "lon": -66.2699013,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4354718824,
+  "lat": -9.5077723,
+  "lon": -66.3010191,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4354764145,
+  "lat": -9.4980030,
+  "lon": -66.1064662,
+  "tags": {
+    "name": "Aldeia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4532459777,
+  "lat": -11.4891377,
+  "lon": -60.4663065,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4532459904,
+  "lat": -11.6604113,
+  "lon": -60.1179707,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4532460058,
+  "lat": -11.6388256,
+  "lon": -60.4513022,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4532587118,
+  "lat": -11.3570331,
+  "lon": -60.6715156,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910356,
+  "lat": -11.2204946,
+  "lon": -61.1851466,
+  "tags": {
+    "name": "Cacoal",
+    "place": "village",
+    "population": "88507"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910600,
+  "lat": -11.2359116,
+  "lon": -61.2631774,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910601,
+  "lat": -11.2465924,
+  "lon": -61.2949938,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910602,
+  "lat": -11.2421781,
+  "lon": -61.2973702,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910603,
+  "lat": -11.2207209,
+  "lon": -61.2981802,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910604,
+  "lat": -11.1942314,
+  "lon": -61.2995160,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910934,
+  "lat": -11.1038732,
+  "lon": -61.4087087,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910973,
+  "lat": -11.1088213,
+  "lon": -61.3352430,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544910974,
+  "lat": -11.1048734,
+  "lon": -61.3631098,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4544911470,
+  "lat": -11.0281040,
+  "lon": -61.4123954,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4545185039,
+  "lat": -11.3101780,
+  "lon": -61.1865650,
+  "tags": {
+    "name": "DivinÃ³polis",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4545185845,
+  "lat": -11.4123550,
+  "lon": -61.3710827,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4545215635,
+  "lat": -11.1012610,
+  "lon": -60.7522715,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4656903863,
+  "lat": -11.3373348,
+  "lon": -60.7999612,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4656903864,
+  "lat": -11.3682341,
+  "lon": -60.7874567,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4701160962,
+  "lat": -9.6874571,
+  "lon": -62.2140104,
+  "tags": {
+    "name": "Quinto BEC",
+    "place": "village",
+    "population": "1454"
+  }
+},
+{
+  "type": "node",
+  "id": 4701217562,
+  "lat": -13.0829856,
+  "lon": -62.2768751,
+  "tags": {
+    "alt_name": "Porto Rolim",
+    "name": "Rolim de Moura do GuaporÃ©",
+    "place": "village",
+    "population": "401"
+  }
+},
+{
+  "type": "node",
+  "id": 4701245458,
+  "lat": -12.4587182,
+  "lon": -61.9155714,
+  "tags": {
+    "name": "Flor da Serra",
+    "place": "village",
+    "population": "147"
+  }
+},
+{
+  "type": "node",
+  "id": 4701250671,
+  "lat": -12.0880250,
+  "lon": -62.1035532,
+  "tags": {
+    "name": "Santo AntÃ´nio d'Oeste",
+    "place": "village",
+    "population": "97"
+  }
+},
+{
+  "type": "node",
+  "id": 4701251311,
+  "lat": -12.4375981,
+  "lon": -62.0432410,
+  "tags": {
+    "name": "FiladÃ©lfia d'Oeste",
+    "place": "village",
+    "population": "106"
+  }
+},
+{
+  "type": "node",
+  "id": 4701251331,
+  "lat": -11.9201750,
+  "lon": -62.3145536,
+  "tags": {
+    "name": "Nova Gease d'Oeste",
+    "place": "village",
+    "population": "166"
+  }
+},
+{
+  "type": "node",
+  "id": 4709152474,
+  "lat": -10.7278583,
+  "lon": -62.7943961,
+  "tags": {
+    "description": "HabitaÃ§Ã£o IndÃ­gena",
+    "fixme": "name",
+    "name": "Maloca IndÃ­gena Quinze de",
+    "place": "hamlet",
+    "source": "IBGE/BC250"
+  }
+},
+{
+  "type": "node",
+  "id": 4709152475,
+  "lat": -12.2884983,
+  "lon": -61.0817472,
+  "tags": {
+    "description": "HabitaÃ§Ã£o IndÃ­gena",
+    "place": "hamlet",
+    "source": "IBGE/BC250"
+  }
+},
+{
+  "type": "node",
+  "id": 4709152476,
+  "lat": -11.1636101,
+  "lon": -65.0191084,
+  "tags": {
+    "description": "HabitaÃ§Ã£o IndÃ­gena",
+    "place": "hamlet",
+    "source": "IBGE/BC250"
+  }
+},
+{
+  "type": "node",
+  "id": 4709152477,
+  "lat": -11.2206762,
+  "lon": -64.9612049,
+  "tags": {
+    "description": "HabitaÃ§Ã£o IndÃ­gena",
+    "place": "hamlet",
+    "source": "IBGE/BC250"
+  }
+},
+{
+  "type": "node",
+  "id": 4793432554,
+  "lat": -12.9685631,
+  "lon": -60.8211319,
+  "tags": {
+    "name": "Santos Cosme e DamiÃ£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4793432555,
+  "lat": -13.0085999,
+  "lon": -61.1276352,
+  "tags": {
+    "name": "VitÃ³ria da UniÃ£o",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102416,
+  "lat": -12.9842564,
+  "lon": -60.2872324,
+  "tags": {
+    "name": "Nova Conquista",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102417,
+  "lat": -13.0103080,
+  "lon": -60.3502387,
+  "tags": {
+    "name": "Comunidade Santo AndrÃ©",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102418,
+  "lat": -13.2974926,
+  "lon": -60.7021958,
+  "tags": {
+    "name": "Novo Colorado",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102419,
+  "lat": -13.1507054,
+  "lon": -61.0181631,
+  "tags": {
+    "alt_name": "Comunidade SÃ£o Benedito",
+    "name": "Comunidade SÃ£o Vicente Palotti",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102420,
+  "lat": -13.3677921,
+  "lon": -60.7752434,
+  "tags": {
+    "alt_name": "Comunidade SÃ£o Vicente Palotte",
+    "name": "Comunidade SÃ£o Vicente Palotti",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102621,
+  "lat": -13.3751901,
+  "lon": -60.4165863,
+  "tags": {
+    "name": "Alto SÃ£o LuÃ­s",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794102622,
+  "lat": -13.6534370,
+  "lon": -60.7940998,
+  "tags": {
+    "name": "Vila Neide",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230044,
+  "lat": -8.9215712,
+  "lon": -61.5687159,
+  "tags": {
+    "name": "SÃ£o JoÃ£o",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230045,
+  "lat": -8.9422600,
+  "lon": -61.5900019,
+  "tags": {
+    "name": "Santana",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230046,
+  "lat": -8.9480255,
+  "lon": -61.6157511,
+  "tags": {
+    "name": "SÃ£o Domingos",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230047,
+  "lat": -8.9578605,
+  "lon": -61.6267374,
+  "tags": {
+    "name": "AlianÃ§a",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230048,
+  "lat": -8.9995718,
+  "lon": -61.6905954,
+  "tags": {
+    "name": "EspÃ­rito Santo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230049,
+  "lat": -8.9978127,
+  "lon": -61.5780070,
+  "tags": {
+    "name": "Mundo Novo",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230050,
+  "lat": -9.0234137,
+  "lon": -61.5571716,
+  "tags": {
+    "name": "Palometa",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230051,
+  "lat": -9.0389048,
+  "lon": -61.5669993,
+  "tags": {
+    "name": "Bela Vista",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230052,
+  "lat": -9.0487374,
+  "lon": -61.5834787,
+  "tags": {
+    "name": "Defumador",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230055,
+  "lat": -8.8975159,
+  "lon": -62.1805680,
+  "tags": {
+    "name": "Dois de Novembro",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230056,
+  "lat": -8.7808521,
+  "lon": -62.2662213,
+  "tags": {
+    "name": "Fortaleza",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230057,
+  "lat": -8.5451667,
+  "lon": -62.4673548,
+  "tags": {
+    "name": "Lago Verde",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230058,
+  "lat": -8.9475350,
+  "lon": -61.9884146,
+  "tags": {
+    "name": "Serafim",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230059,
+  "lat": -9.5216122,
+  "lon": -62.0717675,
+  "tags": {
+    "name": "Tancredo Neves",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230060,
+  "lat": -9.5626709,
+  "lon": -62.0497669,
+  "tags": {
+    "name": "Seringal TararÃ©",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230061,
+  "lat": -9.5769376,
+  "lon": -62.0163560,
+  "tags": {
+    "name": "Vila Rica",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230062,
+  "lat": -9.6693038,
+  "lon": -62.1019867,
+  "tags": {
+    "name": "SÃ£o Marcos",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230063,
+  "lat": -9.7469284,
+  "lon": -61.9836261,
+  "tags": {
+    "name": "Ouro Verde",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 4794230064,
+  "lat": -9.7704146,
+  "lon": -62.1723136,
+  "tags": {
+    "name": "Alto Alegre",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5079657800,
+  "lat": -9.7555326,
+  "lon": -66.6143067,
+  "tags": {
+    "alt_name": "Nova CalifÃ³rnia",
+    "name": "Vila Nova CalifÃ³rnia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5313705529,
+  "lat": -12.4506364,
+  "lon": -61.1040259,
+  "tags": {
+    "name": "Novo Plano",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5313758234,
+  "lat": -10.5417367,
+  "lon": -63.0181575,
+  "tags": {
+    "name": "Colina Verde",
+    "place": "village",
+    "population": "7800",
+    "population:date": "2022-01-01",
+    "source:population": "https://hospitaldeamor.com.br/site/colina-verde-ro-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 5343579349,
+  "lat": -13.4861247,
+  "lon": -61.0141455,
+  "tags": {
+    "fixme": "Needs a name",
+    "is_in:country": "Brasil",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5366911684,
+  "lat": -11.1858747,
+  "lon": -62.4616850,
+  "tags": {
+    "name": "Comunidade SÃ£o JosÃ©",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5366911685,
+  "lat": -11.2206683,
+  "lon": -62.5235796,
+  "tags": {
+    "name": "Comunidade Nossa Senhora Aparecida",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5366911686,
+  "lat": -11.1885059,
+  "lon": -62.4895049,
+  "tags": {
+    "name": "Comunidade Santa Luzia",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5366914315,
+  "lat": -11.1882060,
+  "lon": -62.1741843,
+  "tags": {
+    "name": "TancredÃ³polis",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5366915114,
+  "lat": -11.4547894,
+  "lon": -62.3867227,
+  "tags": {
+    "name": "Comunidade Santa Luzia",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5414379008,
+  "lat": -9.7549687,
+  "lon": -64.3180970,
+  "tags": {
+    "name": "Aldeia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5652553911,
+  "lat": -8.1652140,
+  "lon": -63.3200470,
+  "tags": {
+    "name": "NazarÃ©",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5652554051,
+  "lat": -8.4359390,
+  "lon": -63.4992779,
+  "tags": {
+    "name": "SÃ£o Carlos",
+    "place": "village",
+    "population": "1176",
+    "population:date": "2022",
+    "source:population": "IBGE, Censo 2022",
+    "wikidata": "Q18486299",
+    "wikipedia": "pt:SÃ£o Carlos (Porto Velho)"
+  }
+},
+{
+  "type": "node",
+  "id": 5676283174,
+  "lat": -11.6284840,
+  "lon": -61.1976010,
+  "tags": {
+    "name": "Itaporanga",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5680525257,
+  "lat": -12.4480349,
+  "lon": -60.5132351,
+  "tags": {
+    "alt_name": "Distrito de SÃ£o LourenÃ§o",
+    "name": "SÃ£o LourenÃ§o",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5703587838,
+  "lat": -11.5088426,
+  "lon": -62.4608856,
+  "tags": {
+    "name": "Terra Boa",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 6242115134,
+  "lat": -10.3999137,
+  "lon": -65.2973214,
+  "tags": {
+    "name": "Linha 02",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6242115135,
+  "lat": -10.3976625,
+  "lon": -65.2610330,
+  "tags": {
+    "name": "Linha 04",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6242115150,
+  "lat": -10.3954312,
+  "lon": -65.2249479,
+  "tags": {
+    "name": "Linha 06",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6242115151,
+  "lat": -10.3932039,
+  "lon": -65.1886514,
+  "tags": {
+    "name": "Linha 08",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6547670658,
+  "lat": -11.0267556,
+  "lon": -61.5490777,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6547688392,
+  "lat": -11.0431893,
+  "lon": -61.5433045,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6774899438,
+  "lat": -11.1910398,
+  "lon": -64.7564140,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6774899439,
+  "lat": -11.1832592,
+  "lon": -64.7999167,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6774899709,
+  "lat": -11.1829619,
+  "lon": -64.8346004,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6774899759,
+  "lat": -11.1814805,
+  "lon": -64.8528045,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6793901757,
+  "lat": -9.4181177,
+  "lon": -63.1192069,
+  "tags": {
+    "name": "Rei do Peixe",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7047532107,
+  "lat": -9.2925773,
+  "lon": -64.5454295,
+  "tags": {
+    "name": "Nova Mutum ParanÃ¡",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 7052398435,
+  "lat": -9.0773591,
+  "lon": -63.3083966,
+  "tags": {
+    "name": "Ponte do Jamari",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7069761301,
+  "lat": -8.3333943,
+  "lon": -62.8917701,
+  "tags": {
+    "name": "Nova EsperanÃ§a",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9127961206,
+  "lat": -12.3356871,
+  "lon": -62.8154123,
+  "tags": {
+    "name": "Aldeia Estaleiro",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10218387324,
+  "lat": -10.2603463,
+  "lon": -63.2986252,
+  "tags": {
+    "name": "Monte Negro",
+    "place": "town",
+    "population": "11548",
+    "population:date": "2023-08-31",
+    "ref:LOCODE": "BRMTN",
+    "source:population": "IBGE, DOU de 31/08/2023"
+  }
+},
+{
+  "type": "node",
+  "id": 11002504467,
+  "lat": -9.6306441,
+  "lon": -63.9664710,
+  "tags": {
+    "name": "Rio Pardo",
+    "place": "village",
+    "population": "7853"
+  }
+},
+{
+  "type": "node",
+  "id": 11163679489,
+  "lat": -10.1160799,
+  "lon": -63.4085268,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11228570951,
+  "lat": -10.1598607,
+  "lon": -63.3189476,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11228570952,
+  "lat": -10.1187878,
+  "lon": -63.3189655,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11270647041,
+  "lat": -10.7090238,
+  "lon": -63.4544711,
+  "tags": {
+    "place": "hamlet",
+    "population": "150"
+  }
+},
+{
+  "type": "node",
+  "id": 11270680338,
+  "lat": -10.5963426,
+  "lon": -63.5001260,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11308732075,
+  "lat": -10.0370141,
+  "lon": -63.3348876,
+  "tags": {
+    "name": "Vila Massangana",
+    "place": "village",
+    "population": "350"
+  }
+},
+{
+  "type": "node",
+  "id": 11308738408,
+  "lat": -10.0169618,
+  "lon": -63.4414356,
+  "tags": {
+    "name": "Vila SÃ£o SebastiÃ£o",
+    "place": "village",
+    "population": "200"
+  }
+},
+{
+  "type": "node",
+  "id": 11336887643,
+  "lat": -10.2729940,
+  "lon": -64.2880390,
+  "tags": {
+    "name": "JacinÃ³polis",
+    "official_name": "JacynÃ³polis",
+    "place": "village",
+    "population": "5840",
+    "population:date": "2022-06-01",
+    "source:population": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 11336895624,
+  "lat": -10.3420055,
+  "lon": -63.6570016,
+  "tags": {
+    "name": "Vila UniÃ£o",
+    "place": "village",
+    "population": "457"
+  }
+},
+{
+  "type": "node",
+  "id": 11336899512,
+  "lat": -10.2619148,
+  "lon": -64.0612476,
+  "tags": {
+    "name": "Rio Branco",
+    "place": "village",
+    "population": "2574"
+  }
+},
+{
+  "type": "node",
+  "id": 11336899518,
+  "lat": -9.7928219,
+  "lon": -63.7772580,
+  "tags": {
+    "name": "Marco Azul",
+    "place": "hamlet",
+    "population": "157"
+  }
+},
+{
+  "type": "node",
+  "id": 11336914075,
+  "lat": -10.0272267,
+  "lon": -63.9060661,
+  "tags": {
+    "name": "Marco 20",
+    "place": "hamlet",
+    "population": "178"
+  }
+},
+{
+  "type": "node",
+  "id": 11339453983,
+  "lat": -9.8073428,
+  "lon": -63.5295332,
+  "tags": {
+    "name": "Vila Ebesa",
+    "place": "village",
+    "population": "2500"
+  }
+},
+{
+  "type": "node",
+  "id": 11373959418,
+  "lat": -10.1955860,
+  "lon": -62.0194611,
+  "tags": {
+    "name": "Santa Rosa",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11395209293,
+  "lat": -10.2055075,
+  "lon": -63.1381640,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11396832321,
+  "lat": -9.8068613,
+  "lon": -62.6761319,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11415816223,
+  "lat": -10.5525048,
+  "lon": -63.1866544,
+  "tags": {
+    "name": "Aldeia Alto Jamari Uru-Eu-Wau-Wau",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11953794763,
+  "lat": -10.0298967,
+  "lon": -62.3483077,
+  "tags": {
+    "name": "Palmares do Oeste",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 12333452365,
+  "lat": -8.8069587,
+  "lon": -63.8988484,
+  "tags": {
+    "name": "Residencial Tulipas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13546404967,
+  "lat": -11.7252030,
+  "lon": -62.7162159,
+  "tags": {
+    "alt_name": "Linha Vinte e Cinco",
+    "name": "Linha 25",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 13574758071,
+  "lat": -12.0750122,
+  "lon": -64.0277463,
+  "tags": {
+    "name": "SÃ£o Domingos do GuaporÃ©",
+    "place": "village",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14011513734,
+  "lat": -10.3805280,
+  "lon": -64.9710670,
+  "tags": {
+    "name": "Palmeiras",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14011513735,
+  "lat": -10.3675440,
+  "lon": -64.8001470,
+  "tags": {
+    "name": "Nova DimensÃ£o",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14174213979,
+  "lat": -12.0646701,
+  "lon": -63.5474110,
+  "tags": {
+    "name": "Linha Santo AntÃ´nio",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174254143,
+  "lat": -12.1349981,
+  "lon": -63.7809564,
+  "tags": {
+    "name": "Linha 29",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174254144,
+  "lat": -12.0896814,
+  "lon": -63.7668801,
+  "tags": {
+    "name": "Linha 31",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174254145,
+  "lat": -12.0556049,
+  "lon": -63.7651635,
+  "tags": {
+    "name": "Linha Noventinha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174254146,
+  "lat": -12.0350394,
+  "lon": -63.7510872,
+  "tags": {
+    "name": "Linha 32",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174254147,
+  "lat": -12.0181660,
+  "lon": -63.7625887,
+  "tags": {
+    "name": "Linha 26",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174254148,
+  "lat": -12.0223950,
+  "lon": -63.7351227,
+  "tags": {
+    "name": "Linha 90",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270330,
+  "lat": -12.0853592,
+  "lon": -63.5766149,
+  "tags": {
+    "name": "Linha 2",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270331,
+  "lat": -11.9298367,
+  "lon": -63.3794405,
+  "tags": {
+    "name": "Linha 14",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270332,
+  "lat": -11.9593531,
+  "lon": -63.3190370,
+  "tags": {
+    "name": "Linha Manoel Correia",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270333,
+  "lat": -11.9693451,
+  "lon": -63.4199524,
+  "tags": {
+    "name": "Linha 12",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270334,
+  "lat": -11.9149516,
+  "lon": -63.5852838,
+  "tags": {
+    "name": "Linha 05C",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270335,
+  "lat": -11.9172820,
+  "lon": -63.5038841,
+  "tags": {
+    "name": "Linha 07",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270336,
+  "lat": -11.9148151,
+  "lon": -63.5422075,
+  "tags": {
+    "name": "Linha 06",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14174270337,
+  "lat": -11.9149725,
+  "lon": -63.5635901,
+  "tags": {
+    "name": "Linha 05",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022885,
+  "lat": -12.4609398,
+  "lon": -64.1762012,
+  "tags": {
+    "name": "Comunidade Quilombola Santa FÃ©",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022886,
+  "lat": -12.2586150,
+  "lon": -63.7704850,
+  "tags": {
+    "name": "Setor 12",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022887,
+  "lat": -12.3463738,
+  "lon": -64.0729526,
+  "tags": {
+    "name": "Cachoeirinha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022888,
+  "lat": -12.2408437,
+  "lon": -63.7501323,
+  "tags": {
+    "name": "Linha 29",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022889,
+  "lat": -12.4584937,
+  "lon": -64.1809058,
+  "tags": {
+    "name": "Linha Santa FÃ©",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022890,
+  "lat": -12.3828025,
+  "lon": -63.6785603,
+  "tags": {
+    "name": "Linha 91",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022891,
+  "lat": -12.2321096,
+  "lon": -63.8368535,
+  "tags": {
+    "name": "Linha 25",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022892,
+  "lat": -12.3944238,
+  "lon": -63.6845684,
+  "tags": {
+    "name": "Linha 95",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022893,
+  "lat": -12.3613821,
+  "lon": -63.7814284,
+  "tags": {
+    "name": "Linha 27",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022894,
+  "lat": -12.4529726,
+  "lon": -64.1601455,
+  "tags": {
+    "name": "Linha Santa Luzia",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022895,
+  "lat": -12.4335588,
+  "lon": -64.1639331,
+  "tags": {
+    "name": "Linha Santa Isabel",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022896,
+  "lat": -12.3235670,
+  "lon": -64.0312387,
+  "tags": {
+    "name": "Linha 22",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022897,
+  "lat": -12.3634780,
+  "lon": -64.0075495,
+  "tags": {
+    "name": "Linha 21 G",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022898,
+  "lat": -12.4343971,
+  "lon": -64.0113260,
+  "tags": {
+    "name": "Linha Macaco Preto",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209022899,
+  "lat": -12.4014864,
+  "lon": -64.0464842,
+  "tags": {
+    "name": "Linha 21",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175149,
+  "lat": -12.3052026,
+  "lon": -64.3770505,
+  "tags": {
+    "name": "Reserva do Forte",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175150,
+  "lat": -12.2880109,
+  "lon": -64.3228914,
+  "tags": {
+    "name": "Linha 6",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175151,
+  "lat": -12.2842371,
+  "lon": -64.4402647,
+  "tags": {
+    "name": "Linha 18",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175152,
+  "lat": -12.2900237,
+  "lon": -64.3671800,
+  "tags": {
+    "name": "Linha Km 15",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175153,
+  "lat": -12.2881787,
+  "lon": -64.3979074,
+  "tags": {
+    "name": "Linha 16",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175175,
+  "lat": -12.2999615,
+  "lon": -64.4743395,
+  "tags": {
+    "name": "Linha 20",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175176,
+  "lat": -12.2906946,
+  "lon": -64.3036653,
+  "tags": {
+    "name": "Linha 4",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209175177,
+  "lat": -12.2790794,
+  "lon": -64.3403149,
+  "tags": {
+    "name": "Linha 8",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340525,
+  "lat": -12.1058999,
+  "lon": -64.3762779,
+  "tags": {
+    "name": "Assentamento Extrativista Comunidade Ilha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340526,
+  "lat": -12.2282929,
+  "lon": -64.2719079,
+  "tags": {
+    "name": "Serrinha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340527,
+  "lat": -12.1330682,
+  "lon": -64.3682958,
+  "tags": {
+    "name": "Serra Grande",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340528,
+  "lat": -12.1936468,
+  "lon": -64.2740321,
+  "tags": {
+    "name": "Linha Km 28",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340529,
+  "lat": -12.1440604,
+  "lon": -64.3479541,
+  "tags": {
+    "name": "Linha 10",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340530,
+  "lat": -12.1061097,
+  "lon": -64.3707579,
+  "tags": {
+    "name": "Linha 33",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340531,
+  "lat": -12.2174088,
+  "lon": -64.3747330,
+  "tags": {
+    "name": "Linha 12",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340532,
+  "lat": -12.2166329,
+  "lon": -64.3594981,
+  "tags": {
+    "name": "Linha 11",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340533,
+  "lat": -12.1504376,
+  "lon": -64.2918207,
+  "tags": {
+    "name": "Linha Km 33",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340534,
+  "lat": -12.2240148,
+  "lon": -64.2176629,
+  "tags": {
+    "name": "Linha 7 do PÃ© de Galinha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340535,
+  "lat": -12.2072688,
+  "lon": -64.1938985,
+  "tags": {
+    "name": "Linha PÃ© de Galinha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340536,
+  "lat": -12.1796361,
+  "lon": -64.2397213,
+  "tags": {
+    "name": "Linha CautÃ¡rio",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209340537,
+  "lat": -12.1088581,
+  "lon": -64.2955327,
+  "tags": {
+    "name": "Linha Oito",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369622,
+  "lat": -11.9285930,
+  "lon": -64.1049678,
+  "tags": {
+    "name": "ColocaÃ§Ã£o Rabo do Galo",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369623,
+  "lat": -11.9513630,
+  "lon": -64.1718426,
+  "tags": {
+    "name": "Comunidade Logo Verde",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369624,
+  "lat": -11.8965958,
+  "lon": -64.0914220,
+  "tags": {
+    "name": "Comunidade Ãguas Claras",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369625,
+  "lat": -11.8996245,
+  "lon": -64.1460693,
+  "tags": {
+    "name": "Comunidade VitÃ³ria RÃ©gia",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369626,
+  "lat": -11.9161299,
+  "lon": -64.1627526,
+  "tags": {
+    "name": "Comunidade CanindÃ©",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369627,
+  "lat": -11.8773253,
+  "lon": -64.1356194,
+  "tags": {
+    "name": "Comunidade Laranjal",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369628,
+  "lat": -11.8916247,
+  "lon": -63.9601708,
+  "tags": {
+    "name": "Assentamento ConceiÃ§Ã£o",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369629,
+  "lat": -11.8666788,
+  "lon": -63.9672090,
+  "tags": {
+    "name": "Linha Dez",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369630,
+  "lat": -11.9033828,
+  "lon": -63.9650632,
+  "tags": {
+    "name": "Linha Quatro",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209369631,
+  "lat": -11.8818294,
+  "lon": -63.9660287,
+  "tags": {
+    "name": "Linha Nove",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209472987,
+  "lat": -12.3283258,
+  "lon": -64.1149235,
+  "tags": {
+    "name": "Linha L",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209472988,
+  "lat": -12.3789041,
+  "lon": -64.1812708,
+  "tags": {
+    "name": "Gleba ConceiÃ§Ã£o",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209500747,
+  "lat": -12.0566121,
+  "lon": -64.0683175,
+  "tags": {
+    "name": "PrÃ­ncipe da Beira",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209500748,
+  "lat": -11.9791793,
+  "lon": -64.0269417,
+  "tags": {
+    "name": "Linha 18",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209500749,
+  "lat": -11.9800084,
+  "lon": -63.9799548,
+  "tags": {
+    "name": "Linha 62",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209500750,
+  "lat": -12.0237067,
+  "lon": -64.0722657,
+  "tags": {
+    "name": "Linha 14",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209500751,
+  "lat": -12.0049857,
+  "lon": -64.0383089,
+  "tags": {
+    "name": "Linha dos Mineiros",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209500752,
+  "lat": -12.0742332,
+  "lon": -64.1067803,
+  "tags": {
+    "name": "Linha 52",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209525608,
+  "lat": -12.3601454,
+  "lon": -64.1391492,
+  "tags": {
+    "name": "Linha Nova EsperanÃ§a",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209525630,
+  "lat": -12.3209258,
+  "lon": -64.1715503,
+  "tags": {
+    "name": "Linha Km 10",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209525665,
+  "lat": -12.2232599,
+  "lon": -64.0861702,
+  "tags": {
+    "name": "Linha Km 58",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209525666,
+  "lat": -12.2883462,
+  "lon": -64.0935520,
+  "tags": {
+    "name": "Linha 23",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209537250,
+  "lat": -12.4072389,
+  "lon": -64.3031503,
+  "tags": {
+    "name": "Biriba",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209537251,
+  "lat": -12.4132744,
+  "lon": -64.3384695,
+  "tags": {
+    "name": "Linha MourÃ£o",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209537252,
+  "lat": -12.3926738,
+  "lon": -64.2600525,
+  "tags": {
+    "name": "Linha Biriba",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209537253,
+  "lat": -12.1175437,
+  "lon": -64.0343286,
+  "tags": {
+    "name": "Linha 58",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14209537254,
+  "lat": -12.1612617,
+  "lon": -64.1393424,
+  "tags": {
+    "name": "Linha 7",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14225624595,
+  "lat": -9.4079645,
+  "lon": -61.9743705,
+  "tags": {
+    "name": "Linha LJ 4",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302802,
+  "lat": -11.1555137,
+  "lon": -62.3966682,
+  "tags": {
+    "name": "Gleba D Jaru Uaru",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302808,
+  "lat": -11.4126732,
+  "lon": -62.5253928,
+  "tags": {
+    "name": "Linha 106",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302809,
+  "lat": -11.3573604,
+  "lon": -62.5613881,
+  "tags": {
+    "name": "Linha 48",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302810,
+  "lat": -11.3584544,
+  "lon": -62.4630261,
+  "tags": {
+    "name": "Linha 64",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302811,
+  "lat": -11.3564979,
+  "lon": -62.4877024,
+  "tags": {
+    "name": "Linha 56",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302812,
+  "lat": -11.3526691,
+  "lon": -62.5246954,
+  "tags": {
+    "name": "Linha 52",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302813,
+  "lat": -11.2704835,
+  "lon": -62.4511385,
+  "tags": {
+    "name": "Linha 60",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302814,
+  "lat": -11.2021880,
+  "lon": -62.4387789,
+  "tags": {
+    "name": "Linha Quatorzinha",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302815,
+  "lat": -11.2062715,
+  "lon": -62.4183083,
+  "tags": {
+    "name": "Linha 14",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14284302816,
+  "lat": -11.2039772,
+  "lon": -62.4564386,
+  "tags": {
+    "name": "Linha 15",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14355060946,
+  "lat": -11.9204943,
+  "lon": -63.5833526,
+  "tags": {
+    "name": "Assentamento Gogo da OnÃ§a",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14355060947,
+  "lat": -11.8663428,
+  "lon": -63.5526468,
+  "tags": {
+    "name": "Assentamento",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14355060949,
+  "lat": -12.0788547,
+  "lon": -63.7583399,
+  "tags": {
+    "name": "Gleba ConceiÃ§Ã£o",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+}
+
+  ]
+}

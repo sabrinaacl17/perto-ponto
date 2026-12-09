@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-09T03:07:05.361Z",
+  "warnings": [],
+  "localities": {
+    "total": 56,
+    "with_coords": 25
+  },
+  "localities_without_coords": [
+    "Filadélfia d'Oeste (Alta Floresta D'Oeste)",
+    "Izidolândia (Alta Floresta D'Oeste)",
+    "Rolim de Moura do Guaporé (Alta Floresta D'Oeste)",
+    "Santo Antônio d'Oeste (Alta Floresta D'Oeste)",
+    "Tancredópolis (Alvorada D'Oeste)",
+    "Divinópolis (Cacoal)",
+    "Rio Preto do Candeias (Candeias do Jamari)",
+    "Real Forte Príncipe da Beira (Costa Marques)",
+    "São Domingos do Guaporé (Costa Marques)",
+    "Novo Paraíso (Espigão D'Oeste)",
+    "Nova Esperança (Espigão D'Oeste)",
+    "Iata (Guajará-Mirim)",
+    "Tarilândia (Jaru)",
+    "Jacynópolis (Nova Mamoré)",
+    "Nova Dimensão (Nova Mamoré)",
+    "Migrantinópolis (Novo Horizonte do Oeste)",
+    "Rondominas (Ouro Preto do Oeste)",
+    "Abunã (Porto Velho)",
+    "Demarcação (Porto Velho)",
+    "Extrema (Porto Velho)",
+    "Fortaleza do Abunã (Porto Velho)",
+    "Jaci Paraná (Porto Velho)",
+    "Mutum Paraná (Porto Velho)",
+    "Nazaré (Porto Velho)",
+    "Nova Califórnia (Porto Velho)",
+    "São Carlos (Porto Velho)",
+    "Vista Alegre do Abunã (Porto Velho)",
+    "Estrela de Rondônia (Presidente Médici)",
+    "Vila Bandeira Branca (Presidente Médici)",
+    "Santo Antônio do Guaporé (São Francisco do Guaporé)",
+    "Santana do Guaporé (São Miguel do Guaporé)"
+  ],
+  "cnes": {
+    "source": "https://apidadosabertos.saude.gov.br/cnes/estabelecimentos",
+    "fetched_at": "2026-12-08T23:47:02.401Z",
+    "raw_rows": 6221,
+    "imported": 1700,
+    "excluded": {
+      "desabilitados": 1340,
+      "consultorios": 3181,
+      "sem_municipio": 0
+    },
+    "coords_discarded_outside_municipality": 14,
+    "without_coords": 14,
+    "by_type": {
+      "unidade-basica": 361,
+      "policlinica": 31,
+      "hospital-geral": 104,
+      "hospital-especializado": 8,
+      "unidade-mista": 4,
+      "pronto-socorro": 1,
+      "clinica-especializada": 588,
+      "reabilitacao": 82,
+      "centro-de-imagem": 45,
+      "laboratorio": 291,
+      "apoio-diagnostico": 97,
+      "hospital-dia": 19,
+      "hemoterapia": 27,
+      "caps": 26,
+      "apoio-saude-familia": 3,
+      "pronto-atendimento": 13
+    },
+    "type_inferred_from_name": 389
+  },
+  "municipalities": 52,
+  "health_regions": [
+    {
+      "id": 11001,
+      "name": "Vale do Jamari",
+      "slug": "vale-do-jamari",
+      "municipalities": [
+        "Ariquemes",
+        "Machadinho D'Oeste",
+        "Rio Crespo",
+        "Alto Paraíso",
+        "Buritis",
+        "Cacaulândia",
+        "Campo Novo de Rondônia",
+        "Cujubim",
+        "Monte Negro"
+      ]
+    },
+    {
+      "id": 11002,
+      "name": "Café",
+      "slug": "cafe",
+      "municipalities": [
+        "Cacoal",
+        "Espigão D'Oeste",
+        "Pimenta Bueno",
+        "Ministro Andreazza",
+        "Primavera de Rondônia",
+        "São Felipe D'Oeste"
+      ]
+    },
+    {
+      "id": 11003,
+      "name": "Central",
+      "slug": "central",
+      "municipalities": [
+        "Jaru",
+        "Ji-Paraná",
+        "Ouro Preto do Oeste",
+        "Presidente Médici",
+        "São Miguel do Guaporé",
+        "Alvorada D'Oeste",
+        "Governador Jorge Teixeira",
+        "Mirante da Serra",
+        "Nova União",
+        "Teixeirópolis",
+        "Theobroma",
+        "Urupá",
+        "Vale do Anari",
+        "Vale do Paraíso"
+      ]
+    },
+    {
+      "id": 11004,
+      "name": "Madeira-Mamoré",
+      "slug": "madeira-mamore",
+      "municipalities": [
+        "Guajará-Mirim",
+        "Porto Velho",
+        "Nova Mamoré",
+        "Candeias do Jamari",
+        "Itapuã do Oeste"
+      ]
+    },
+    {
+      "id": 11005,
+      "name": "Zona da Mata",
+      "slug": "zona-da-mata",
+      "municipalities": [
+        "Alta Floresta D'Oeste",
+        "Nova Brasilândia D'Oeste",
+        "Rolim de Moura",
+        "Santa Luzia D'Oeste",
+        "Alto Alegre dos Parecis",
+        "Novo Horizonte do Oeste",
+        "Castanheiras",
+        "Parecis"
+      ]
+    },
+    {
+      "id": 11006,
+      "name": "Cone Sul",
+      "slug": "cone-sul",
+      "municipalities": [
+        "Cabixi",
+        "Cerejeiras",
+        "Colorado do Oeste",
+        "Corumbiara",
+        "Vilhena",
+        "Chupinguaia",
+        "Pimenteiras do Oeste"
+      ]
+    },
+    {
+      "id": 11007,
+      "name": "Vale do Guaporé",
+      "slug": "vale-do-guapore",
+      "municipalities": [
+        "Costa Marques",
+        "São Francisco do Guaporé",
+        "Seringueiras"
+      ]
+    }
+  ],
+  "population_total": 1581196,
+  "specialties": {
+    "especialidade_medica": 55,
+    "area_atuacao": 64,
+    "profissao": 9,
+    "servico": 4
+  },
+  "nearest_check": [
+    {
+      "name": "Theobroma",
+      "km": 25
+    },
+    {
+      "name": "Governador Jorge Teixeira",
+      "km": 35
+    },
+    {
+      "name": "Vale do Paraíso",
+      "km": 37
+    },
+    {
+      "name": "Ouro Preto do Oeste",
+      "km": 40
+    },
+    {
+      "name": "Cacaulândia",
+      "km": 48
+    }
+  ]
+}

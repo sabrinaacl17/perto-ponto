@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "endocrinologia",
+    "label": "Endocrinologia",
+    "icon_key": "tireoide",
+    "body_area": "Glândulas e hormônios",
+    "description": "Cuida das glândulas que produzem hormônios — como tireoide, hipófise, suprarrenais e pâncreas — e do metabolismo.",
+    "how_it_works": "Avalia e acompanha condições como diabetes, alterações da tireoide, obesidade, osteoporose e distúrbios hormonais, com consulta, exames laboratoriais e de imagem e acompanhamento de longo prazo.",
+    "specialties": ["endocrinologia-e-metabologia"],
+    "note": null
+  },
+  {
+    "slug": "cirurgia-plastica-facial",
+    "label": "Cirurgia plástica facial",
+    "icon_key": "face",
+    "body_area": "Face",
+    "description": "Procedimentos cirúrgicos reparadores e estéticos da face, como correções após traumas, tumores ou malformações e cirurgias de pálpebras, nariz e orelhas.",
+    "how_it_works": "Consulta de avaliação, planejamento cirúrgico, procedimento em ambiente hospitalar ou ambulatorial e acompanhamento pós-operatório.",
+    "specialties": ["cirurgia-plastica"],
+    "note": "No Brasil, a especialidade médica reconhecida é a Cirurgia Plástica; a face é uma das suas áreas de foco."
+  },
+  {
+    "slug": "radiologia",
+    "label": "Radiologia",
+    "icon_key": "raio-x",
+    "body_area": "Exames de imagem",
+    "description": "Realiza e interpreta exames de imagem, como raio-X, ultrassonografia, tomografia, ressonância magnética e mamografia.",
+    "how_it_works": "Os exames costumam ser solicitados por outro profissional. O radiologista executa ou supervisiona o exame e emite o laudo; alguns procedimentos guiados por imagem também são feitos pela especialidade.",
+    "specialties": ["radiologia-e-diagnostico-por-imagem"],
+    "note": "Nome completo da especialidade: Radiologia e Diagnóstico por Imagem."
+  },
+  {
+    "slug": "neurologia",
+    "label": "Neurologia",
+    "icon_key": "cerebro",
+    "body_area": "Cérebro e nervos",
+    "description": "Diagnostica e trata doenças do cérebro, da medula espinhal, dos nervos e dos músculos.",
+    "how_it_works": "Acompanha condições como enxaqueca, epilepsia, AVC, doença de Parkinson, demências e neuropatias, com exame neurológico, exames complementares e tratamento clínico (sem cirurgia).",
+    "specialties": ["neurologia"],
+    "note": null
+  },
+  {
+    "slug": "neurocirurgia",
+    "label": "Neurocirurgia",
+    "icon_key": "coluna-cerebro",
+    "body_area": "Cérebro e coluna",
+    "description": "Tratamento cirúrgico de doenças do cérebro, da coluna vertebral, da medula e dos nervos periféricos.",
+    "how_it_works": "Avalia casos como tumores, hérnias de disco com indicação cirúrgica, traumas cranianos e aneurismas; realiza a cirurgia e acompanha o pós-operatório, muitas vezes junto à Neurologia.",
+    "specialties": ["neurocirurgia"],
+    "note": null
+  },
+  {
+    "slug": "otologia",
+    "label": "Otologia",
+    "icon_key": "ouvido",
+    "body_area": "Ouvido",
+    "description": "Cuida da audição e do equilíbrio: ouvido externo, médio e interno.",
+    "how_it_works": "Avalia perda auditiva, zumbido, otites, tontura e vertigem, com exame clínico e exames como a audiometria; pode indicar tratamento clínico ou cirúrgico.",
+    "specialties": ["otorrinolaringologia"],
+    "note": "Otologia é a área da Otorrinolaringologia dedicada ao ouvido. O especialista registrado no CRM é o otorrinolaringologista."
+  },
+  {
+    "slug": "oftalmologia",
+    "label": "Oftalmologia",
+    "icon_key": "olho",
+    "body_area": "Olhos",
+    "description": "Cuida da saúde dos olhos e da visão.",
+    "how_it_works": "Faz exames de acuidade visual e de fundo de olho, prescreve óculos e lentes e trata ou opera condições como catarata, glaucoma, doenças da retina e estrabismo.",
+    "specialties": ["oftalmologia"],
+    "note": null
+  },
+  {
+    "slug": "rinologia",
+    "label": "Rinologia",
+    "icon_key": "nariz",
+    "body_area": "Nariz e seios da face",
+    "description": "Cuida do nariz e dos seios da face.",
+    "how_it_works": "Avalia obstrução nasal, rinites, sinusites, desvio de septo e alterações do olfato, com exame clínico e endoscopia nasal; pode indicar tratamento clínico ou cirúrgico.",
+    "specialties": ["otorrinolaringologia"],
+    "note": "Rinologia é a área da Otorrinolaringologia dedicada ao nariz. O especialista registrado no CRM é o otorrinolaringologista."
+  },
+  {
+    "slug": "odontologia",
+    "label": "Odontologia",
+    "icon_key": "dente",
+    "body_area": "Boca e dentes",
+    "description": "Cuida da saúde dos dentes, das gengivas, da boca e das estruturas da face ligadas à mastigação.",
+    "how_it_works": "Prevenção, limpeza, restaurações, tratamento de canal, próteses, ortodontia e cirurgias bucais, conforme a especialidade odontológica de cada profissional.",
+    "specialties": ["odontologia"],
+    "note": "A Odontologia é uma profissão da saúde com conselho próprio (CRO); não é uma especialidade médica."
+  },
+  {
+    "slug": "cardiologia",
+    "label": "Cardiologia",
+    "icon_key": "coracao",
+    "body_area": "Coração e vasos",
+    "description": "Cuida do coração e dos vasos sanguíneos.",
+    "how_it_works": "Avalia e acompanha hipertensão, arritmias, insuficiência cardíaca e doença coronariana, com exames como eletrocardiograma, ecocardiograma e teste ergométrico.",
+    "specialties": ["cardiologia"],
+    "note": null
+  },
+  {
+    "slug": "gastroenterologia",
+    "label": "Gastroenterologia",
+    "icon_key": "estomago",
+    "body_area": "Aparelho digestivo",
+    "description": "Cuida do aparelho digestivo: esôfago, estômago, intestinos, fígado, vesícula e pâncreas.",
+    "how_it_works": "Trata refluxo, gastrite, alterações intestinais e doenças inflamatórias, com consulta e exames como endoscopia e colonoscopia, quando indicados.",
+    "specialties": ["gastroenterologia"],
+    "note": null
+  },
+  {
+    "slug": "pneumologia",
+    "label": "Pneumologia",
+    "icon_key": "pulmoes",
+    "body_area": "Pulmões",
+    "description": "Cuida dos pulmões e das vias respiratórias.",
+    "how_it_works": "Acompanha asma, DPOC, pneumonias, tuberculose e distúrbios respiratórios do sono, com exames como espirometria e imagem do tórax.",
+    "specialties": ["pneumologia"],
+    "note": null
+  },
+  {
+    "slug": "hepatologia",
+    "label": "Hepatologia",
+    "icon_key": "figado",
+    "body_area": "Fígado e vias biliares",
+    "description": "Dedica-se ao fígado, à vesícula e às vias biliares.",
+    "how_it_works": "Acompanha hepatites, esteatose (gordura no fígado), cirrose e outras doenças do fígado, com exames de sangue e de imagem e procedimentos específicos quando necessário.",
+    "specialties": ["hepatologia", "gastroenterologia"],
+    "note": "Hepatologia é uma área de atuação médica, exercida por especialistas como gastroenterologistas; não é uma especialidade isolada."
+  },
+  {
+    "slug": "ginecologia",
+    "label": "Ginecologia",
+    "icon_key": "utero",
+    "body_area": "Saúde da mulher",
+    "description": "Cuida do sistema reprodutor feminino e acompanha a gestação (obstetrícia).",
+    "how_it_works": "Consultas preventivas, exame citopatológico, planejamento reprodutivo, pré-natal, tratamento de alterações ginecológicas e hormonais e cirurgias quando indicadas.",
+    "specialties": ["ginecologia-e-obstetricia"],
+    "note": "Nome completo da especialidade: Ginecologia e Obstetrícia."
+  },
+  {
+    "slug": "urologia",
+    "label": "Urologia",
+    "icon_key": "bexiga",
+    "body_area": "Sistema urinário",
+    "description": "Cuida do sistema urinário de todas as pessoas e do sistema reprodutor masculino.",
+    "how_it_works": "Avalia cálculos renais, infecções urinárias de repetição e alterações da próstata e da bexiga, com exame clínico, exames de imagem e cirurgia quando indicada.",
+    "specialties": ["urologia"],
+    "note": null
+  },
+  {
+    "slug": "ortopedia",
+    "label": "Ortopedia",
+    "icon_key": "osso",
+    "body_area": "Ossos e articulações",
+    "description": "Cuida de ossos, articulações, músculos, tendões e ligamentos.",
+    "how_it_works": "Trata fraturas, entorses, dores na coluna e nas articulações, lesões esportivas e deformidades, com tratamento clínico, imobilização, reabilitação orientada e cirurgia quando necessária.",
+    "specialties": ["ortopedia-e-traumatologia"],
+    "note": "Nome completo da especialidade: Ortopedia e Traumatologia."
+  },
+  {
+    "slug": "dermatologia",
+    "label": "Dermatologia",
+    "icon_key": "pele",
+    "body_area": "Pele, cabelo e unhas",
+    "description": "Cuida da pele, do cabelo e das unhas.",
+    "how_it_works": "Avalia manchas, pintas, acne, alergias de pele, infecções e queda de cabelo; faz prevenção e diagnóstico do câncer de pele e procedimentos dermatológicos.",
+    "specialties": ["dermatologia"],
+    "note": null
+  },
+  {
+    "slug": "psiquiatria",
+    "label": "Psiquiatria",
+    "icon_key": "mente",
+    "body_area": "Saúde mental",
+    "description": "Cuida da saúde mental: emoções, comportamento e pensamento.",
+    "how_it_works": "Avalia e trata depressão, ansiedade, transtorno bipolar, dependência química e outros quadros, com consultas, medicamentos quando indicados e trabalho conjunto com a Psicologia.",
+    "specialties": ["psiquiatria", "psicologia"],
+    "note": null
+  },
+  {
+    "slug": "pediatria",
+    "label": "Pediatria",
+    "icon_key": "crianca",
+    "body_area": "Crianças e adolescentes",
+    "description": "Cuida da saúde de bebês, crianças e adolescentes.",
+    "how_it_works": "Acompanha crescimento e desenvolvimento, vacinação, alimentação e as doenças da infância, do nascimento à adolescência.",
+    "specialties": ["pediatria"],
+    "note": null
+  },
+  {
+    "slug": "nefrologia",
+    "label": "Nefrologia",
+    "icon_key": "rins",
+    "body_area": "Rins",
+    "description": "Cuida dos rins e do equilíbrio de líquidos e sais do corpo.",
+    "how_it_works": "Acompanha doença renal crônica, hipertensão ligada aos rins, cálculos e pessoas em diálise ou transplante renal.",
+    "specialties": ["nefrologia"],
+    "note": null
+  },
+  {
+    "slug": "reumatologia",
+    "label": "Reumatologia",
+    "icon_key": "articulacoes",
+    "body_area": "Articulações",
+    "description": "Cuida de doenças das articulações, dos músculos e do tecido conjuntivo, muitas delas autoimunes.",
+    "how_it_works": "Avalia artrite reumatoide, lúpus, gota, fibromialgia, artrose e outras doenças, com exames clínicos e laboratoriais e tratamento de longo prazo.",
+    "specialties": ["reumatologia"],
+    "note": null
+  },
+  {
+    "slug": "mastologia",
+    "label": "Mastologia",
+    "icon_key": "mama",
+    "body_area": "Mamas",
+    "description": "Cuida da saúde das mamas.",
+    "how_it_works": "Faz rastreamento e diagnóstico de alterações mamárias, acompanha nódulos e realiza o tratamento cirúrgico do câncer de mama, junto a outras especialidades.",
+    "specialties": ["mastologia"],
+    "note": null
+  },
+  {
+    "slug": "clinica-medica",
+    "label": "Clínica médica",
+    "icon_key": "estetoscopio",
+    "body_area": "Adulto — visão integral",
+    "description": "Atendimento clínico do adulto, com visão integral da saúde.",
+    "how_it_works": "Avalia sintomas gerais, acompanha doenças crônicas como hipertensão e diabetes, solicita exames e encaminha a outras especialidades quando necessário. Costuma ser um bom ponto de partida.",
+    "specialties": ["clinica-medica"],
+    "note": null
+  },
+  {
+    "slug": "medicina-de-familia",
+    "label": "Medicina de família",
+    "icon_key": "familia",
+    "body_area": "Pessoas, famílias e comunidade",
+    "description": "Cuidado contínuo de pessoas e famílias de todas as idades, no contexto da comunidade.",
+    "how_it_works": "Atua sobretudo na atenção primária, como nas Unidades Básicas de Saúde, com prevenção, acompanhamento de condições comuns e coordenação do cuidado com outros serviços.",
+    "specialties": ["medicina-de-familia-e-comunidade"],
+    "note": "Nome completo da especialidade: Medicina de Família e Comunidade."
+  }
+]

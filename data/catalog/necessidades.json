@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "dor-de-cabeca",
+    "term": "Dor de cabeça",
+    "synonyms": ["enxaqueca", "cefaleia", "dor na cabeça", "cabeça doendo"],
+    "specialties": ["clinica-medica", "medicina-de-familia-e-comunidade", "neurologia"],
+    "guidance": "Dores de cabeça frequentes costumam ser avaliadas primeiro na clínica médica ou na medicina de família, que podem encaminhar à neurologia.",
+    "red_flag": "Dor de cabeça súbita e muito intensa, com fraqueza, fala enrolada, confusão ou desmaio, exige atendimento de urgência: ligue 192 (SAMU)."
+  },
+  {
+    "slug": "dor-na-coluna",
+    "term": "Dor na coluna",
+    "synonyms": ["dor nas costas", "dor lombar", "lombalgia", "hérnia de disco", "ciática", "dor no pescoço"],
+    "specialties": ["ortopedia-e-traumatologia", "clinica-medica", "medicina-fisica-e-reabilitacao", "fisioterapia"],
+    "guidance": "A ortopedia avalia dores na coluna; a fisioterapia e a medicina física e reabilitação ajudam na recuperação.",
+    "red_flag": "Dor nas costas após queda ou acidente, ou com perda de força nas pernas ou de controle da urina, exige atendimento de urgência."
+  },
+  {
+    "slug": "problemas-cardiacos",
+    "term": "Problemas cardíacos",
+    "synonyms": ["coração", "palpitação", "pressão alta", "hipertensão", "arritmia", "coração acelerado"],
+    "specialties": ["cardiologia", "clinica-medica"],
+    "guidance": "A cardiologia cuida do coração; a clínica médica acompanha a pressão alta e pode encaminhar.",
+    "red_flag": "Dor ou aperto no peito, falta de ar intensa ou desmaio: ligue 192 (SAMU) imediatamente."
+  },
+  {
+    "slug": "dificuldades-respiratorias",
+    "term": "Dificuldades respiratórias",
+    "synonyms": ["falta de ar", "tosse", "tosse persistente", "asma", "bronquite", "chiado no peito", "respiração"],
+    "specialties": ["pneumologia", "clinica-medica", "alergia-e-imunologia"],
+    "guidance": "A pneumologia cuida dos pulmões; a clínica médica é um bom primeiro atendimento.",
+    "red_flag": "Falta de ar intensa, lábios arroxeados ou dificuldade para falar exigem atendimento de urgência: ligue 192."
+  },
+  {
+    "slug": "alteracoes-de-visao",
+    "term": "Alterações de visão",
+    "synonyms": ["visão embaçada", "vista cansada", "enxergar mal", "óculos", "olho vermelho", "catarata", "glaucoma"],
+    "specialties": ["oftalmologia"],
+    "guidance": "A oftalmologia avalia a visão e a saúde dos olhos.",
+    "red_flag": "Perda súbita da visão ou dor intensa no olho exige atendimento de urgência."
+  },
+  {
+    "slug": "dores-articulares",
+    "term": "Dores articulares",
+    "synonyms": ["dor nas juntas", "dor no joelho", "artrite", "artrose", "inchaço nas juntas", "gota", "reumatismo"],
+    "specialties": ["reumatologia", "ortopedia-e-traumatologia", "clinica-medica"],
+    "guidance": "A reumatologia avalia doenças das articulações; a ortopedia, lesões e desgaste.",
+    "red_flag": null
+  },
+  {
+    "slug": "problemas-hormonais",
+    "term": "Problemas hormonais",
+    "synonyms": ["tireoide", "diabetes", "açúcar no sangue", "hormônio", "obesidade", "metabolismo"],
+    "specialties": ["endocrinologia-e-metabologia", "clinica-medica"],
+    "guidance": "A endocrinologia cuida de hormônios e metabolismo; a clínica médica pode iniciar a investigação.",
+    "red_flag": null
+  },
+  {
+    "slug": "saude-mental",
+    "term": "Ansiedade e saúde mental",
+    "synonyms": ["ansiedade", "depressão", "tristeza", "insônia", "estresse", "pânico", "saúde emocional"],
+    "specialties": ["psiquiatria", "psicologia", "medicina-de-familia-e-comunidade"],
+    "guidance": "Psiquiatria e psicologia trabalham juntas no cuidado em saúde mental. Os CAPS atendem pelo SUS.",
+    "red_flag": "Se houver pensamentos de tirar a própria vida, procure ajuda agora: CVV 188 (gratuito, 24 h) ou SAMU 192."
+  },
+  {
+    "slug": "ouvido-e-audicao",
+    "term": "Dor de ouvido ou perda de audição",
+    "synonyms": ["ouvido", "zumbido", "surdez", "escutar mal", "otite", "tontura", "vertigem", "labirintite"],
+    "specialties": ["otorrinolaringologia", "clinica-medica"],
+    "guidance": "A otorrinolaringologia cuida de ouvido, nariz e garganta.",
+    "red_flag": null
+  },
+  {
+    "slug": "nariz-e-sinusite",
+    "term": "Nariz entupido e sinusite",
+    "synonyms": ["sinusite", "rinite", "nariz entupido", "desvio de septo", "sangramento no nariz", "alergia respiratória"],
+    "specialties": ["otorrinolaringologia", "alergia-e-imunologia"],
+    "guidance": "A otorrinolaringologia avalia o nariz e os seios da face.",
+    "red_flag": null
+  },
+  {
+    "slug": "pele-e-cabelo",
+    "term": "Pele, cabelo e unhas",
+    "synonyms": ["mancha na pele", "pinta", "acne", "espinha", "queda de cabelo", "coceira", "micose", "unha"],
+    "specialties": ["dermatologia"],
+    "guidance": "A dermatologia cuida da pele, do cabelo e das unhas.",
+    "red_flag": null
+  },
+  {
+    "slug": "estomago-e-digestao",
+    "term": "Estômago e digestão",
+    "synonyms": ["azia", "refluxo", "gastrite", "dor de estômago", "intestino", "prisão de ventre", "diarreia"],
+    "specialties": ["gastroenterologia", "clinica-medica"],
+    "guidance": "A gastroenterologia cuida do aparelho digestivo; a clínica médica é um bom primeiro atendimento.",
+    "red_flag": "Vômito com sangue, fezes pretas ou dor abdominal muito forte exigem atendimento de urgência."
+  },
+  {
+    "slug": "problemas-urinarios",
+    "term": "Problemas urinários",
+    "synonyms": ["urina", "infecção urinária", "pedra no rim", "cálculo renal", "próstata", "bexiga"],
+    "specialties": ["urologia", "nefrologia", "clinica-medica"],
+    "guidance": "A urologia cuida do sistema urinário; a nefrologia, da função dos rins.",
+    "red_flag": null
+  },
+  {
+    "slug": "dentes-e-boca",
+    "term": "Dentes e boca",
+    "synonyms": ["dor de dente", "dentista", "gengiva", "cárie", "aparelho dental", "canal"],
+    "specialties": ["odontologia"],
+    "guidance": "Dentistas (cirurgiões-dentistas) cuidam da saúde bucal.",
+    "red_flag": null
+  },
+  {
+    "slug": "gestacao",
+    "term": "Gestação e pré-natal",
+    "synonyms": ["gravidez", "grávida", "pré-natal", "gestante", "parto"],
+    "specialties": ["ginecologia-e-obstetricia", "medicina-de-familia-e-comunidade"],
+    "guidance": "O pré-natal pode ser feito na Unidade Básica de Saúde ou com ginecologia e obstetrícia.",
+    "red_flag": "Sangramento, perda de líquido, dor forte ou redução dos movimentos do bebê exigem atendimento de urgência."
+  },
+  {
+    "slug": "saude-da-crianca",
+    "term": "Saúde da criança",
+    "synonyms": ["criança", "bebê", "filho", "vacinação infantil", "puericultura", "adolescente"],
+    "specialties": ["pediatria", "medicina-de-familia-e-comunidade"],
+    "guidance": "A pediatria acompanha bebês, crianças e adolescentes.",
+    "red_flag": "Febre em bebê com menos de 3 meses, dificuldade para respirar ou sonolência excessiva exigem atendimento de urgência."
+  },
+  {
+    "slug": "mamas",
+    "term": "Saúde das mamas",
+    "synonyms": ["caroço na mama", "nódulo", "mamografia", "seio", "mama"],
+    "specialties": ["mastologia", "ginecologia-e-obstetricia", "radiologia-e-diagnostico-por-imagem"],
+    "guidance": "A mastologia avalia alterações das mamas; a mamografia é feita em serviços de diagnóstico por imagem.",
+    "red_flag": null
+  },
+  {
+    "slug": "exames-laboratoriais",
+    "term": "Exames de sangue e laboratório",
+    "synonyms": ["exame de sangue", "laboratório", "hemograma", "exame de urina", "análises clínicas", "coleta"],
+    "specialties": ["analises-clinicas", "patologia-clinica-medicina-laboratorial"],
+    "guidance": "Exames laboratoriais geralmente precisam de pedido de um profissional de saúde.",
+    "red_flag": null
+  },
+  {
+    "slug": "exames-de-imagem",
+    "term": "Exames de imagem",
+    "synonyms": ["raio-x", "raio x", "ultrassom", "ultrassonografia", "tomografia", "ressonância", "mamografia", "exame de imagem"],
+    "specialties": ["radiologia-e-diagnostico-por-imagem", "diagnostico-por-imagem"],
+    "guidance": "Exames de imagem geralmente precisam de pedido de um profissional de saúde.",
+    "red_flag": null
+  },
+  {
+    "slug": "reabilitacao",
+    "term": "Fisioterapia e reabilitação",
+    "synonyms": ["fisioterapia", "fisioterapeuta", "reabilitação", "recuperação", "pós-cirúrgico", "AVC sequela"],
+    "specialties": ["fisioterapia", "medicina-fisica-e-reabilitacao", "terapia-ocupacional"],
+    "guidance": "Fisioterapia e medicina física e reabilitação ajudam a recuperar movimento e função.",
+    "red_flag": null
+  },
+  {
+    "slug": "check-up",
+    "term": "Consulta de rotina",
+    "synonyms": ["check-up", "checkup", "consulta geral", "clínico geral", "prevenção", "rotina"],
+    "specialties": ["clinica-medica", "medicina-de-familia-e-comunidade"],
+    "guidance": "Clínica médica e medicina de família são a porta de entrada para cuidados de rotina.",
+    "red_flag": null
+  },
+  {
+    "slug": "memoria-e-envelhecimento",
+    "term": "Memória e envelhecimento",
+    "synonyms": ["esquecimento", "memória", "idoso", "demência", "alzheimer", "terceira idade"],
+    "specialties": ["geriatria", "neurologia", "clinica-medica"],
+    "guidance": "A geriatria cuida da saúde da pessoa idosa; a neurologia avalia alterações de memória.",
+    "red_flag": null
+  },
+  {
+    "slug": "alimentacao",
+    "term": "Alimentação e peso",
+    "synonyms": ["nutricionista", "dieta", "emagrecer", "alimentação", "peso", "nutrição"],
+    "specialties": ["nutricao", "endocrinologia-e-metabologia", "nutrologia"],
+    "guidance": "Nutricionistas orientam a alimentação; endocrinologia e nutrologia avaliam causas médicas.",
+    "red_flag": null
+  },
+  {
+    "slug": "fala-e-linguagem",
+    "term": "Fala, voz e deglutição",
+    "synonyms": ["fonoaudiólogo", "fala", "gagueira", "voz", "rouquidão", "engolir"],
+    "specialties": ["fonoaudiologia", "otorrinolaringologia"],
+    "guidance": "A fonoaudiologia trabalha fala, voz, audição e deglutição.",
+    "red_flag": null
+  },
+  {
+    "slug": "urgencia",
+    "term": "Urgência e emergência",
+    "synonyms": ["urgência", "emergência", "pronto-socorro", "UPA", "pronto atendimento", "acidente"],
+    "specialties": ["medicina-de-emergencia", "urgencia-e-emergencia"],
+    "guidance": "Para urgências, procure a UPA, o pronto-socorro ou o hospital mais próximo.",
+    "red_flag": "Em emergências, ligue 192 (SAMU) ou 193 (Bombeiros)."
+  }
+]

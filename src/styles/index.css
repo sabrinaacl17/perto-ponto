@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Perto Ponto — tokens de identidade visual
+   Paleta inteiramente azul: marinho (estrutura), azul profundo (texto),
+   azul-bebê (seleção e interação), azul muito claro (fundos) e branco.
+   Vermelho aparece apenas em erros de formulário e no aviso de emergência.
+   ========================================================================== */
+@theme {
+  --font-sans: "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-navy-950: #06142a;
+  --color-navy-900: #0a1a33; /* marinho principal */
+  --color-navy-800: #0f2547; /* texto principal */
+  --color-navy-700: #14315e; /* menus, títulos */
+  --color-navy-600: #1d4580; /* links e ícones ativos */
+  --color-navy-500: #2a5a9e;
+  --color-navy-400: #4a6a96; /* texto secundário (AA sobre branco) */
+  --color-navy-300: #8ea5c6; /* decorativo, desabilitado */
+  --color-navy-200: #c5d3e6;
+  --color-navy-100: #e3eaf4;
+
+  --color-baby-50: #f5faff;  /* fundo geral */
+  --color-baby-100: #eaf4fd; /* campos de busca, superfícies */
+  --color-baby-200: #d7eafb;
+  --color-baby-300: #bfddf7; /* seleção suave */
+  --color-baby-400: #a9d2f5; /* azul-bebê principal */
+  --color-baby-500: #7db6e8;
+  --color-baby-600: #4f95d6; /* foco */
+  --color-baby-700: #2f78be;
+
+  --color-line: #d9e6f3;     /* bordas e linhas da grade */
+  --color-danger: #b42318;   /* somente erros e emergência */
+
+  --shadow-soft: 0 1px 2px rgb(10 26 51 / 0.04), 0 10px 28px -14px rgb(10 26 51 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(10 26 51 / 0.05), 0 18px 40px -18px rgb(10 26 51 / 0.28);
+
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.125rem;
+
+  --animate-fade-in: fade-in 180ms ease-out;
+  --animate-slide-up: slide-up 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  html {
+    color: var(--color-navy-800);
+    background: var(--color-baby-50);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    min-height: 100dvh;
+    font-feature-settings: "ss01" on;
+  }
+  ::selection {
+    background: var(--color-baby-300);
+    color: var(--color-navy-900);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-baby-600);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  h1, h2, h3, h4 {
+    color: var(--color-navy-900);
+    letter-spacing: -0.015em;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 1ms !important;
+      transition-duration: 1ms !important;
+    }
+  }
+}
+
+/* Grade arquitetônica de linhas finas (referência visual) */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(29 69 128 / 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(29 69 128 / 0.055) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: center top;
+}
+
+@utility bg-hero {
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #dcebfa 0%, rgb(220 235 250 / 0) 70%),
+    linear-gradient(180deg, #edf5fd 0%, #f5faff 100%);
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-navy-200) transparent;
+}
+
+/* Preenchimento dos ícones anatômicos (intensifica no estado selecionado) */
+.pp-fill {
+  fill: var(--pp-icon-fill, rgb(169 210 245 / 0.32));
+  transition: fill 160ms ease;
+}
+
+/* --------------------------------------------------------------------------
+   Leaflet — ajustes à identidade
+   -------------------------------------------------------------------------- */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #e9f1f9;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 14px;
+  box-shadow: var(--shadow-lift);
+  color: var(--color-navy-800);
+}
+.leaflet-popup-content {
+  margin: 14px 16px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.leaflet-control-attribution {
+  font-size: 10px;
+  background: rgb(255 255 255 / 0.85) !important;
+}
+.leaflet-bar a {
+  color: var(--color-navy-700);
+}
+.pp-marker {
+  display: grid;
+  place-items: center;
+  border-radius: 9999px;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgb(10 26 51 / 0.35);
+  color: #fff;
+}
+.pp-marker svg {
+  width: 14px;
+  height: 14px;
+}
+.marker-cluster-small,
+.marker-cluster-medium,
+.marker-cluster-large {
+  background-color: rgb(169 210 245 / 0.55) !important;
+}
+.marker-cluster-small div,
+.marker-cluster-medium div,
+.marker-cluster-large div {
+  background-color: var(--color-navy-700) !important;
+  color: #fff !important;
+  font-weight: 600;
+  font-family: var(--font-sans);
+}

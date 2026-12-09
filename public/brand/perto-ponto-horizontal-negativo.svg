@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="600" height="128">
+  <title>Perto Ponto — saúde · norte (negativo)</title>
+  <rect width="300" height="64" rx="10" fill="#0A1A33"/>
+  <g transform="translate(4 6) scale(1.08)"><path d="M20 46C14 39 6 29.5 6 19.5a14 14 0 0 1 28 0C34 29.5 26 39 20 46Z" fill="#A9D2F5"/><path d="M20 9.6 24.6 15.2H22.6V16.9H27.5V22.1H22.6V28.4H17.4V22.1H12.5V16.9H17.4V15.2H15.4Z" fill="#0A1A33"/></g>
+  <text x="58" y="34" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.9" fill="#FFFFFF">perto <tspan fill="#A9D2F5">ponto</tspan></text>
+  <text x="59" y="52" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="500" letter-spacing="3" fill="#BFDDF7">SAÚDE · NORTE</text>
+</svg>
