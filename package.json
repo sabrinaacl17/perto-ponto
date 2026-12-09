@@ -15,7 +15,8 @@
     "db:check": "node scripts/db/check-migrations.mjs",
     "data:fetch": "node scripts/data/fetch-official.mjs",
     "data:cnes": "node scripts/data/fetch-cnes.mjs",
-    "data:build": "node scripts/data/build-seed.mjs"
+    "data:build": "node scripts/data/build-seed.mjs",
+    "data:intro": "node scripts/data/build-intro-geo.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",

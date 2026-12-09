@@ -22,6 +22,8 @@ const IBGE = [
   ['ibge_populacao_censo2022.json', 'https://servicodados.ibge.gov.br/api/v3/agregados/4709/periodos/2022/variaveis/93?localidades=N6[N3[11]]'],
   ['ibge_malha_municipios_minima.geojson', 'https://servicodados.ibge.gov.br/api/v3/malhas/estados/11?formato=application/vnd.geo%2Bjson&intrarregiao=municipio&qualidade=minima'],
   ['ibge_malha_municipios_intermediaria.geojson', 'https://servicodados.ibge.gov.br/api/v3/malhas/estados/11?formato=application/vnd.geo%2Bjson&intrarregiao=municipio&qualidade=intermediaria'],
+  // Contorno do estado (usado na animação de introdução, /intro)
+  ['ibge_malha_estado_intermediaria.geojson', 'https://servicodados.ibge.gov.br/api/v3/malhas/estados/11?formato=application/vnd.geo%2Bjson&qualidade=intermediaria'],
 ]
 
 const OVERPASS_URL = 'https://overpass-api.de/api/interpreter'

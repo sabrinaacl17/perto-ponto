@@ -1,5 +1,5 @@
-import { lazy, Suspense, type ReactNode } from 'react'
-import { createBrowserRouter, RouterProvider, useRouteError, isRouteErrorResponse, Link } from 'react-router'
+import { lazy, Suspense, useState, type ReactNode } from 'react'
+import { createBrowserRouter, RouterProvider, useRouteError, isRouteErrorResponse, Link, useNavigate } from 'react-router'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { DataProvider } from '@/data/context'
 import { AuthProvider } from '@/auth/AuthContext'
@@ -20,6 +20,13 @@ const RegisterProfessional = lazy(() => import('@/pages/register/RegisterProfess
 const RegisterEstablishment = lazy(() => import('@/pages/register/RegisterEstablishment').then((m) => ({ default: m.RegisterEstablishment })))
 const UpdateRequestPage = lazy(() => import('@/pages/register/UpdateRequestPage').then((m) => ({ default: m.UpdateRequestPage })))
 const AdminApp = lazy(() => import('@/admin/AdminApp').then((m) => ({ default: m.AdminApp })))
+const IntroPage = lazy(() => import('@/intro/IntroPage').then((m) => ({ default: m.IntroPage })))
+
+/** Introdução animada quando aberta pelo histórico, com o site já carregado. */
+function IntroRoute() {
+  const navigate = useNavigate()
+  return <IntroPage onExit={() => navigate('/')} />
+}
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { staleTime: 30_000, refetchOnWindowFocus: false, retry: 1 } },
@@ -77,9 +84,26 @@ const router = createBrowserRouter([
     ],
   },
   { path: '/admin/*', element: <Page><AdminApp /></Page>, errorElement: <RouteError /> },
+  { path: '/intro', element: <Page><IntroRoute /></Page>, errorElement: <RouteError /> },
 ])
 
+const isIntroPath = (path: string) => /^\/intro\/?$/.test(path)
+
 export function App() {
+  // A introdução abre direto, sem esperar o banco de dados do site carregar.
+  const [standaloneIntro, setStandaloneIntro] = useState(() => isIntroPath(window.location.pathname))
+  if (standaloneIntro) {
+    return (
+      <Suspense fallback={null}>
+        <IntroPage
+          onExit={() => {
+            void router.navigate('/')
+            setStandaloneIntro(false)
+          }}
+        />
+      </Suspense>
+    )
+  }
   return (
     <QueryClientProvider client={queryClient}>
       <ToastProvider>

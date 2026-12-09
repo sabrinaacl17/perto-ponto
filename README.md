@@ -32,6 +32,8 @@ npm run dev
 
 Abra http://localhost:5173. Na primeira visita o navegador monta o banco local (PostgreSQL via PGlite, salvo no IndexedDB) com a carga oficial e os dados demonstrativos, o que leva alguns segundos.
 
+**Introdução animada (redesign em aprovação):** http://localhost:5173/intro. Veja [docs/historico-de-versoes.md](docs/historico-de-versoes.md).
+
 **Painel:** http://localhost:5173/admin. No primeiro acesso, crie a conta administrativa. No modo local ela fica só neste navegador; veja os limites em [docs/seguranca-lgpd.md](docs/seguranca-lgpd.md).
 
 ### Scripts
@@ -48,6 +50,7 @@ Abra http://localhost:5173. Na primeira visita o navegador monta o banco local (
 | `npm run data:fetch` | Baixa as fontes oficiais de território (IBGE, OpenStreetMap; confere o DATASUS) |
 | `npm run data:cnes` | Baixa os estabelecimentos de Rondônia da API aberta do CNES |
 | `npm run data:build` | Gera `supabase/seed.sql`, `supabase/seed_demo.sql` e a malha do mapa |
+| `npm run data:intro` | Gera a cartografia da introdução (`src/intro/rondonia.geo.ts`) |
 
 ### Variáveis de ambiente (opcionais)
 
@@ -58,8 +61,8 @@ Abra http://localhost:5173. Na primeira visita o navegador monta o banco local (
 
 ## Testes
 
-- **71 testes Vitest.** Cobrem texto e busca sem acento, validadores (CNPJ, telefone, CNES, CEP, URL), geometria, CSV seguro e montagem de SQL. No banco real em memória, verificam RLS em todas as tabelas, permissões das RPCs, regras do CFM, cadastro → análise → RQE → publicação, reabertura de conferência ao editar RQE ou agenda, histórico, remoção de dados demonstrativos e busca Jaru + Neurologia com os dados oficiais.
-- **12 testes Playwright no Edge.** Cobrem a página inicial sem pedido automático de localização, Jaru + Neurologia com ampliação do raio, orientação por necessidade, todas as páginas públicas sem erros e o fluxo da equipe: primeiro acesso, aprovação, conferência do RQE e reflexo na busca pública.
+- **76 testes Vitest.** Cobrem texto e busca sem acento, validadores (CNPJ, telefone, CNES, CEP, URL), geometria, CSV seguro e montagem de SQL. No banco real em memória, verificam RLS em todas as tabelas, permissões das RPCs, regras do CFM, cadastro → análise → RQE → publicação, reabertura de conferência ao editar RQE ou agenda, histórico, remoção de dados demonstrativos e busca Jaru + Neurologia com os dados oficiais. Também conferem que o arquivo da logo é idêntico ao original.
+- **17 testes Playwright no Edge.** Cobrem a página inicial sem pedido automático de localização, Jaru + Neurologia com ampliação do raio, orientação por necessidade, todas as páginas públicas sem erros e o fluxo da equipe: primeiro acesso, aprovação, conferência do RQE e reflexo na busca pública. Na introdução, cobrem a cena completa, os botões pular, Esc e entrar, o movimento reduzido e o celular.
 
 ## Documentação
 
@@ -71,6 +74,7 @@ Abra http://localhost:5173. Na primeira visita o navegador monta o banco local (
 - [Monetização e CFM](docs/monetizacao-cfm.md): planos, anúncios e regras éticas
 - [Implantação](docs/implantacao.md): Vercel + Supabase, passo a passo
 - [Roadmap e limitações](docs/roadmap.md)
+- [Histórico de versões](docs/historico-de-versoes.md): a primeira versão (tag `v1-primeira-versao`), o redesign em etapas e como voltar
 
 ## Aviso
 
