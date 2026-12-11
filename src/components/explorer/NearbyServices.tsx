@@ -30,10 +30,7 @@ export function NearbyServices({ item, mainKey }: { item: Guidance; mainKey: str
 
   // Serviços (UBS e pronto atendimento) ou especialidades indicadas
   const what: WhatQuery | null = useMemo(() => {
-    if (!item.services?.length) return whatFromKey(ref, mainKey)
-    const parts = item.services.map((s) => whatFromKey(ref, `c:${s}`)).filter((w): w is WhatQuery => !!w)
-    if (!parts.length) return null
-    return { ...parts[0], label: 'Postos de saúde e pronto atendimento', categories: parts.flatMap((w) => w.categories) }
+    return whatFromKey(ref, item.services?.length ? `c:${item.services.join('+')}` : mainKey)
   }, [ref, item, mainKey])
 
   const profs = useProfessionals(what, Boolean(what) && !item.services?.length)

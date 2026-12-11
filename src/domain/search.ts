@@ -44,9 +44,13 @@ export function whatFromKey(ref: Reference, key: string | null | undefined): Wha
     return { kind: 'necessidade', key, label: n.term, specialtyIds: n.specialtyIds, categories: categoriesFor(ref, n.specialtyIds), need: n }
   }
   if (kind === 'c') {
-    if (!(slug in ESTABLISHMENT_CATEGORY_LABEL)) return null
-    const cat = slug as EstablishmentCategory
-    return { kind: 'categoria', key, label: ESTABLISHMENT_CATEGORY_LABEL[cat], specialtyIds: [], categories: [cat] }
+    // um ou mais tipos de serviço, separados por "+" (por exemplo, c:unidade_basica+pronto_atendimento)
+    const cats = slug.split('+')
+    if (!cats.length || cats.some((s) => !(s in ESTABLISHMENT_CATEGORY_LABEL))) return null
+    const list = cats as EstablishmentCategory[]
+    const names = list.map((x) => ESTABLISHMENT_CATEGORY_LABEL[x])
+    const label = names.length > 1 ? `${names.slice(0, -1).join(', ')} e ${names[names.length - 1]}` : names[0]
+    return { kind: 'categoria', key, label, specialtyIds: [], categories: list }
   }
   return null
 }
