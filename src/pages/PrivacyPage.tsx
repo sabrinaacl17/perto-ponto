@@ -6,6 +6,7 @@ import { Field, Input, Select, Textarea } from '@/components/ui/Form'
 import { Notice } from '@/components/ui/Feedback'
 import { useGateway } from '@/data/context'
 import { isValidEmail, onlyDigits } from '@/lib/validators'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 const RIGHTS = [
   ['confirmacao_acesso', 'Confirmar se tratamos meus dados e acessá-los'],
@@ -71,12 +72,9 @@ export function PrivacyPage() {
   }
 
   return (
+    <>
+    <PageHeader width="3xl" eyebrow="Lei Geral de Proteção de Dados" title="Privacidade" lead="Como o Perto Ponto trata dados pessoais, em linguagem simples." />
     <div className="mx-auto w-full max-w-3xl space-y-10 px-4 pb-20 pt-10 sm:px-6">
-      <header>
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-navy-400">Lei Geral de Proteção de Dados</p>
-        <h1 className="mt-2 text-3xl font-semibold">Privacidade</h1>
-        <p className="mt-2 text-[15px] leading-relaxed text-navy-500">Como o Perto Ponto trata dados pessoais, em linguagem simples.</p>
-      </header>
 
       <Notice title="Versão de demonstração">
         Este MVP roda no seu navegador: buscas, cadastros e pedidos ficam guardados apenas neste dispositivo. Não há envio a servidor do Perto Ponto.
@@ -134,5 +132,6 @@ export function PrivacyPage() {
         </FormCard>
       </form>
     </div>
+    </>
   )
 }

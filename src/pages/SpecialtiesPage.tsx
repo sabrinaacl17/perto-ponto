@@ -11,6 +11,7 @@ import type { SpecialtyKind } from '@/domain/types'
 import { SPECIALTY_KIND_LABEL } from '@/domain/labels'
 import { matchScore } from '@/lib/text'
 import { cn } from '@/lib/cn'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 const KINDS: SpecialtyKind[] = ['especialidade_medica', 'profissao', 'servico', 'area_atuacao']
 
@@ -34,12 +35,13 @@ export function SpecialtiesPage() {
   }, [ref, q, kind])
 
   return (
+    <>
+    <PageHeader
+      eyebrow="Especialidades e serviços"
+      title="O que cada área cuida"
+      lead="Explore pelo corpo ou pela lista completa. As descrições são informativas e não substituem a orientação de um profissional."
+    />
     <div className="mx-auto w-full max-w-6xl space-y-14 px-4 pb-20 pt-10 sm:px-6">
-      <header>
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-navy-400">Especialidades e serviços</p>
-        <h1 className="mt-2 text-3xl font-semibold">O que cada área cuida</h1>
-        <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-navy-500">Explore pelo corpo ou pela lista completa. As descrições são informativas e não substituem a orientação de um profissional.</p>
-      </header>
 
       <Section title="Pelo corpo">
         <SpecialtyGrid onSelect={setOpen} />
@@ -85,5 +87,6 @@ export function SpecialtiesPage() {
         </ul>
       </Section>
     </div>
+    </>
   )
 }

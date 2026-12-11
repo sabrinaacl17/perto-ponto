@@ -1,6 +1,6 @@
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { Link } from 'react-router'
-import { ArrowLeft, Crosshair, Info, MapPin, Send } from 'lucide-react'
+import { Crosshair, Info, MapPin, Send } from 'lucide-react'
 import { FormCard, SubmitSuccess, type Errors } from '@/components/forms/Wizard'
 import { MultiPick } from '@/components/forms/MultiPick'
 import { Button } from '@/components/ui/Button'
@@ -12,6 +12,7 @@ import { geocodeAddress, OFFLINE } from '@/lib/external'
 import { insideRoBounds, type LatLng } from '@/lib/geo'
 import { municipalityAt } from '@/lib/ro-geo'
 import { isHttpUrl, isValidCep, isValidCnes, isValidCnpj, isValidEmail, isValidPhone, onlyDigits } from '@/lib/validators'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 const CoordinatePicker = lazy(() => import('@/components/map/CoordinatePicker').then((m) => ({ default: m.CoordinatePicker })))
 
@@ -197,14 +198,15 @@ export function RegisterEstablishment() {
   )
 
   return (
+    <>
+    <PageHeader
+      compact
+      width="3xl"
+      back={{ to: '/cadastro', label: 'Cadastros' }}
+      title="Cadastro de estabelecimento"
+      lead="Clínicas, consultórios, laboratórios, hospitais e unidades. Publicação após conferência da equipe."
+    />
     <form onSubmit={submit} noValidate className="mx-auto w-full max-w-3xl space-y-6 px-4 pb-20 pt-8 sm:px-6">
-      <div>
-        <Link to="/cadastro" className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-navy-500 hover:text-navy-900">
-          <ArrowLeft className="size-4" /> Cadastros
-        </Link>
-        <h1 className="text-[26px] font-semibold leading-tight">Cadastro de estabelecimento</h1>
-        <p className="mt-1 text-sm text-navy-400">Clínicas, consultórios, laboratórios, hospitais e unidades. Publicação após conferência da equipe.</p>
-      </div>
 
       <Notice title="O estabelecimento já pode estar no Perto Ponto">
         Importamos os estabelecimentos públicos do CNES. Procure no <Link to="/mapa" className="underline">mapa</Link> antes; se ele já existir, use “Solicitar atualização” no perfil dele.
@@ -328,5 +330,6 @@ export function RegisterEstablishment() {
         </Button>
       </div>
     </form>
+    </>
   )
 }

@@ -13,6 +13,7 @@ import type { EstablishmentCard } from '@/domain/types'
 import { cnesHref } from '@/lib/links'
 import { formatCep, formatCnpj, formatDate } from '@/lib/format'
 import { initials } from '@/lib/text'
+import { PageBand } from '@/components/layout/PageHeader'
 
 const MiniMap = lazy(() => import('@/components/map/MiniMap').then((m) => ({ default: m.MiniMap })))
 
@@ -60,8 +61,10 @@ function EstablishmentView({ e, onBack }: { e: EstablishmentCard; onBack: () => 
   const specs = e.specialty_ids.map((sid) => ref.specialtyById.get(sid)).filter(Boolean)
 
   return (
+    <div className="relative isolate">
+    <PageBand />
     <div className="mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6">
-      <button type="button" onClick={onBack} className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-navy-500 hover:text-navy-900">
+      <button type="button" onClick={onBack} className="mb-4 inline-flex items-center gap-1.5 text-[13px] font-semibold tracking-[0.04em] text-navy-500 hover:text-navy-900">
         <ArrowLeft className="size-4" /> Voltar
       </button>
       {demo ? (
@@ -70,7 +73,7 @@ function EstablishmentView({ e, onBack }: { e: EstablishmentCard; onBack: () => 
         </Notice>
       ) : null}
 
-      <header className="rounded-3xl border border-line bg-white p-5 shadow-soft sm:p-7">
+      <header className="rounded-[28px] bg-white p-5 shadow-lift ring-1 ring-line sm:p-7">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-navy-400">{ESTABLISHMENT_CATEGORY_LABEL[e.category]}</p>
         <div className="mt-1 flex flex-wrap items-center gap-2">
           <h1 className="text-2xl font-semibold leading-tight sm:text-[28px]">{e.name}</h1>
@@ -188,6 +191,7 @@ function EstablishmentView({ e, onBack }: { e: EstablishmentCard; onBack: () => 
           <p className="px-1 text-[11px] leading-relaxed text-navy-400">Endereço cadastrado não significa vaga disponível ou atendimento imediato. Em emergência, ligue 192 (SAMU).</p>
         </aside>
       </div>
+    </div>
     </div>
   )
 }

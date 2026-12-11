@@ -146,8 +146,8 @@ export function MapPage() {
           </div>
 
           <div className="space-y-2.5">
-            <TerritorialSearch key={place?.key ?? 'none'} value={place} onChange={setPlace} size="md" compact />
-            <WhatSearch key={what?.key ?? 'none'} value={what} onChange={(w) => setParam('o', w.key)} placeholder="Filtrar por especialidade ou serviço" />
+            <TerritorialSearch key={`onde-${place?.key ?? 'nenhum'}`} value={place} onChange={setPlace} size="md" compact />
+            <WhatSearch key={`o-${what?.key ?? 'nenhum'}`} value={what} onChange={(w) => setParam('o', w.key)} placeholder="Filtrar por especialidade ou serviço" />
             {what ? (
               <button type="button" onClick={() => setParam('o', null)} className="inline-flex items-center gap-1 text-xs font-medium text-navy-500 hover:text-navy-900">
                 <X className="size-3.5" /> Remover filtro “{what.label}”

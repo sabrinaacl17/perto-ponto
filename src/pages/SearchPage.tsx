@@ -22,6 +22,7 @@ import { MODALITY_LABEL, professionalName } from '@/domain/labels'
 import { formatKm } from '@/lib/geo'
 import { pluralize } from '@/lib/text'
 import { cn } from '@/lib/cn'
+import { PageBand } from '@/components/layout/PageHeader'
 
 const ResultsMap = lazy(() => import('@/components/results/ResultsMap').then((m) => ({ default: m.ResultsMap })))
 
@@ -108,9 +109,11 @@ export function SearchPage() {
   const radius = groups ? (showProfs && visibleProfs.length ? groups.p.radiusKm : groups.e.radiusKm) : null
 
   return (
+    <div className="relative isolate">
+    <PageBand className="h-[188px]" />
     <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-6 sm:px-6">
       {/* Barra de busca: local e o quê, em qualquer ordem */}
-      <div className="rounded-2xl border border-line bg-white p-3 shadow-soft sm:p-4">
+      <div className="rounded-[24px] bg-white p-3 shadow-lift ring-1 ring-line sm:p-4">
         <div className="grid gap-3 lg:grid-cols-[1.15fr_1fr]">
           <div>
             <p className="mb-1.5 px-1 text-xs font-semibold uppercase tracking-[0.12em] text-navy-400">Onde você está?</p>
@@ -267,6 +270,7 @@ export function SearchPage() {
           </Button>
         </div>
       ) : null}
+    </div>
     </div>
   )
 }

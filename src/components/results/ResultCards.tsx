@@ -62,7 +62,7 @@ export function ProfessionalResult({ r, place, selected, onHover }: { r: Ranked<
     <article
       onMouseEnter={() => onHover?.(p.id)}
       onMouseLeave={() => onHover?.(null)}
-      className={cn('rounded-2xl border bg-white p-4 transition-shadow sm:p-5', selected ? 'border-baby-500 shadow-soft' : 'border-line hover:shadow-soft')}
+      className={cn('rounded-[22px] border bg-white p-4 transition-shadow sm:p-5', selected ? 'border-baby-500 shadow-soft' : 'border-line hover:shadow-soft')}
     >
       <div className="flex gap-3.5">
         <div className="grid size-12 shrink-0 place-items-center rounded-full bg-baby-200 text-[15px] font-semibold text-navy-800" aria-hidden>
@@ -137,7 +137,7 @@ export function EstablishmentResult({
     <article
       onMouseEnter={() => onHover?.(e.id)}
       onMouseLeave={() => onHover?.(null)}
-      className={cn('rounded-2xl border bg-white p-4 transition-shadow sm:p-5', selected ? 'border-baby-500 shadow-soft' : 'border-line hover:shadow-soft')}
+      className={cn('rounded-[22px] border bg-white p-4 transition-shadow sm:p-5', selected ? 'border-baby-500 shadow-soft' : 'border-line hover:shadow-soft')}
     >
       <div className="flex gap-3.5">
         <div className="grid size-12 shrink-0 place-items-center rounded-xl bg-navy-100 text-navy-700" aria-hidden>

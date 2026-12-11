@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { ArrowRight, BadgeCheck, Building2, CalendarDays, Megaphone, ShieldCheck, Stethoscope } from 'lucide-react'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 const STEPS = [
   { icon: Stethoscope, title: 'Você se cadastra', body: 'Registro no conselho, especialidades, locais e dias de atendimento. Leva cerca de 5 minutos.' },
@@ -9,14 +10,15 @@ const STEPS = [
 
 export function RegisterHub() {
   return (
+    <>
+    <PageHeader
+      eyebrow="Para profissionais e estabelecimentos"
+      title="Seja encontrado por quem precisa de atendimento perto de você."
+      lead="O Perto Ponto mostra onde e quando cada profissional atende em Rondônia, inclusive quem viaja entre municípios. O cadastro básico é gratuito."
+    />
     <div className="mx-auto w-full max-w-6xl px-4 pb-20 pt-10 sm:px-6">
-      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-navy-400">Para profissionais e estabelecimentos</p>
-      <h1 className="mt-2 max-w-3xl text-3xl font-semibold leading-tight sm:text-[40px]">Seja encontrado por quem precisa de atendimento perto de você.</h1>
-      <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-navy-500">
-        O Perto Ponto mostra onde e quando cada profissional atende em Rondônia, inclusive quem viaja entre municípios. O cadastro básico é gratuito.
-      </p>
 
-      <div className="mt-8 grid gap-4 md:grid-cols-2">
+      <div className="grid gap-4 md:grid-cols-2">
         <Link to="/cadastro/profissional" className="group rounded-3xl border border-line bg-white p-6 shadow-soft transition-shadow hover:shadow-lift sm:p-8">
           <Stethoscope className="size-8 text-navy-600" />
           <h2 className="mt-4 text-xl font-semibold">Sou profissional de saúde</h2>
@@ -68,5 +70,6 @@ export function RegisterHub() {
         </div>
       </section>
     </div>
+    </>
   )
 }

@@ -44,7 +44,8 @@ git switch v2-redesign
 | 09/12/2026 | 6. Explorador do corpo: regiões, perguntas progressivas, prioridade ao 192, base de orientações com fontes | Ajustes pedidos | [redesign/04-explorador-do-corpo.md](redesign/04-explorador-do-corpo.md) |
 | 09/12/2026 | 6.1. Paleta da logo no site inteiro, ícones da referência enviada e corpo 3D como na referência | Ajustes pedidos | [redesign/04-explorador-do-corpo.md](redesign/04-explorador-do-corpo.md#desenho-ajuste-da-revis%C3%A3o-como-na-refer%C3%AAncia) |
 | 09/12/2026 | 6.2. Mapas em verde, com o município escolhido em amarelo e o nome; corpo da referência sem alterações, seguindo o modelo | Aprovada (licença da imagem do corpo a confirmar) | [redesign/04-explorador-do-corpo.md](redesign/04-explorador-do-corpo.md) |
-| 09/12/2026 | Etapa 10 do briefing: devolutiva completa (relato, especialidades, próximo passo, localização), serviços próximos com origem e data, emergência com endereço e regulação do SAMU | Em andamento: falta rodar os testes no navegador e revisar a tela | — |
-| — | 7 a 13. Cartografia, demais páginas, mapas, administração, celular e testes finais | Não iniciadas | — |
+| 09/12/2026 | Etapa 10 do briefing: devolutiva completa (relato, especialidades, próximo passo, localização), serviços próximos com origem e data, emergência com endereço e regulação do SAMU | Aprovada (busca aceita mais de um tipo de serviço, por exemplo UBS e pronto atendimento juntos) | — |
+| 10/12/2026 | Etapa 11 do briefing: identidade visual nas demais páginas (cabeçalho com curvas de nível, perfis, busca, cadastros) e correção de aviso em /mapa | Concluída, aguardando aprovação | [redesign/05-demais-paginas.md](redesign/05-demais-paginas.md) |
+| — | 12 e 13. Mapas, administração e celular; testes finais | Não iniciadas | — |
 
 Até a etapa 5, só a página inicial teve o conteúdo reorganizado. As outras páginas ganharam a logo original, as fontes do sistema e o marinho da marca, sem outras mudanças.

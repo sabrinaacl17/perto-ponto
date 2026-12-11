@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Link, useParams } from 'react-router'
-import { ArrowLeft, Send } from 'lucide-react'
+import { useParams } from 'react-router'
+import { Send } from 'lucide-react'
 import { FormCard, SubmitSuccess, type Errors } from '@/components/forms/Wizard'
 import { Button } from '@/components/ui/Button'
 import { Checkbox, Field, Input, Textarea } from '@/components/ui/Form'
@@ -9,6 +9,7 @@ import { useGateway } from '@/data/context'
 import { useEstablishment, useProfessional } from '@/data/queries'
 import { professionalName } from '@/domain/labels'
 import { isHttpUrl, isValidEmail, isValidPhone, onlyDigits } from '@/lib/validators'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 type Kind = 'profissional' | 'estabelecimento'
 
@@ -127,14 +128,9 @@ export function UpdateRequestPage() {
   }
 
   return (
+    <>
+    <PageHeader compact width="3xl" back={{ to: `/${kind}/${id}`, label: 'Voltar ao perfil' }} title="Solicitar atualização" lead={name} />
     <form onSubmit={submit} noValidate className="mx-auto w-full max-w-3xl space-y-6 px-4 pb-20 pt-8 sm:px-6">
-      <div>
-        <Link to={`/${kind}/${id}`} className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-navy-500 hover:text-navy-900">
-          <ArrowLeft className="size-4" /> Voltar ao perfil
-        </Link>
-        <h1 className="text-[26px] font-semibold leading-tight">Solicitar atualização</h1>
-        <p className="mt-1 text-sm text-navy-400">{name}</p>
-      </div>
       {demo ? <Notice tone="warning" title="Cadastro demonstrativo">Este perfil é fictício. A solicitação será registrada apenas para demonstrar o fluxo de análise.</Notice> : null}
 
       <FormCard title="Dados públicos" description="Altere o que mudou. Os campos aprovados são aplicados pela equipe; nada muda antes da conferência.">
@@ -176,5 +172,6 @@ export function UpdateRequestPage() {
         <Button type="submit" size="lg" disabled={sending} icon={<Send className="size-4" />}>{sending ? 'Enviando…' : 'Enviar solicitação'}</Button>
       </div>
     </form>
+    </>
   )
 }

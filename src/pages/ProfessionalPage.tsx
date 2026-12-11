@@ -16,6 +16,7 @@ import { CFM_BUSCA_MEDICOS } from '@/lib/links'
 import { formatDate } from '@/lib/format'
 import { initials } from '@/lib/text'
 import { cn } from '@/lib/cn'
+import { PageBand } from '@/components/layout/PageHeader'
 
 const MiniMap = lazy(() => import('@/components/map/MiniMap').then((m) => ({ default: m.MiniMap })))
 
@@ -94,8 +95,10 @@ function ProfessionalView({ p, onBack }: { p: ProfessionalCard; onBack: () => vo
   const credentials = [...p.credentials].sort((a, b) => ['rqe', 'residencia', 'doutorado', 'mestrado', 'pos_graduacao', 'curso', 'outro'].indexOf(a.kind) - ['rqe', 'residencia', 'doutorado', 'mestrado', 'pos_graduacao', 'curso', 'outro'].indexOf(b.kind))
 
   return (
+    <div className="relative isolate">
+    <PageBand />
     <div className="mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6">
-      <button type="button" onClick={onBack} className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-navy-500 hover:text-navy-900">
+      <button type="button" onClick={onBack} className="mb-4 inline-flex items-center gap-1.5 text-[13px] font-semibold tracking-[0.04em] text-navy-500 hover:text-navy-900">
         <ArrowLeft className="size-4" /> Voltar
       </button>
 
@@ -105,7 +108,7 @@ function ProfessionalView({ p, onBack }: { p: ProfessionalCard; onBack: () => vo
         </Notice>
       ) : null}
 
-      <header className="rounded-3xl border border-line bg-white p-5 shadow-soft sm:p-7">
+      <header className="rounded-[28px] bg-white p-5 shadow-lift ring-1 ring-line sm:p-7">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
           <div className="grid size-20 shrink-0 place-items-center rounded-full bg-baby-200 text-2xl font-semibold text-navy-800" aria-hidden>
             {initials(professionalName(p))}
@@ -243,6 +246,7 @@ function ProfessionalView({ p, onBack }: { p: ProfessionalCard; onBack: () => vo
           </p>
         </aside>
       </div>
+    </div>
     </div>
   )
 }

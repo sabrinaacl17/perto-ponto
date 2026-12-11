@@ -15,6 +15,7 @@ import {
 import type { CredentialKind, ProfessionalCategory } from '@/domain/types'
 import { WEEKDAYS } from '@/lib/format'
 import { cn } from '@/lib/cn'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 const STEPS = ['Identificação', 'Especialidades', 'Onde atende', 'Contatos', 'Revisão']
 const UFS = 'AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO'.split(' ')
@@ -251,13 +252,16 @@ export function RegisterProfessional() {
   const usedEsts = (estOpts.data ?? []).filter((e) => d.establishment_ids.includes(e.id))
 
   return (
+    <>
+    <PageHeader
+      compact
+      width="3xl"
+      back={{ to: '/cadastro', label: 'Cadastros' }}
+      title="Cadastro de profissional de saúde"
+      lead="Gratuito. O perfil só é publicado depois da conferência da equipe."
+    />
     <div className="mx-auto w-full max-w-3xl px-4 pb-20 pt-8 sm:px-6">
-      <Link to="/cadastro" className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-navy-500 hover:text-navy-900">
-        <ArrowLeft className="size-4" /> Cadastros
-      </Link>
-      <h1 className="text-[26px] font-semibold leading-tight">Cadastro de profissional de saúde</h1>
-      <p className="mt-1 text-sm text-navy-400">Gratuito. O perfil só é publicado depois da conferência da equipe.</p>
-      <div className="mt-5">
+      <div>
         <Stepper steps={STEPS} current={step} onJump={(i) => setStep(i)} />
       </div>
 
@@ -670,5 +674,6 @@ export function RegisterProfessional() {
         )}
       </div>
     </div>
+    </>
   )
 }

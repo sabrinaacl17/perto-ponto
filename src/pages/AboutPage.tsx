@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { Database, ExternalLink, Megaphone, MapPinned, Scale, Target } from 'lucide-react'
 import { usePublicStats } from '@/data/queries'
 import { formatNumber } from '@/lib/format'
+import { PageHeader } from '@/components/layout/PageHeader'
 
 const SOURCES: { name: string; what: string; date: string; url: string; license: string }[] = [
   {
@@ -58,13 +59,13 @@ const SOURCES: { name: string; what: string; date: string; url: string; license:
 export function AboutPage() {
   const stats = usePublicStats()
   return (
-    <div className="mx-auto w-full max-w-4xl space-y-14 px-4 pb-20 pt-10 sm:px-6">
-      <header>
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-navy-400">Sobre o Perto Ponto</p>
-        <h1 className="mt-2 text-3xl font-semibold leading-tight sm:text-[40px]">A saúde mais perto de você.</h1>
-        <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-navy-500">
-          Uma plataforma de inteligência territorial em saúde para Rondônia: mostra onde há atendimento, quem atende em cada município e em quais dias, para reduzir deslocamentos desnecessários.
-        </p>
+    <>
+    <PageHeader
+      width="4xl"
+      eyebrow="Sobre o Perto Ponto"
+      title="A saúde mais perto de você."
+      lead="Uma plataforma de inteligência territorial em saúde para Rondônia: mostra onde há atendimento, quem atende em cada município e em quais dias, para reduzir deslocamentos desnecessários."
+    >
         {stats.data ? (
           <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[
@@ -83,8 +84,8 @@ export function AboutPage() {
         {stats.data?.demo_professionals ? (
           <p className="mt-2 text-xs text-navy-400">Dos profissionais, {formatNumber(stats.data.demo_professionals)} são demonstrativos (fictícios) nesta versão.</p>
         ) : null}
-      </header>
-
+    </PageHeader>
+    <div className="mx-auto w-full max-w-4xl space-y-14 px-4 pb-20 pt-10 sm:px-6">
       <section className="grid gap-4 sm:grid-cols-3">
         {[
           { icon: MapPinned, t: 'Território primeiro', b: 'Município, distrito, região de saúde ou localização atual. Sem resultado no local, mostramos os mais próximos por distância.' },
@@ -142,5 +143,6 @@ export function AboutPage() {
         </div>
       </section>
     </div>
+    </>
   )
 }
